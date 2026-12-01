@@ -19,8 +19,18 @@ test("each tracked 2026 Q3 reporting-season stock has a verified date state", ()
   }
 });
 
-test("unannounced earnings are not labeled as reported", () => {
-  for (const symbol of ["AVAV", "PL"]) assert.equal(earnings.entries[symbol].status, "unannounced");
+test("December 1 earnings calendar reflects official NVDA, AVAV, PL and ORCL updates", () => {
+  for (const [symbol, quarter, date, status] of [
+    ["NVDA", "FY2027 Q3", "2026-11-17", "reported"],
+    ["AVAV", "FY2027 Q2", "2026-12-08", "scheduled"],
+    ["PL", "FY2027 Q3", "2026-12-10", "scheduled"],
+    ["ORCL", "FY2027 Q2", "2026-12-14", "scheduled"],
+  ]) {
+    const entry = earnings.entries[symbol];
+    assert.equal(entry.quarter, quarter, symbol);
+    assert.equal(entry.date, date, symbol);
+    assert.equal(entry.status, status, symbol);
+  }
 });
 
 test("removed stocks have no earnings entries", () => {
