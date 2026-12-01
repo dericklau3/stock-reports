@@ -4,6 +4,16 @@
 - **核心逻辑：**GPU、CPU、互联与软件生态仍有真实商业需求；股东回报取决于客户能否持续付费，以及新增销售能否变成扣除扩张投入后的现金。
 - **主要风险：**供应与信用支持先于现金兑现、客户集中及延长账期、出口与远程访问限制、毛利回落、调查和季度披露缺口。
 
+| PE（TTM，GAAP稀释口径） | Forward PE（FY2028，调整后一致预期） |
+|---|---|
+| **16.39 倍** | **9.18 倍** |
+
+| 指标 | FY2026 Q4（2026-01-25） | FY2027 Q1（2026-04-26） | FY2027 Q2（2026-07-26） | FY2027 Q3（2026-10-25） | EPS TTM |
+|---|---:|---:|---:|---:|---:|
+| GAAP稀释 EPS（USD/股） | $1.76 | $2.39 | $2.46 | $2.70 | **$9.31** |
+
+参考股价：$152.55（2026-11-30常规收盘）；EPS TTM为四季加总，PE＝152.55÷9.31。实际EPS来源：[FY2026 Q4](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)、[FY2027 Q1](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm)、[Q2](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)、[Q3](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Supplemental-Financial-Information-NVDA-2027-Q3.pdf)。Forward采用[StockAnalysis转引S&P Global的一致预期](https://stockanalysis.com/stocks/nvda/forecast/)：FY2028调整后EPS $16.61，来源更新日2026-11-30，数据商列期间结束日2028-01-31；Forward PE＝152.55÷16.61，**为下一财年口径，非NTM，且与GAAP PE盈利口径不同**。
+
 ## 1. 近期已公布的重大事件
 
 以下按公告月份呈现改变资本配置、核心供给与客户关系、监管准入或商业交付状态的事项；同一事项的后续修订合并保留日期。

@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-01 Asia/Shanghai",
+  "reference_price": "152.55",
+  "price_date": "2026-11-30 regular close America/New_York",
+  "actual_eps_basis": "GAAP diluted USD/common share",
+  "quarters": [
+    {
+      "quarter": "FY2026 Q4",
+      "end": "2026-01-25",
+      "eps": "1.76",
+      "source": "sources/2026-12-01-fy26-cfo.txt"
+    },
+    {
+      "quarter": "FY2027 Q1",
+      "end": "2026-04-26",
+      "eps": "2.39",
+      "source": "sources/2026-12-01-q1-10q.txt"
+    },
+    {
+      "quarter": "FY2027 Q2",
+      "end": "2026-07-26",
+      "eps": "2.46",
+      "source": "sources/2026-12-01-q2-10q.txt"
+    },
+    {
+      "quarter": "FY2027 Q3",
+      "end": "2026-10-25",
+      "eps": "2.70",
+      "source": "sources/2026-12-01-q3-supplemental.txt"
+    }
+  ],
+  "eps_ttm_sum": "9.31",
+  "pe_ttm_exact": "16.38560687432867883995703545",
+  "pe_display": "16.39",
+  "forward_eps": "16.61",
+  "forward_period": "FY2028; provider end label2028-01-31, not independently confirmed issuer fiscal-calendar end",
+  "forward_basis": "non-GAAP adjusted analyst consensus; S&P Global via StockAnalysis",
+  "forward_snapshot": "2026-11-30",
+  "forward_url": "https://stockanalysis.com/stocks/nvda/forecast/",
+  "forward_pe_exact": "9.184226369656833232992173390",
+  "forward_pe_display": "9.18",
+  "formulae": [
+    "EPS TTM=sum(four published quarterly EPS)",
+    "PE=152.55/9.31",
+    "Forward PE FY2028 adjusted=152.55/16.61"
+  ],
+  "notes": [
+    "FY1, not NTM; adjusted Forward PE and GAAP trailing PE are different bases.",
+    "Headline Forward PE10.52 not used; denominator and period not reconciled.",
+    "Actual EPS not reconstructed with current share count."
+  ]
+}

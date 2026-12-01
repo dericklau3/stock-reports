@@ -1,0 +1,13 @@
+{
+  "url": "https://stockanalysis.com/stocks/nvda/forecast/",
+  "retrieved": "2026-12-01 Asia/Shanghai",
+  "method": "web.open full page, relevant fields transcribed; local HTTP fetch subsequently403 and not retried",
+  "fields": {
+    "EPS Next Year": "16.61",
+    "EPS This Year": "9.67",
+    "FY2028 Period Ending": "Jan 31, 2028",
+    "basis": "non-GAAP adjusted EPS and Forward PE",
+    "provider": "S&P Global Market Intelligence via StockAnalysis",
+    "last_updated": "Nov 30, 2026"
+  }
+}
