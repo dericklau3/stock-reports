@@ -49,6 +49,18 @@ test("index uses latest report date and excludes companies without reports", asy
   assert.equal(index.companies[0].reports.length, 2);
 });
 
+test("fixed report filename reads research date from its title", async () => {
+  const root = await mkdtemp(path.join(tmpdir(), "stock-reports-fixed-"));
+  const reports = path.join(root, "NVDA", "deep-research");
+  await mkdir(reports, { recursive: true });
+  await writeFile(path.join(reports, "deep-research.md"),
+    "# NVIDIA Corporation（NASDAQ: NVDA）深度研究｜2026-12-01\n\n- **投资观点：**中性偏谨慎。\n\n## 1. 近期事件\n2026-11-17 发布业绩。\n");
+  const index = await buildReportIndex(root);
+  assert.equal(index.companies[0].lastUpdated, "2026-12-01");
+  assert.equal(index.companies[0].reports[0].date, "2026-12-01");
+  assert.equal(index.companies[0].reports[0].slug, "deep-research");
+});
+
 test("business sections are default-closed and retain rendered Markdown", () => {
   const source = [
     "## 1. 公司到底是做什么生意的？",

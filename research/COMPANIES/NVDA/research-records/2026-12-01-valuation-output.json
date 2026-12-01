@@ -1,0 +1,87 @@
+{
+  "net_cash": 21.141,
+  "economic_shares_proxy": 24.186,
+  "ttm": {
+    "revenue": 361.808,
+    "ebit": 239.09,
+    "net_income": 226.257,
+    "ocf": 158.863,
+    "fcf": 148.572
+  },
+  "observations": [
+    {
+      "date": "2026-05-21",
+      "event": "first full regular session after Q1 earnings",
+      "price": 219.51,
+      "shares": 24.221,
+      "net_cash": 41.865,
+      "ttm_ebit": 162.285,
+      "use": "background only; highest multiple excluded",
+      "equity_value": 5316.75171,
+      "ev": 5274.88671,
+      "ev_ebit": 32.50384638136612
+    },
+    {
+      "date": "2026-08-27",
+      "event": "first full regular session after Q2 earnings",
+      "price": 227.98,
+      "shares": 24.147,
+      "net_cash": 23.22,
+      "ttm_ebit": 197.579,
+      "use": "bull upper; old regime cannot be assumed restored",
+      "equity_value": 5505.03306,
+      "ev": 5481.81306,
+      "ev_ebit": 27.74491752666022
+    },
+    {
+      "date": "2026-11-18",
+      "event": "first full regular session after Q3 earnings",
+      "price": 150.96,
+      "shares": 24.186,
+      "net_cash": 21.141,
+      "ttm_ebit": 239.09,
+      "ttm_fcf": 148.572,
+      "use": "base and bear; share proxy, not contemporaneous actual shares",
+      "equity_value": 3651.11856,
+      "ev": 3629.97756,
+      "ev_ebit": 15.182473378225772
+    }
+  ],
+  "latest_price_fcf": 24.574741943300218,
+  "current_ev_ebit": 15.343315487891589,
+  "current_fcf_yield_pct": 4.026806019328571,
+  "scenarios": {
+    "bear": {
+      "prices": [
+        86.73605686131977,
+        135.30044567546432
+      ],
+      "price_gaps_pct": [
+        -43.14253893063273,
+        -11.307475794517002
+      ]
+    },
+    "base": {
+      "prices": [
+        160.90713773056171,
+        195.52312681386948
+      ],
+      "price_gaps_pct": [
+        5.478294153105024,
+        28.169863529249096
+      ]
+    },
+    "bull": {
+      "prices": [
+        195.52312681386948,
+        356.58170125968746
+      ],
+      "price_gaps_pct": [
+        28.169863529249096,
+        133.74742789884465
+      ]
+    }
+  },
+  "formula": "EV endpoints=(quarter EBIT*4*observed EV/TTM EBIT+net cash)/share proxy; bear low=Q2 FCF*4*observed P/TTM FCF/share proxy",
+  "status": "conditional_market_relative_only; intrinsic_value_unverified; Q3_10Q_and_current_actual_shares_pending"
+}

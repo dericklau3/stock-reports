@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-01 Asia/Shanghai",
+  "currency": "USD",
+  "amount_unit": "USD billion; shares billion",
+  "reference_price": 152.55,
+  "reference_price_date": "2026-11-30 16:00 America/New_York regular-session close",
+  "share_proxy": 24.186,
+  "share_proxy_note": "Q3 FY27 diluted weighted average; NOT current actual outstanding. Q3 10-Q unavailable in SEC snapshot. Same conservative proxy used for current and Q3-date valuation.",
+  "cash": 29.089,
+  "marketable_debt_securities": 24.423,
+  "debt": 32.371,
+  "quarterly": [
+    {
+      "quarter": "FY2027Q1",
+      "end": "2026-04-26",
+      "published": "2026-05-20",
+      "revenue": 81.615,
+      "gross_profit": 61.157,
+      "ebit": 53.536,
+      "net_income": 58.321,
+      "ocf": 50.344,
+      "capex": 1.757,
+      "equipment_principal": 0.033,
+      "fcf": 48.554,
+      "sbc": 1.928,
+      "equity_gains_pretax": 15.936,
+      "ar": 40.71,
+      "inventory": 25.797,
+      "cash": 13.237,
+      "marketable_debt": 37.098,
+      "debt": 8.47,
+      "period_end_shares": 24.221,
+      "diluted_weighted_shares": 24.391,
+      "source": "sources/2026-12-01-q1-10q.txt"
+    },
+    {
+      "quarter": "FY2027Q2",
+      "end": "2026-07-26",
+      "published": "2026-08-26",
+      "revenue": 96.221,
+      "gross_profit": 72.142,
+      "ebit": 63.734,
+      "net_income": 59.688,
+      "ocf": 24.077,
+      "capex": 2.677,
+      "equipment_principal": 0.059,
+      "fcf": 21.341,
+      "sbc": 2.026,
+      "equity_gains_pretax": 7.771,
+      "ar": 63.059,
+      "inventory": 31.575,
+      "cash": 22.443,
+      "marketable_debt": 34.143,
+      "debt": 33.366,
+      "period_end_shares": 24.147,
+      "diluted_weighted_shares": 24.285,
+      "source": "sources/2026-12-01-q2-10q.txt"
+    },
+    {
+      "quarter": "FY2027Q3",
+      "end": "2026-10-25",
+      "published": "2026-11-17",
+      "revenue": 115.844,
+      "gross_profit": 86.676,
+      "ebit": 77.52,
+      "net_income": 65.287,
+      "ocf": 48.253,
+      "capex": 4.422,
+      "equipment_principal": 0.054,
+      "fcf": 43.777,
+      "sbc": 2.088,
+      "equity_gains_pretax": 1.767,
+      "ar": 81.033,
+      "inventory": 39.724,
+      "cash": 29.089,
+      "marketable_debt": 24.423,
+      "debt": 32.371,
+      "period_end_shares": null,
+      "diluted_weighted_shares": 24.186,
+      "source": "sources/2026-12-01-q3-supplemental.txt"
+    }
+  ],
+  "ttm_bridge": {
+    "fy2026": {
+      "revenue": 215.938,
+      "ebit": 130.387,
+      "net_income": 120.067,
+      "ocf": 102.718,
+      "fcf": 96.575
+    },
+    "fy2026_nine_months": {
+      "revenue": 147.811,
+      "ebit": 86.088,
+      "net_income": 77.107,
+      "ocf": 66.53,
+      "fcf": 61.675
+    },
+    "fy2027_nine_months": {
+      "revenue": 293.681,
+      "ebit": 194.791,
+      "net_income": 183.297,
+      "ocf": 122.675,
+      "fcf": 113.672
+    }
+  },
+  "market_observations": [
+    {
+      "date": "2026-05-21",
+      "event": "first full regular session after Q1 earnings",
+      "price": 219.51,
+      "shares": 24.221,
+      "net_cash": 41.865,
+      "ttm_ebit": 162.285,
+      "use": "background only; highest multiple excluded"
+    },
+    {
+      "date": "2026-08-27",
+      "event": "first full regular session after Q2 earnings",
+      "price": 227.98,
+      "shares": 24.147,
+      "net_cash": 23.22,
+      "ttm_ebit": 197.579,
+      "use": "bull upper; old regime cannot be assumed restored"
+    },
+    {
+      "date": "2026-11-18",
+      "event": "first full regular session after Q3 earnings",
+      "price": 150.96,
+      "shares": 24.186,
+      "net_cash": 21.141,
+      "ttm_ebit": 239.09,
+      "ttm_fcf": 148.572,
+      "use": "base and bear; share proxy, not contemporaneous actual shares"
+    }
+  ],
+  "sources": {
+    "quote": "https://finance.yahoo.com/quote/NVDA/history/",
+    "q1": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+    "q2": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+    "q3": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "supplemental": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Supplemental-Financial-Information-NVDA-2027-Q3.pdf",
+    "cfo": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+  },
+  "limits": [
+    "Conditional market-relative scenarios, not independently verified intrinsic fair value.",
+    "No future DCF or peer valuation. Mechanical annualization is a sensitivity, not a forward forecast.",
+    "No subtraction of all supply commitments as current debt. Gross guarantees are contingent and not summed into debt.",
+    "No addition of marketable equity/private investments as cash; no separate NAV assigned.",
+    "One-million USD differences between some reported quarterly sums and YTD are retained as disclosed rounding.",
+    "Q3 report-segment and platform data from CFO are rounded to 0.1B; cannot reconcile to exact million with fabricated precision."
+  ]
+}

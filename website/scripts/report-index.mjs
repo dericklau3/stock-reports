@@ -139,11 +139,12 @@ async function readReports(reportsDir) {
   const reports = [];
   for (const fileName of markdownFiles) {
     const content = await readFile(path.join(reportsDir, fileName), "utf8");
-    const dateMatch = fileName.match(/\d{4}-\d{2}-\d{2}/);
+    const title = extractTitle(content, path.basename(fileName, ".md"));
+    const dateMatch = (fileName === "deep-research.md" ? title : fileName).match(/\d{4}-\d{2}-\d{2}/);
     reports.push({
       slug: slugForReport(fileName),
       fileName,
-      title: extractTitle(content, path.basename(fileName, ".md")),
+      title,
       date: dateMatch ? dateMatch[0] : "",
       content,
     });

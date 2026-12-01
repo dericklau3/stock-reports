@@ -1,0 +1,748 @@
+[
+  {
+    "name": "q3-cfo",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+    "ok": true,
+    "chars": 21070
+  },
+  {
+    "name": "q1-10q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+    "ok": true,
+    "chars": 156999
+  },
+  {
+    "name": "q2-10q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+    "ok": true,
+    "chars": 174563
+  },
+  {
+    "name": "fy26-10k",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "ok": true,
+    "chars": 360462
+  },
+  {
+    "name": "ceo-reinstatement",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "ok": true,
+    "chars": 5459
+  },
+  {
+    "name": "compliance",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "ok": true,
+    "chars": 10402
+  },
+  {
+    "name": "quote-history",
+    "url": "https://finance.yahoo.com/quote/NVDA/history/",
+    "ok": true,
+    "chars": 21330
+  },
+  {
+    "name": "news-archive",
+    "url": "https://nvidianews.nvidia.com/news",
+    "ok": true,
+    "chars": 5466
+  },
+  {
+    "name": "cerebras",
+    "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+    "ok": true,
+    "chars": 23301
+  },
+  {
+    "name": "spacex",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "ok": true,
+    "chars": 13934
+  },
+  {
+    "name": "supply-new",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+    "ok": true,
+    "chars": 16084
+  },
+  {
+    "name": "israel",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+    "ok": true,
+    "chars": 15578
+  },
+  {
+    "name": "8k-2026-11-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "ok": true,
+    "chars": 3243
+  },
+  {
+    "name": "8k-2026-11-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+    "ok": true,
+    "chars": 4405
+  },
+  {
+    "name": "8k-2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+    "ok": true,
+    "chars": 3932
+  },
+  {
+    "name": "8k-2026-09-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+    "ok": true,
+    "chars": 8079
+  },
+  {
+    "name": "8k-2026-08-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+    "ok": true,
+    "chars": 3990
+  },
+  {
+    "name": "8k-2026-08-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+    "ok": true,
+    "chars": 9504
+  },
+  {
+    "name": "8k-2026-07-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm",
+    "ok": true,
+    "chars": 5364
+  },
+  {
+    "name": "8k-2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm",
+    "ok": true,
+    "chars": 6939
+  },
+  {
+    "name": "8k-2026-06-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm",
+    "ok": true,
+    "chars": 6740
+  },
+  {
+    "name": "8k-2026-05-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/nvda-20260520.htm",
+    "ok": true,
+    "chars": 3977
+  },
+  {
+    "name": "8k-2026-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000028/nvda-20260507.htm",
+    "ok": true,
+    "chars": 3889
+  },
+  {
+    "name": "8k-2026-04-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000026/nvda-20260424.htm",
+    "ok": true,
+    "chars": 5007
+  },
+  {
+    "name": "8k-2026-03-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000024/nvda-20260302.htm",
+    "ok": true,
+    "chars": 4886
+  },
+  {
+    "name": "8k-2026-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/nvda-20260225.htm",
+    "ok": true,
+    "chars": 4008
+  },
+  {
+    "name": "8k-2026-01-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000003/nvda-20260120.htm",
+    "ok": true,
+    "chars": 2966
+  },
+  {
+    "name": "archive-releases-1",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1",
+    "ok": true,
+    "chars": 3046
+  },
+  {
+    "name": "archive-releases-5",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=5",
+    "ok": true,
+    "chars": 2884
+  },
+  {
+    "name": "archive-releases-10",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=10",
+    "ok": true,
+    "chars": 2982
+  },
+  {
+    "name": "archive-releases-20",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=20",
+    "ok": true,
+    "chars": 2849
+  },
+  {
+    "name": "groq-partner",
+    "url": "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+    "ok": true,
+    "chars": 1206
+  },
+  {
+    "name": "openai-ohio",
+    "url": "https://openai.com/index/openai-joins-ports-pike-project/",
+    "ok": true,
+    "chars": 11185
+  },
+  {
+    "name": "google-a5x",
+    "url": "https://cloud.google.com/blog/topics/hpc/whats-new-in-hpc-and-ai-at-sc26",
+    "ok": true,
+    "chars": 9513
+  },
+  {
+    "name": "amkor-partner",
+    "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-and-nvidia-advance-strategic-partnership-ai",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bis-h200",
+    "url": "https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+    "ok": true,
+    "chars": 3786
+  },
+  {
+    "name": "archive-releases-2",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=2",
+    "ok": true,
+    "chars": 2868,
+    "first_date": "December 01, 2026",
+    "last_date": "November 23, 2026"
+  },
+  {
+    "name": "archive-releases-3",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=3",
+    "ok": true,
+    "chars": 2971,
+    "first_date": "November 16, 2026",
+    "last_date": "November 10, 2026"
+  },
+  {
+    "name": "archive-releases-4",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=4",
+    "ok": true,
+    "chars": 2871,
+    "first_date": "November 10, 2026",
+    "last_date": "November 08, 2026"
+  },
+  {
+    "name": "archive-releases-6",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=6",
+    "ok": true,
+    "chars": 2891,
+    "first_date": "October 28, 2026",
+    "last_date": "October 21, 2026"
+  },
+  {
+    "name": "archive-releases-7",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=7",
+    "ok": true,
+    "chars": 2975,
+    "first_date": "October 21, 2026",
+    "last_date": "October 21, 2026"
+  },
+  {
+    "name": "archive-releases-8",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=8",
+    "ok": true,
+    "chars": 2994,
+    "first_date": "October 21, 2026",
+    "last_date": "October 21, 2026"
+  },
+  {
+    "name": "archive-releases-9",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=9",
+    "ok": true,
+    "chars": 2916,
+    "first_date": "October 20, 2026",
+    "last_date": "October 15, 2026"
+  },
+  {
+    "name": "archive-releases-11",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=11",
+    "ok": true,
+    "chars": 2807,
+    "first_date": "October 12, 2026",
+    "last_date": "October 05, 2026"
+  },
+  {
+    "name": "archive-releases-12",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=12",
+    "ok": true,
+    "chars": 2848,
+    "first_date": "October 02, 2026",
+    "last_date": "September 24, 2026"
+  },
+  {
+    "name": "archive-releases-13",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=13",
+    "ok": true,
+    "chars": 2813,
+    "first_date": "October 08, 2026",
+    "last_date": "September 30, 2026"
+  },
+  {
+    "name": "archive-releases-14",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=14",
+    "ok": true,
+    "chars": 2853,
+    "first_date": "September 30, 2026",
+    "last_date": "September 21, 2026"
+  },
+  {
+    "name": "archive-releases-15",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=15",
+    "ok": true,
+    "chars": 2910,
+    "first_date": "September 21, 2026",
+    "last_date": "September 15, 2026"
+  },
+  {
+    "name": "archive-releases-16",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=16",
+    "ok": true,
+    "chars": 2774,
+    "first_date": "September 15, 2026",
+    "last_date": "September 09, 2026"
+  },
+  {
+    "name": "archive-releases-17",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=17",
+    "ok": true,
+    "chars": 2684,
+    "first_date": "September 03, 2026",
+    "last_date": "July 26, 2026"
+  },
+  {
+    "name": "archive-releases-18",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=18",
+    "ok": true,
+    "chars": 2860,
+    "first_date": "August 25, 2026",
+    "last_date": "August 17, 2026"
+  },
+  {
+    "name": "archive-releases-19",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=19",
+    "ok": true,
+    "chars": 2926,
+    "first_date": "August 14, 2026",
+    "last_date": "August 06, 2026"
+  },
+  {
+    "name": "archive-releases-21",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=21",
+    "ok": true,
+    "chars": 2952,
+    "first_date": "July 26, 2026",
+    "last_date": "July 21, 2026"
+  },
+  {
+    "name": "archive-releases-22",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=22",
+    "ok": true,
+    "chars": 2897,
+    "first_date": "July 21, 2026",
+    "last_date": "July 15, 2026"
+  },
+  {
+    "name": "archive-releases-23",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=23",
+    "ok": true,
+    "chars": 2855,
+    "first_date": "July 15, 2026",
+    "last_date": "July 06, 2026"
+  },
+  {
+    "name": "archive-releases-24",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=24",
+    "ok": true,
+    "chars": 2852,
+    "first_date": "July 02, 2026",
+    "last_date": "June 29, 2026"
+  },
+  {
+    "name": "archive-releases-25",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=25",
+    "ok": true,
+    "chars": 2799,
+    "first_date": "June 25, 2026",
+    "last_date": "June 22, 2026"
+  },
+  {
+    "name": "archive-releases-26",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=26",
+    "ok": true,
+    "chars": 2749,
+    "first_date": "June 22, 2026",
+    "last_date": "June 16, 2026"
+  },
+  {
+    "name": "archive-releases-27",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=27",
+    "ok": true,
+    "chars": 2760,
+    "first_date": "June 16, 2026",
+    "last_date": "June 07, 2026"
+  },
+  {
+    "name": "archive-releases-28",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=28",
+    "ok": true,
+    "chars": 2938,
+    "first_date": "June 07, 2026",
+    "last_date": "June 03, 2026"
+  },
+  {
+    "name": "archive-releases-29",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=29",
+    "ok": true,
+    "chars": 2947,
+    "first_date": "June 03, 2026",
+    "last_date": "May 31, 2026"
+  },
+  {
+    "name": "archive-releases-30",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=30",
+    "ok": true,
+    "chars": 2646,
+    "first_date": "May 31, 2026",
+    "last_date": "May 31, 2026"
+  },
+  {
+    "name": "archive-releases-31",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=31",
+    "ok": true,
+    "chars": 2582,
+    "first_date": "May 31, 2026",
+    "last_date": "May 21, 2026"
+  },
+  {
+    "name": "archive-releases-32",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=32",
+    "ok": true,
+    "chars": 2811,
+    "first_date": "May 21, 2026",
+    "last_date": "May 10, 2026"
+  },
+  {
+    "name": "archive-releases-33",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=33",
+    "ok": true,
+    "chars": 2839,
+    "first_date": "May 08, 2026",
+    "last_date": "April 29, 2026"
+  },
+  {
+    "name": "archive-releases-34",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=34",
+    "ok": true,
+    "chars": 2745,
+    "first_date": "April 28, 2026",
+    "last_date": "April 16, 2026"
+  },
+  {
+    "name": "archive-releases-35",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=35",
+    "ok": true,
+    "chars": 2877,
+    "first_date": "April 15, 2026",
+    "last_date": "March 26, 2026"
+  },
+  {
+    "name": "archive-releases-36",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=36",
+    "ok": true,
+    "chars": 2760,
+    "first_date": "March 26, 2026",
+    "last_date": "March 17, 2026"
+  },
+  {
+    "name": "archive-releases-37",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=37",
+    "ok": true,
+    "chars": 3123,
+    "first_date": "March 17, 2026",
+    "last_date": "March 16, 2026"
+  },
+  {
+    "name": "archive-releases-38",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=38",
+    "ok": true,
+    "chars": 2963,
+    "first_date": "March 16, 2026",
+    "last_date": "March 16, 2026"
+  },
+  {
+    "name": "archive-releases-39",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=39",
+    "ok": true,
+    "chars": 2695,
+    "first_date": "March 16, 2026",
+    "last_date": "March 10, 2026"
+  },
+  {
+    "name": "archive-releases-40",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=40",
+    "ok": true,
+    "chars": 2920,
+    "first_date": "March 10, 2026",
+    "last_date": "February 28, 2026"
+  },
+  {
+    "name": "archive-releases-41",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=41",
+    "ok": true,
+    "chars": 2888,
+    "first_date": "February 28, 2026",
+    "last_date": "February 17, 2026"
+  },
+  {
+    "name": "archive-releases-42",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=42",
+    "ok": true,
+    "chars": 2852,
+    "first_date": "February 17, 2026",
+    "last_date": "February 04, 2026"
+  },
+  {
+    "name": "archive-releases-43",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=43",
+    "ok": true,
+    "chars": 2983,
+    "first_date": "February 03, 2026",
+    "last_date": "January 22, 2026"
+  },
+  {
+    "name": "archive-releases-44",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=44",
+    "ok": true,
+    "chars": 2983,
+    "first_date": "January 22, 2026",
+    "last_date": "January 09, 2026"
+  },
+  {
+    "name": "archive-releases-45",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=45",
+    "ok": true,
+    "chars": 2988,
+    "first_date": "January 08, 2026",
+    "last_date": "January 05, 2026"
+  },
+  {
+    "name": "archive-releases-46",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=46",
+    "ok": true,
+    "chars": 3001,
+    "first_date": "January 05, 2026",
+    "last_date": "January 05, 2026"
+  },
+  {
+    "name": "archive-releases-47",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=47",
+    "ok": true,
+    "chars": 2840,
+    "first_date": "January 01, 2026",
+    "last_date": "December 15, 2025"
+  },
+  {
+    "name": "archive-releases-48",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=48",
+    "ok": true,
+    "chars": 2801,
+    "first_date": "December 15, 2025",
+    "last_date": "December 04, 2025"
+  },
+  {
+    "name": "archive-releases-49",
+    "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=49",
+    "ok": true,
+    "chars": 2894,
+    "first_date": "December 03, 2025",
+    "last_date": "November 20, 2025"
+  },
+  {
+    "name": "synopsys",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design",
+    "ok": true,
+    "chars": 21741,
+    "first_date": "December 1, 2025",
+    "last_date": "December 1, 2026"
+  },
+  {
+    "name": "lumentum",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology",
+    "ok": true,
+    "chars": 17200,
+    "first_date": "March 2, 2026",
+    "last_date": "December 27, 2025"
+  },
+  {
+    "name": "coherent",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
+    "ok": true,
+    "chars": 17223,
+    "first_date": "March 2, 2026",
+    "last_date": "December 31, 2025"
+  },
+  {
+    "name": "marvell",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion",
+    "ok": true,
+    "chars": 17553,
+    "first_date": "March 31, 2026",
+    "last_date": "January 31, 2026"
+  },
+  {
+    "name": "coreweave",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories",
+    "ok": true,
+    "chars": 16489,
+    "first_date": "January 26, 2026",
+    "last_date": "September 30, 2025"
+  },
+  {
+    "name": "corning",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-corning-announce-long-term-partnership-to-strengthen-us-manufacturing-for-ai-infrastructure",
+    "ok": true,
+    "chars": 25531,
+    "first_date": "May 6, 2026",
+    "last_date": "December 1, 2026"
+  },
+  {
+    "name": "sk",
+    "url": "https://nvidianews.nvidia.com/news/sk-group-and-nvidia-expand-strategic-partnership-across-ai-factories-and-next-generation-memory",
+    "ok": true,
+    "chars": 16268,
+    "first_date": "July 24, 2026",
+    "last_date": "December 1, 2026"
+  },
+  {
+    "name": "aws",
+    "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+    "ok": true,
+    "chars": 20011,
+    "first_date": "August 26, 2026",
+    "last_date": "December 1, 2026"
+  },
+  {
+    "name": "q1-cfo",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27cfocommentary.htm",
+    "ok": true,
+    "chars": 15637,
+    "first_date": "May 18, 2026",
+    "last_date": "April 27, 2026"
+  },
+  {
+    "name": "q2-cfo",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm",
+    "ok": true,
+    "chars": 19722,
+    "first_date": "July 26, 2026",
+    "last_date": "July 27, 2026"
+  },
+  {
+    "name": "fy26-cfo",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm",
+    "ok": true,
+    "chars": 18528,
+    "first_date": "January 26, 2026",
+    "last_date": "January 26, 2026"
+  },
+  {
+    "name": "q3-transcript",
+    "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+    "ok": true,
+    "chars": 46223,
+    "note": "pdftotext unavailable; PDF text extracted with pypdf instead"
+  },
+  {
+    "name": "iren",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure",
+    "ok": true,
+    "chars": 16724
+  },
+  {
+    "name": "ssi",
+    "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership",
+    "ok": true,
+    "chars": 10926
+  },
+  {
+    "name": "thinking-machines",
+    "url": "https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/",
+    "ok": true,
+    "chars": 3039
+  },
+  {
+    "name": "groq-production",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
+    "ok": true,
+    "chars": 14473
+  },
+  {
+    "name": "financing",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital",
+    "ok": true,
+    "chars": 50543
+  },
+  {
+    "name": "supply-oct",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+    "ok": true,
+    "chars": 12913
+  },
+  {
+    "name": "repurchase",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase",
+    "ok": true,
+    "chars": 9210
+  },
+  {
+    "name": "ceo-transition",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "ok": true,
+    "chars": 5807
+  },
+  {
+    "name": "board-investigation",
+    "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+    "ok": true,
+    "chars": 3013
+  },
+  {
+    "name": "us-manufacturing",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+    "ok": true,
+    "chars": 18094
+  },
+  {
+    "name": "q3-earnings",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "ok": true
+  },
+  {
+    "name": "q3-supplemental",
+    "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Supplemental-Financial-Information-NVDA-2027-Q3.pdf",
+    "ok": true
+  },
+  {
+    "name": "sec-submissions",
+    "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "ok": true
+  }
+]

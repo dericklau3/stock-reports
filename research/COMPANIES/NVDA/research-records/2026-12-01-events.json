@@ -1,0 +1,202 @@
+[
+  {
+    "date": "2025-12-01",
+    "title": "向 Synopsys 投资 20 亿美元",
+    "preview": "以实际股权投资推进工程软件与 GPU 的结合。",
+    "announcement": "已投资 Synopsys 普通股 20 亿美元，并扩大多年技术与市场合作。",
+    "impact": "这是一笔已披露的资本配置，不是 NVIDIA 新增销售；后续价值取决于软件采用和投资回报。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2025-12-24",
+    "title": "取得 Groq 技术许可并吸纳团队",
+    "preview": "大额技术交易补足低延迟推理能力。",
+    "announcement": "Groq 当日宣布非独占技术许可和部分团队加入 NVIDIA；FY2026 10-K 附注2随后披露总对价约170亿美元，其中130亿美元交割支付、40亿美元含融资成分延后支付。",
+    "impact": "没有收购 Groq 的客户合同、现有产品或股权。应检验技术整合的商业回报，不能称为把 Groq 全公司收入并表。",
+    "source": "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-01-13",
+    "title": "H200 对华许可改为附条件逐案审查",
+    "preview": "出口路径放宽，但获准出口不等于获准进口或收到付款。",
+    "announcement": "BIS 宣布对 H200 等产品按安全条件逐案审查；最终规则于01-15公布。",
+    "impact": "影响可服务市场；并非无限制放开，也不能据此给中国收入无条件估值。",
+    "source": "https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-01-26",
+    "title": "向 CoreWeave 投资 20 亿美元",
+    "preview": "NVIDIA 对重要算力客户的股权与建设支持进一步加深。",
+    "announcement": "以每股87.20美元投资 CoreWeave A类普通股20亿美元，合作目标为2030年前支持超过5GW AI工厂。",
+    "impact": "股权投资已披露，5GW仍是建设目标。客户既购买设备又获得供应商资本，须分别追踪真实回款与投资风险。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-03-02",
+    "title": "向 Lumentum 投资并锁定光学供应",
+    "preview": "20 亿美元投资叠加多年采购与产能权利。",
+    "announcement": "宣布向 Lumentum 投资20亿美元，协议还包含数十亿美元采购承诺及未来产能使用权，合作非独占。",
+    "impact": "由现货采购走向出资支持供应商扩产，改善供给保障，也增加资本占用；不是新增芯片销售。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-03-02",
+    "title": "向 Coherent 投资并取得光学产能权利",
+    "preview": "另一笔 20 亿美元投资支持下一代互联。",
+    "announcement": "宣布向 Coherent 投资20亿美元，另有多年采购承诺和未来供应权利，协议非独占。",
+    "impact": "与 Lumentum 为不同交易，不能合并后漏记；经济效果取决于有效产出、技术路线及需求兑现。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-03-31",
+    "title": "投资 Marvell 并扩大 NVLink Fusion",
+    "preview": "20 亿美元投资把定制芯片纳入互联生态。",
+    "announcement": "宣布已向 Marvell 投资20亿美元，合作覆盖定制XPU、互联及硅光。",
+    "impact": "可在客户使用定制芯片时保留互联和系统机会，但不等于 NVIDIA GPU 份额不会下降；未披露保底销售额。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-05-07",
+    "title": "取得 IREN 条件性股权购买权",
+    "preview": "客户扩张合作同时带来最高 21 亿美元投资选择权。",
+    "announcement": "IREN授予五年内按70美元购买最多3000万股的权利；双方拟支持最多5GW基础设施，行权受条件约束。",
+    "impact": "21亿美元为全部行权所需资金，不是已支付投资；建设目标也不是 NVIDIA 已确认订单或收入。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-05-20",
+    "title": "大幅提高股息并新增回购授权",
+    "preview": "资本回报与扩张支出开始争夺更多现金。",
+    "announcement": "Q1公告披露董事会05-18新增800亿美元回购授权，季度股息从每股0.01美元提高至0.25美元。",
+    "impact": "分红提高是现金分配变化；回购授权不等于已经买回或注销相同金额股票。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-06-18",
+    "title": "完成 250 亿美元债券融资",
+    "preview": "新增有息负债，不能继续沿用早期低债务估值。",
+    "announcement": "06-18完成七档合计250亿美元票据发行，票息4.25%至5.625%，到期日覆盖2028至2056年；相关承销协议日期为06-15，招股补充文件06-17提交。",
+    "impact": "融资扩大流动性，也增加债务和利息；本次净现金桥接采用最新披露债务，不将募集款重复加回。",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-07-24",
+    "title": "与 SK 扩大内存和 AI 工厂合作",
+    "preview": "核心内存保障与客户建厂计划进一步绑定。",
+    "announcement": "双方签署意向书，涵盖 SK Telecom 最高2GW工厂及 SK hynix 长期内存供应与共同开发；集团倡议规模超过5000亿美元。",
+    "impact": "该倡议涉及核心HBM供给及大型客户建设，列为核心关系变化；5000亿美元不是 NVIDIA 合同收入，最低采购量和完整约束条款未公开。",
+    "source": "https://nvidianews.nvidia.com/news/sk-group-and-nvidia-expand-strategic-partnership-across-ai-factories-and-next-generation-memory",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-08-10",
+    "title": "拟建立大型第三方算力融资平台",
+    "preview": "客户需求之外，融资条件成为销售扩张的重要前提。",
+    "announcement": "与 Apollo、BlackRock、Blackstone、Brookfield、Goldman Sachs、KKR 签署MOU，目标逐步动员超过5000亿美元第三方资金，仍待正式协议。",
+    "impact": "改变的是融资组织方式和潜在风险链条；资金目标不是到账额，不是 NVIDIA 自有支出，也不是已锁定销售。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-08-17",
+    "title": "为 Ohio 算力园区提供信用支持",
+    "preview": "硬件供应商开始承担客户基础设施的长期信用风险。",
+    "announcement": "与 SB Energy、OpenAI 相关项目初期覆盖4.25GW，附进一步扩张选择权；Q3 CFO更新该项目最大担保敞口为1050亿美元，首期预计FY2029生效，逐栋启用。",
+    "impact": "担保与 OpenAI 租金履行相联系，1050亿美元不是当期损失；不能把未来设备销售和担保尾部风险拆开判断。",
+    "source": "https://openai.com/index/openai-joins-ports-pike-project/",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-08-24",
+    "title": "Groq 3 LPX 进入全面生产",
+    "preview": "此前技术交易开始出现可核查的产品兑现。",
+    "announcement": "宣布交互式推理加速器全面生产，Nebius为首家采用云；其生产Token Factory部署仍需核实实际规模和收费。",
+    "impact": "把技术许可推进到产品供给，但没有公开独立收入、毛利或投资回收，不能将跑分直接变成新增利润。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-09-03",
+    "title": "披露拟收购 Hugging Face",
+    "preview": "约 119 亿美元股东对价，加最高约 10 亿美元留任计划。",
+    "announcement": "SEC于09-03公开披露09-02签署的交易；仍待监管等条件，预计2027上半年交割，并承诺平台保持开放、继续支持其他芯片厂商。",
+    "impact": "将进一步影响开发工具分发和资本配置；尚未交割，不计已实现并表收入或协同利润。",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-09-28",
+    "title": "再增加 1500 亿美元回购授权",
+    "preview": "公布剩余额度达 2350 亿美元。",
+    "announcement": "公司公告董事会新增1500亿美元额度，计划至FY2028使用剩余额度；Q3末剩余授权更新为2273亿美元。",
+    "impact": "授权只是选择权；实际现金回购与员工股权发行共同决定每股价值，不能按全部额度提前减少股数。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-10-21",
+    "title": "预付款支持封装、基板及测试扩产",
+    "preview": "保障下一代交付，同时增加未来履约与库存风险。",
+    "announcement": "10-21披露KYEC获11亿美元产能预订款等安排；11-17补充Kinsus、Samsung Electro-Mechanics等多年协议及Amkor相关累计近30亿美元协议；12-01美国制造稿继续描述建设计划。",
+    "impact": "这些是资金与产能权利的实质安排，不把合作方投资总额或就业目标记为 NVIDIA 收入；各扩产节点仍待有效产出验证。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-11-08",
+    "title": "董事会调查、CEO 离任后复任",
+    "preview": "领导连续性恢复，调查与合规风险仍未关闭。",
+    "announcement": "11-08启动独立调查；11-12公告及8-K披露黄仁勋于11-11辞去总裁、CEO与董事职务，Colette Kress任临时CEO；11-23公告及8-K披露其于11-22复任，Harvey Jones继续任董事长。",
+    "impact": "复任公告同时明确独立调查继续，并将配合政府调查与问询。董事会关于复任安全性的判断不等于全部调查结案，也不应据此推定违法或财务造假。",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-11-16",
+    "title": "美国把管制延伸至远程云端访问",
+    "preview": "海外机房并不能自动绕开终端用户限制。",
+    "announcement": "BIS于11-16宣布远程访问临时最终规则，官方说明11-19生效；NVIDIA于11-30宣布强化合规、非美国Neocloud的Fleet Intelligence和出货后核验措施。",
+    "impact": "风险从芯片物理出口延伸至部分云服务访问，影响客户审核与可销售市场；具体合同影响须逐项核查，不将整类海外收入一律归零。",
+    "source": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+    "classification": "A",
+    "section": 1
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Rubin 首季销售兑现，Q4 毛利指引转弱",
+    "preview": "增长继续，但市场需同时处理披露和现金质量风险。",
+    "announcement": "Q3财报及电话会称Rubin首季贡献近200亿美元收入；Q4营收指引1300亿美元±3%，包含额外一周，毛利率指引降至71%—72%。公司表示10-Q将在未来数周提交。",
+    "impact": "量产已产生收入，不能再写成纯计划；指引仍非已实现业绩。Q3 10-Q尚未在本次SEC快照出现，不能把新闻稿和补充材料当作完整10-Q。",
+    "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "classification": "A",
+    "section": 1
+  }
+]

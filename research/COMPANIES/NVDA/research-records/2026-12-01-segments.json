@@ -1,0 +1,99 @@
+{
+  "unit": "USD billion",
+  "sources": [
+    "sources/2026-12-01-q1-10q.txt",
+    "sources/2026-12-01-q2-10q.txt",
+    "sources/2026-12-01-q2-cfo.txt",
+    "sources/2026-12-01-q3-cfo.txt"
+  ],
+  "rows": [
+    {
+      "name": "Compute & Networking",
+      "hierarchy": "报告分部",
+      "fy27q1": 74.55,
+      "fy27q2": 88.299,
+      "fy27q3_rounded": 106.0,
+      "fy26q3_rounded": 50.9,
+      "latest_qoq_calculated_from_displayed_values_pct": 20.046659645069575,
+      "latest_yoy_calculated_from_rounded_values_pct": 108.25147347740666,
+      "cfo_published_yoy_pct": 108,
+      "cfo_published_qoq_pct": 20
+    },
+    {
+      "name": "Graphics",
+      "hierarchy": "报告分部",
+      "fy27q1": 7.065,
+      "fy27q2": 7.922,
+      "fy27q3_rounded": 9.8,
+      "fy26q3_rounded": 6.1,
+      "latest_qoq_calculated_from_displayed_values_pct": 23.706134814440816,
+      "latest_yoy_calculated_from_rounded_values_pct": 60.65573770491805,
+      "cfo_published_yoy_pct": 62,
+      "cfo_published_qoq_pct": 25
+    },
+    {
+      "name": "Data Center",
+      "hierarchy": "市场平台小计；不得加到报告分部",
+      "fy27q1": 75.246,
+      "fy27q2": 89.023,
+      "fy27q3_rounded": 107.6,
+      "fy26q3_rounded": 51.2,
+      "latest_qoq_calculated_from_displayed_values_pct": 20.86764094672162,
+      "latest_yoy_calculated_from_rounded_values_pct": 110.15624999999996,
+      "cfo_published_yoy_pct": 110,
+      "cfo_published_qoq_pct": 21
+    },
+    {
+      "name": "Hyperscale",
+      "hierarchy": "Data Center子项",
+      "fy27q1": 43.05,
+      "fy27q2": 48.71,
+      "fy27q3_rounded": 60.1,
+      "fy26q3_rounded": 35.1,
+      "latest_qoq_calculated_from_displayed_values_pct": 23.383288852391715,
+      "latest_yoy_calculated_from_rounded_values_pct": 71.22507122507122,
+      "cfo_published_yoy_pct": 71,
+      "cfo_published_qoq_pct": 23
+    },
+    {
+      "name": "ACIE",
+      "hierarchy": "Data Center子项",
+      "fy27q1": 32.196,
+      "fy27q2": 40.313,
+      "fy27q3_rounded": 47.5,
+      "fy26q3_rounded": 16.1,
+      "latest_qoq_calculated_from_displayed_values_pct": 17.827995931833396,
+      "latest_yoy_calculated_from_rounded_values_pct": 195.0310559006211,
+      "cfo_published_yoy_pct": 195,
+      "cfo_published_qoq_pct": 18
+    },
+    {
+      "name": "Edge Computing",
+      "hierarchy": "市场平台，Q3内各子业务金额未独立披露",
+      "fy27q1": 6.369,
+      "fy27q2": 7.198,
+      "fy27q3_rounded": 8.2,
+      "fy26q3_rounded": 5.8,
+      "latest_qoq_calculated_from_displayed_values_pct": 13.920533481522623,
+      "latest_yoy_calculated_from_rounded_values_pct": 41.37931034482758,
+      "cfo_published_yoy_pct": 42,
+      "cfo_published_qoq_pct": 14
+    }
+  ],
+  "reconciliations": {
+    "q1_report_segments": 81.615,
+    "q2_report_segments": 96.221,
+    "q3_report_segments_rounded": 115.8,
+    "q3_market_platforms_rounded": 115.8,
+    "q3_data_center_submarkets_rounded": 107.6,
+    "q3_consolidated_precise": 115.844,
+    "q3_rounded_vs_precise_difference": 0.044,
+    "q3_geographic_total": 115.844
+  },
+  "unresolved": [
+    "Q3 CFO gives Graphics QoQ 25%, but 9.8/7.922-1=23.71%. Even Q3 rounding range9.75..9.85 implies23.08..24.34%, so this discrepancy is not fully explained by Q3 rounding alone. Do not silently alter the original or fabricate million-precision segment data. Q3 10-Q pending.",
+    "Q3 segment operating profits, allocation bridge and current no-intersegment-transaction assertion not independently updated; Q2 no-intersegment statement applies to Q2 only.",
+    "Q3 platform sub-business amounts (gaming, professional visualization, automotive, robotics and software) are not separately provided in the materials obtained; no zeros inferred."
+  ],
+  "classification_changes": "FY27 new market-platform framework; Q2 reclassified a customer ACIE to Hyperscale and restated prior periods. Q1 platform values here use Q2 restated comparison. Geographic revenue is customer headquarters, not final shipment geography."
+}
