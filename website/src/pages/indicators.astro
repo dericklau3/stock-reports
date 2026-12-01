@@ -1,0 +1,169 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="指标解释 · Stock Reports" pageType="indicators" description="用简单的语言和实际计算例子理解 EPS、PE 和 Forward PE。">
+  <section class="indicator-guide" aria-labelledby="indicator-title">
+    <header class="guide-intro">
+      <p class="eyebrow">FINANCIAL INDICATORS</p>
+      <h1 id="indicator-title">指标解释</h1>
+      <p class="lede">不需要金融基础，通过简单的例子理解股票的盈利能力与估值。点击指标标题展开，再点击即可收起。</p>
+    </header>
+
+    <div class="guide-list">
+      <details class="indicator-card" id="eps">
+        <summary><span class="term"><strong>EPS</strong><span>每股收益 · Earnings Per Share</span></span><span class="preview">每一股股票赚了多少钱</span></summary>
+        <div class="explanation">
+          <p>EPS 衡量公司的每股盈利能力。简单来说，把公司赚到的净利润平均分到每一股股票上，就是每股收益。</p>
+          <div class="formula">EPS = 归属于普通股股东的净利润 ÷ 加权平均普通股数量</div>
+          <h2>举个例子</h2>
+          <p>假设一家科技公司一年收入 100 亿美元，扣除成本、费用和税费等支出后，净利润为 20 亿美元，且全部归属于普通股股东。全年平均有 10 亿股普通股。</p>
+          <div class="formula">20 亿美元 ÷ 10 亿股 = 2 美元 / 股</div>
+          <p>这意味着每股对应 2 美元的利润。假设你持有 100 股，对应的利润就是 200 美元，但这不是你实际收到的分红。</p>
+          <h2>什么会影响 EPS？</h2>
+          <div class="table-scroll"><table><thead><tr><th scope="col">情况</th><th scope="col">净利润</th><th scope="col">平均股数</th><th scope="col">EPS</th></tr></thead><tbody>
+            <tr><th scope="row">初始状态</th><td>20 亿美元</td><td>10 亿股</td><td>$2.00</td></tr>
+            <tr><th scope="row">盈利增长</th><td>30 亿美元</td><td>10 亿股</td><td>$3.00</td></tr>
+            <tr><th scope="row">盈利下降</th><td>10 亿美元</td><td>10 亿股</td><td>$1.00</td></tr>
+            <tr><th scope="row">股票回购</th><td>20 亿美元</td><td>8 亿股</td><td>$2.50</td></tr>
+            <tr><th scope="row">股票增发</th><td>20 亿美元</td><td>12.5 亿股</td><td>$1.60</td></tr>
+          </tbody></table></div>
+          <p>即使净利润不增长，股票回购减少股数也可能提高 EPS。因此要分清 EPS 增长是来自公司更赚钱，还是股数减少。上表假设其他因素不变。</p>
+          <h2>EPS 是不是每个季度都会变？</h2>
+          <p>季度 EPS 通常在每次财报公布时更新。股票软件计算普通 PE 时，通常使用过去 12 个月的 EPS（TTM），可以近似理解为最近四个季度的 EPS 之和。</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">季度</th><th scope="col">EPS</th><th scope="col">旧 TTM</th><th scope="col">新 TTM</th></tr></thead><tbody>
+            <tr><th scope="row">2025 Q1</th><td>$1.00</td><td>计入</td><td class="removed">移除</td></tr>
+            <tr><th scope="row">2025 Q2</th><td>$1.20</td><td>计入</td><td>计入</td></tr>
+            <tr><th scope="row">2025 Q3</th><td>$1.50</td><td>计入</td><td>计入</td></tr>
+            <tr><th scope="row">2025 Q4</th><td>$1.80</td><td>计入</td><td>计入</td></tr>
+            <tr><th scope="row">2026 Q1</th><td>$2.00</td><td>未公布</td><td class="positive">新增</td></tr>
+          </tbody><tfoot><tr><th scope="row" colspan="2">EPS（TTM）</th><td>$5.50</td><td>$6.50</td></tr></tfoot></table></div>
+          <p>新财报公布后，移除最早一个季度，加入最新季度。假设股价保持 100 美元，PE 就从 100 ÷ 5.50 ≈ 18.18 倍降到 100 ÷ 6.50 ≈ 15.38 倍。也就是说，股价不跌，公司也能靠盈利增长降低估值倍数。</p>
+          <h2>财报里常见的 EPS 类型</h2>
+          <div class="table-scroll"><table><thead><tr><th scope="col">指标</th><th scope="col">通俗解释</th></tr></thead><tbody>
+            <tr><th scope="row">Basic EPS</th><td>基本每股收益，按加权平均普通股数计算。</td></tr>
+            <tr><th scope="row">Diluted EPS</th><td>稀释每股收益，考虑期权等潜在股份增加的影响。</td></tr>
+            <tr><th scope="row">Adjusted EPS</th><td>调整后每股收益，剔除指定的费用或收益；注意具体调整项。</td></tr>
+            <tr><th scope="row">EPS (TTM)</th><td>过去 12 个月实际每股收益。</td></tr>
+            <tr><th scope="row">Forward EPS / EPS Estimate</th><td>未来某一期间预计的每股收益，预测可能随时更新。</td></tr>
+          </tbody></table></div>
+          <h2>为什么财报公布时要看 EPS？</h2>
+          <p>如果分析师预计季度 EPS 为 $1.20，实际为 $1.50，那么实际收益超出预期 25%。但股价不一定上涨，因为还取决于营收、未来业绩指引和估值。比较时要使用相同期间、相同会计口径。</p>
+          <p class="takeaway"><strong>记住：</strong>对同一家公司，重点关注 EPS 同比、环比、是否超预期，以及增长的原因。不同公司股数不同，不能只凭 EPS 的绝对数值比较谁更赚钱。</p>
+        </div>
+      </details>
+
+      <details class="indicator-card" id="pe">
+        <summary><span class="term"><strong>PE</strong><span>市盈率 · Price to Earnings Ratio</span></span><span class="preview">当前股价是过去盈利的多少倍</span></summary>
+        <div class="explanation">
+          <p>PE 用来衡量当前股价相对于公司已经实现的盈利贵不贵。这里的普通 PE 指以过去 12 个月实际 EPS 计算的滚动市盈率。</p>
+          <div class="formula">PE = 当前股价 ÷ EPS（TTM）</div>
+          <p>也可以用公司总市值除以过去 12 个月归属于普通股股东的净利润作直观近似，股数口径一致时二者相当。</p>
+          <h2>举个例子</h2>
+          <p>假设一家公司的市值为 100 亿美元，过去 12 个月净利润为 5 亿美元，且全部归属于普通股股东。</p>
+          <div class="formula">100 亿 ÷ 5 亿 = 20 倍</div>
+          <p>PE 为 20 倍，意味着你愿意花 20 美元，购买公司每年 1 美元的当前盈利能力。假设盈利一直不变，累计 20 年的利润才相当于现在的市值，但这不代表你一定能在 20 年收回本金，因为公司不一定会把利润全部分红。</p>
+          <h2>PE 为什么每天变化？</h2>
+          <div class="table-scroll"><table><thead><tr><th scope="col">情况</th><th scope="col">股价</th><th scope="col">EPS（TTM）</th><th scope="col">PE</th></tr></thead><tbody>
+            <tr><th scope="row">初始状态</th><td>$100</td><td>$5</td><td>20 倍</td></tr>
+            <tr><th scope="row">股价上涨</th><td>$150</td><td>$5</td><td>30 倍</td></tr>
+            <tr><th scope="row">盈利增长，股价不变</th><td>$100</td><td>$10</td><td>10 倍</td></tr>
+          </tbody></table></div>
+          <p>股价在交易时段不断变化，实际 EPS 通常每季度更新，因此 PE 会随两者变化。</p>
+          <h2>PE 越低越好吗？</h2>
+          <p>不一定。一家 PE 只有 5 倍的公司可能正在衰退；另一家 PE 为 50 倍的公司可能具有很强的增长潜力。没有适用于所有行业的合理 PE 标准，需要结合历史估值、同行业公司和盈利增长情况来判断。</p>
+          <p class="takeaway"><strong>记住：</strong>PE 看的是已经发生的盈利。公司亏损或 EPS 为零时，PE 通常显示为 N/A 或负数，不适合用来判断估值高低。</p>
+        </div>
+      </details>
+
+      <details class="indicator-card" id="forward-pe">
+        <summary><span class="term"><strong>Forward PE</strong><span>远期市盈率 · Forward Price to Earnings Ratio</span></span><span class="preview">当前股价是未来预期盈利的多少倍</span></summary>
+        <div class="explanation">
+          <p>Forward PE 看的是未来预计能赚多少钱，而不是过去已经赚了多少钱。通常使用未来 12 个月或下一财年的预期 EPS，具体取决于数据平台。</p>
+          <div class="formula">Forward PE = 当前股价 ÷ 未来预计 EPS</div>
+          <h2>举个例子</h2>
+          <p>还是市值为 100 亿美元的那家公司。过去 12 个月赚了 5 亿美元，假设分析师预计未来 12 个月净利润增长到 10 亿美元，且股数不变。</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">指标</th><th scope="col">计算</th><th scope="col">结果</th></tr></thead><tbody>
+            <tr><th scope="row">PE</th><td>100 亿 ÷ 5 亿</td><td>20 倍</td></tr>
+            <tr><th scope="row">Forward PE</th><td>100 亿 ÷ 10 亿</td><td>10 倍</td></tr>
+          </tbody></table></div>
+          <div class="profit-bars" aria-label="过去利润 5 亿美元，未来预计利润 10 亿美元">
+            <div><span>过去利润</span><div class="bar-track"><div class="bar past"></div></div><strong>5 亿美元</strong></div>
+            <div><span>预期利润</span><div class="bar-track"><div class="bar future"></div></div><strong>10 亿美元</strong></div>
+          </div>
+          <p>即使股价没有变化，如果未来盈利真的翻倍，按现在的价格计算，未来盈利对应的市盈率就只有 10 倍。这也是成长型公司当前 PE 较高却仍受到投资者关注的原因之一。</p>
+          <h2>如何对比 PE 和 Forward PE？</h2>
+          <div class="table-scroll"><table><thead><tr><th scope="col">PE</th><th scope="col">Forward PE</th><th scope="col">通俗理解</th></tr></thead><tbody>
+            <tr><td>20 倍</td><td>10 倍</td><td>预计盈利增长</td></tr>
+            <tr><td>20 倍</td><td>20 倍</td><td>预计盈利基本不变</td></tr>
+            <tr><td>20 倍</td><td>50 倍</td><td>预计盈利下降</td></tr>
+            <tr><td>100 倍</td><td>20 倍</td><td>预计盈利大幅改善，但当前估值倍数很高</td></tr>
+          </tbody></table></div>
+          <p>以上比较假设实际及预期 EPS 均为正，并使用可比的会计口径和年度期间。若口径不同，不能直接用倍数推断增长。</p>
+          <h2>Forward PE 什么时候更新？</h2>
+          <p>股价变化时会更新；即使没有发布新财报，分析师也可能因为重大订单、新产品、业绩指引或行业变化调整预期 EPS。假设当前股价 $100，预期 EPS 从 $10 下调至 $5，Forward PE 就从 10 倍升到 20 倍。</p>
+          <p class="takeaway"><strong>记住：</strong>Forward PE 基于预测，不是已经实现的利润。如果实际业绩不及预期，原本看起来便宜的估值可能变贵。预期 EPS 不为正时，也不适合用常规 PE 方法判断。</p>
+        </div>
+      </details>
+    </div>
+
+    <section class="relationship" aria-labelledby="relationship-title">
+      <h2 id="relationship-title">三个指标之间的关系</h2>
+      <div class="table-scroll"><table><thead><tr><th scope="col">指标</th><th scope="col">一句话理解</th><th scope="col">通常何时更新</th></tr></thead><tbody>
+        <tr><th scope="row">EPS（TTM）</th><td>过去一年每股赚多少钱</td><td>每季度财报公布后</td></tr>
+        <tr><th scope="row">PE</th><td>当前股价是过去盈利的多少倍</td><td>股价或实际 EPS 变化时</td></tr>
+        <tr><th scope="row">Forward PE</th><td>当前股价是未来预期盈利的多少倍</td><td>股价或预期 EPS 变化时</td></tr>
+      </tbody></table></div>
+      <div class="formula">股价 = EPS × PE</div>
+      <p>例如，EPS 为 $5、PE 为 20 倍，对应股价 $100。如果 EPS 增至 $10 且 PE 不变，对应股价 $200；如果 PE 同时升至 30 倍，则对应股价 $300。EPS 与估值倍数同时上升称为戴维斯双击，同时下降称为戴维斯双杀。</p>
+      <p class="note">上述均为假设案例，用于理解计算关系，并非实际股票数据或股价预测。</p>
+    </section>
+  </section>
+</BaseLayout>
+
+<style>
+  .indicator-guide { width: min(100%, 1000px); margin: 0 auto; color: var(--text); }
+  .guide-intro { margin: 0 0 1.7rem; }
+  .guide-intro h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.2; color: #19372b; }
+  .guide-intro .eyebrow { letter-spacing: .12em; }
+  .guide-list { display: grid; gap: .85rem; }
+  .indicator-card, .relationship { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 15px rgba(35, 62, 44, .035); }
+  .indicator-card > summary { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1rem; padding: 1.15rem 3rem 1.15rem 1.3rem; cursor: pointer; list-style: none; border-radius: 12px; }
+  .indicator-card > summary::-webkit-details-marker { display: none; }
+  .indicator-card > summary::after { content: "+"; position: absolute; right: 1.3rem; top: 50%; transform: translateY(-50%); color: #116f4b; font-size: 1.6rem; font-weight: 600; }
+  .indicator-card[open] > summary::after { content: "−"; }
+  .indicator-card[open] > summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+  .indicator-card > summary:hover { background: #f1f7f2; }
+  .indicator-card > summary:focus-visible { outline: 2px solid #0b7956; outline-offset: -3px; }
+  .term { display: grid; gap: .3rem; min-width: 0; }
+  .term strong { font-size: 1.35rem; color: #19372b; }
+  .term span, .preview { color: var(--muted); font-size: .9rem; line-height: 1.5; }
+  .preview { text-align: right; }
+  .explanation, .relationship { padding: clamp(1rem, 3vw, 1.65rem); line-height: 1.8; }
+  .relationship { margin-top: 1.5rem; }
+  h2 { font-size: 1.12rem; color: #19372b; margin: 1.4rem 0 .65rem; line-height: 1.5; }
+  .relationship h2 { margin-top: 0; }
+  p { margin-bottom: .85rem; }
+  .formula { background: #eef5ef; border-left: 3px solid #13724f; border-radius: 5px; padding: .8rem 1rem; margin: .9rem 0; color: #14543c; font-weight: 750; overflow-wrap: anywhere; }
+  .table-scroll { overflow-x: auto; margin: .8rem 0 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { border: 1px solid var(--line); padding: .65rem .8rem; text-align: left; vertical-align: top; }
+  thead th, tfoot { background: var(--surface-muted); font-weight: 750; }
+  tbody th { font-weight: 600; }
+  .positive { color: #116f4b; font-weight: 750; }
+  .removed { color: #a63b37; font-weight: 750; }
+  .takeaway { border-top: 1px solid var(--line); padding-top: 1rem; margin: 1.1rem 0 0; }
+  .note { color: var(--muted); font-size: .83rem; margin-bottom: 0; }
+  .profit-bars { display: grid; gap: .7rem; margin: 1rem 0; font-size: .85rem; }
+  .profit-bars > div { display: grid; grid-template-columns: 5rem minmax(0, 1fr) 5.5rem; align-items: center; gap: .65rem; }
+  .bar-track { background: #f0f3f1; height: 1.3rem; border-radius: 4px; overflow: hidden; }
+  .bar { height: 100%; border-radius: 4px; }
+  .past { width: 50%; background: #708377; }
+  .future { width: 100%; background: #13724f; }
+  @media (max-width: 600px) {
+    .indicator-card > summary { grid-template-columns: 1fr; gap: .35rem; padding-left: 1rem; }
+    .preview { text-align: left; }
+    th, td { padding: .5rem; }
+    .profit-bars > div { grid-template-columns: 4.5rem minmax(0, 1fr) 5rem; gap: .4rem; }
+  }
+</style>

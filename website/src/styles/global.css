@@ -1208,7 +1208,7 @@ body { background: var(--bg); }
 }
 
 
-/* Two primary destinations: reports and scenario valuations. */
+/* Primary destinations: reports, scenario valuations and indicator explanations. */
 .header-inner { justify-content: space-between; gap: 1rem; }
 .primary-nav { display: flex; align-items: center; justify-content: flex-end; gap: .35rem; margin-left: auto; }
 .primary-nav-link {
@@ -1232,4 +1232,10 @@ body { background: var(--bg); }
   .primary-nav { gap: .1rem; }
   .primary-nav-link { padding: .45rem .48rem; font-size: .77rem; }
   .header-inner .brand-name small { font-size: .66rem; }
+}
+
+/* Allow all three navigation destinations to fit narrow phone screens. */
+@media (max-width: 560px) {
+  .header-inner { flex-wrap: wrap; gap: .3rem; padding: .55rem 0; }
+  .primary-nav { width: 100%; justify-content: flex-start; margin-left: 0; flex-wrap: wrap; }
 }
