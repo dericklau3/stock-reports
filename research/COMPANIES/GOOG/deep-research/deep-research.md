@@ -39,6 +39,7 @@
 </div>
 </details>
 </section>
+
 <section class="event-month" data-month="2026-03">
 <h3 class="event-month-heading">2026-03</h3>
 <details class="event-entry">
@@ -93,6 +94,28 @@
 </div>
 </details>
 </section>
+
+<section class="event-month" data-month="2026-04">
+<h3 class="event-month-heading">2026-04</h3>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Anthropic扩大TPU采购合作</span>
+<span class="event-entry-preview">Google与Broadcom承接多吉瓦级AI算力需求。</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-04-06。
+
+**公布了什么：** Anthropic宣布扩大Google/Broadcom合作；自2027年起获得新一代TPU算力。
+
+**对公司的实际意义：** 真实战略客户与技术路线获确认，但容量不等于当期营收、不可把合作方全部收入算作Alphabet收入。
+
+**原始来源：** [一手披露原文](https://www.anthropic.com/news/google-broadcom-partnership-compute)
+
+</div>
+</details>
+</section>
+
 <section class="event-month" data-month="2026-06">
 <h3 class="event-month-heading">2026-06</h3>
 <details class="event-entry">
@@ -130,6 +153,7 @@
 </div>
 </details>
 </section>
+
 <section class="event-month" data-month="2026-07">
 <h3 class="event-month-heading">2026-07</h3>
 <details class="event-entry">
@@ -167,6 +191,7 @@
 </div>
 </details>
 </section>
+
 <section class="event-month" data-month="2026-09">
 <h3 class="event-month-heading">2026-09</h3>
 <details class="event-entry">
@@ -187,6 +212,7 @@
 </div>
 </details>
 </section>
+
 <section class="event-month" data-month="2026-10">
 <h3 class="event-month-heading">2026-10</h3>
 <details class="event-entry">
@@ -308,28 +334,7 @@
 
 **对公司的实际意义：** 企业取得新融资现金同时承担等额本金和后续利息；不能只将€6bn当利润，也不能在2026-09-30存量现金/债务估值桥中仅减新增债务而漏加到账现金。需观察实际资金用途、汇率、利息与未来还款能力。债券发行属于股东索偿结构重要变化，但单次融资不代表Cloud已赚到现金回报。
 
-**原始来源：** [SEC 2026-11-05 Form 8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm)（原文当前检索接口未能直接解析，主要条款已由公开8-K全文转录交叉核对）。
-
-</div>
-</details>
-</section>
-
-<section class="event-month" data-month="2026-04">
-<h3 class="event-month-heading">2026-04</h3>
-<details class="event-entry">
-<summary>
-<span class="event-entry-title">Anthropic扩大TPU采购合作</span>
-<span class="event-entry-preview">Google与Broadcom承接多吉瓦级AI算力需求。</span>
-</summary>
-<div class="event-detail-content">
-
-**公告日期：** 2026-04-06。
-
-**公布了什么：** Anthropic宣布扩大Google/Broadcom合作；自2027年起获得新一代TPU算力。
-
-**对公司的实际意义：** 真实战略客户与技术路线获确认，但容量不等于当期营收、不可把合作方全部收入算作Alphabet收入。
-
-**原始来源：** [一手披露原文](https://www.anthropic.com/news/google-broadcom-partnership-compute)
+**原始来源：** [SEC 2026-11-05 Form 8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm)（本次重新取得SEC原文）。
 
 </div>
 </details>
