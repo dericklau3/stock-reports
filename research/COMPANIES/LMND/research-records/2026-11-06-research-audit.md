@@ -1,6 +1,6 @@
 # LMND 2026-11-06 深度研究核验、估值与重大事件底稿
 
-对应当前唯一完整报告：[2026-11-06深研](../deep-research/2026-11-06-deep-research.md)。
+对应当前唯一完整报告：[2026-11-06深研](https://github.com/dericklau3/stock-reports/blob/08d54cd664998f7df305159612e871beed87adad/research/COMPANIES/LMND/deep-research/2026-11-06-deep-research.md)。
 
 ## 身份、截止、上次变更
 
