@@ -1,0 +1,480 @@
+{
+  "research_date": "2026-12-03",
+  "cutoff": "2026-12-03 Asia/Tokyo morning; US close Dec 2",
+  "company": "AeroVironment Inc.",
+  "security": "NASDAQ AVAV common stock USD, SEC CIK 1368622",
+  "quote": {
+    "date": "2026-12-02",
+    "time": "16:00 EST regular close",
+    "price": 103.71,
+    "source": "https://stockanalysis.com/stocks/avav/history/",
+    "limitation": "Some intraday sources disagree; explicit regular closing print selected."
+  },
+  "latest_earnings": {
+    "period": "FY2027 Q1",
+    "period_end": "2026-08-01",
+    "release_date": "2026-09-09",
+    "source": "https://investor.avinc.com/node/21396/html"
+  },
+  "next_earnings": {
+    "period": "FY27Q2 ending 2026-10-31",
+    "date": "2026-12-08 after close ET",
+    "source": "https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/"
+  },
+  "eps": {
+    "quarters": [
+      {
+        "period": "FY26Q2",
+        "end": "2025-11-01",
+        "release": "2025-12-09",
+        "eps": -0.34,
+        "source": "https://www.sec.gov/Archives/edgar/data/1368622/000110465925119660/avav-20251209xex99d1.htm"
+      },
+      {
+        "period": "FY26Q3",
+        "end": "2026-01-31",
+        "release": "2026-06-22 restated",
+        "eps": -4.9,
+        "source": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm"
+      },
+      {
+        "period": "FY26Q4",
+        "end": "2026-04-30",
+        "eps": 1.25,
+        "source": "https://aerovironmentinc.gcs-web.com/node/20991"
+      },
+      {
+        "period": "FY27Q1",
+        "end": "2026-08-01",
+        "release": "2026-09-09",
+        "eps": -0.1,
+        "source": "https://investor.avinc.com/node/21396/html"
+      }
+    ],
+    "ttm": -4.09,
+    "pe": null,
+    "forward": {
+      "fy": "FY2028 ending 2028-04-30",
+      "basis": "adjusted consensus",
+      "eps": 4.42,
+      "pe": 23.463800904977376,
+      "source": "https://stockanalysis.com/stocks/avav/forecast/",
+      "observed": "2026-12-03",
+      "not_ntm": true
+    }
+  },
+  "financial_quarters": [
+    {
+      "fiscal": "FY26Q3",
+      "end": "2026-01-31",
+      "restated": true,
+      "revenue_m": 408.045,
+      "gross_m": 98.794,
+      "operating_m": -268.44,
+      "net_m": -243.823,
+      "ocf_m": -5.107,
+      "ppe_m": 12.597,
+      "software_m": 4.009,
+      "fcf_m": -21.713,
+      "sbc_m": 8.07,
+      "source": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm",
+      "cashflow_computation": "restated 9mo minus comparable first 6mo"
+    },
+    {
+      "fiscal": "FY26Q4",
+      "end": "2026-04-30",
+      "revenue_m": 641.616,
+      "gross_m": 202.625,
+      "operating_m": 56.941,
+      "net_m": 63.174,
+      "ocf_m": 95.513,
+      "ppe_m": 16.41,
+      "software_m": 6.399,
+      "fcf_m": 72.704,
+      "sbc_m": 10.269,
+      "source": "https://investor.avinc.com/node/21001/html",
+      "computation": "FY26 annual minus restated FY26 first 9mo"
+    },
+    {
+      "fiscal": "FY27Q1",
+      "end": "2026-08-01",
+      "revenue_m": 480.49,
+      "gross_m": 124.599,
+      "operating_m": -10.871,
+      "net_m": -5.066,
+      "ocf_m": 13.496,
+      "ppe_m": 44.033,
+      "software_m": 5.417,
+      "fcf_m": -35.954,
+      "sbc_m": 4.927,
+      "source": "https://investor.avinc.com/node/21396/html"
+    }
+  ],
+  "realized_ttm": {
+    "revenue_m": 2002.659,
+    "gross_m": 530.123,
+    "operating_m": -252.594,
+    "net_m": -202.818,
+    "ocf_m": 58.818,
+    "fcf_study_scope_m": -44.782,
+    "method": "FY2026 + FY2027Q1 - FY2026Q1"
+  },
+  "cap_bridge": {
+    "date": "2026-08-01",
+    "cash_m": 278.39,
+    "short_investments_m": 301.837,
+    "convertible_principal_m": 747.5,
+    "net_debt_m": 167.273,
+    "known_subsequent_cash_out_m": 32.843,
+    "partially_adjusted_net_debt_m": 200.116,
+    "shares_m": 50.820702,
+    "shares_reported": "2026-09-03",
+    "stockholders_equity_m": 4396.055,
+    "goodwill_m": 2493.886,
+    "intangibles_m": 886.469,
+    "tangible_equity_m": 1015.7,
+    "limits": [
+      "No complete August-November cash rollforward",
+      "Share count newer than Sep 3 not verified"
+    ]
+  },
+  "financial_reverification": "Q1 raw report, Q3 restatement and Q4 results re-opened; detailed prior Q3/Q4 quarterly cashflow subtraction and prior-quarter group breakdown carried forward from 11-06, not fully independently rederived. No updated share/cash rollforward.",
+  "segment_reconciliation": {
+    "rows": [
+      {
+        "name": "UAS",
+        "prior_year": 70.243,
+        "prior_quarter": 120.779,
+        "current": 120.206,
+        "yoy_pct": 71.12879575188988,
+        "qoq_pct": -0.47442022205846923
+      },
+      {
+        "name": "Precision Strike and Defense",
+        "prior_year": 182.438,
+        "prior_quarter": 333.322,
+        "current": 197.132,
+        "yoy_pct": 8.054243085322144,
+        "qoq_pct": -40.858389185232305
+      },
+      {
+        "name": "Other (MacCready, marine, ground)",
+        "prior_year": 32.643,
+        "prior_quarter": 38.334,
+        "current": 28.631,
+        "yoy_pct": -12.290537021719816,
+        "qoq_pct": -25.311733708978977
+      },
+      {
+        "name": "AxS subtotal",
+        "prior_year": 285.324,
+        "prior_quarter": 492.435,
+        "current": 345.969,
+        "yoy_pct": 21.254784034991793,
+        "qoq_pct": -29.743214840537334
+      },
+      {
+        "name": "Space and Directed Energy",
+        "prior_year": 70.966,
+        "prior_quarter": 73.532,
+        "current": 51.509,
+        "yoy_pct": -27.417354789617555,
+        "qoq_pct": -29.950225752053527
+      },
+      {
+        "name": "Cyber and Mission",
+        "prior_year": 98.386,
+        "prior_quarter": 75.649,
+        "current": 83.012,
+        "yoy_pct": -15.626206980667979,
+        "qoq_pct": 9.733109492524683
+      },
+      {
+        "name": "SCDE subtotal",
+        "prior_year": 169.352,
+        "prior_quarter": 149.181,
+        "current": 134.521,
+        "yoy_pct": -20.567220936274754,
+        "qoq_pct": -9.826988691589422
+      },
+      {
+        "name": "Consolidated",
+        "prior_year": 454.676,
+        "prior_quarter": 641.616,
+        "current": 480.49,
+        "yoy_pct": 5.677449436521842,
+        "qoq_pct": -25.112528365876162
+      }
+    ],
+    "source": [
+      "https://investor.avinc.com/node/21396/html",
+      "https://investor.avinc.com/node/21001/html",
+      "https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm"
+    ],
+    "current_external_total": 480.49000000000007,
+    "intersegment": "no separate elimination in operating group revenue table",
+    "ESAero_m": 41.8,
+    "ESAero_inside_AxS": true
+  },
+  "market_anchor_observations": [
+    {
+      "date": "2026-11-20",
+      "quote": 86.79,
+      "multiple": 2.302361373843475
+    },
+    {
+      "date": "2026-11-05",
+      "quote": 102.08,
+      "multiple": 2.690369783452899
+    },
+    {
+      "date": "2026-10-16",
+      "quote": 121.79,
+      "multiple": 3.190542821608671
+    },
+    {
+      "date": "2026-11-09",
+      "quote": 126.96,
+      "multiple": 3.321739909749987
+    },
+    {
+      "date": "2026-09-30",
+      "quote": 142.22,
+      "multiple": 3.7089870209756124
+    }
+  ],
+  "valuation": {
+    "formula": "(annualized actual sales or TTM sales * observed market multiple - 200.116)/50.820702",
+    "anchors_formula": "(historical quote * 50.820702 + 200.116)/2002.659",
+    "scenarios": {
+      "bear": [
+        {
+          "revenue": 1632.18,
+          "anchor": {
+            "date": "2026-11-20",
+            "quote": 86.79,
+            "multiple": 2.302361373843475
+          },
+          "ev": 3757.8681871598433,
+          "equity": 3557.7521871598433,
+          "usd": 70.00596306520606,
+          "gap": -32.498348215981046
+        },
+        {
+          "revenue": 1921.96,
+          "anchor": {
+            "date": "2026-11-20",
+            "quote": 86.79,
+            "multiple": 2.302361373843475
+          },
+          "ev": 4425.0464660722055,
+          "equity": 4224.9304660722055,
+          "usd": 83.1340438011306,
+          "gap": -19.839896055220706
+        }
+      ],
+      "base": [
+        {
+          "revenue": 1921.96,
+          "anchor": {
+            "date": "2026-11-05",
+            "quote": 102.08,
+            "multiple": 2.690369783452899
+          },
+          "ev": 5170.783109005134,
+          "equity": 4970.667109005134,
+          "usd": 97.8079190839421,
+          "gap": -5.6909467901435695
+        },
+        {
+          "revenue": 2002.659,
+          "anchor": {
+            "date": "2026-10-16",
+            "quote": 121.79,
+            "multiple": 3.190542821608671
+          },
+          "ev": 6389.56929658,
+          "equity": 6189.45329658,
+          "usd": 121.79,
+          "gap": 17.433227268344442
+        }
+      ],
+      "bull": [
+        {
+          "revenue": 2040.2013333333334,
+          "anchor": {
+            "date": "2026-11-09",
+            "quote": 126.96,
+            "multiple": 3.321739909749987
+          },
+          "ev": 6777.01819285847,
+          "equity": 6576.90219285847,
+          "usd": 129.4138399122954,
+          "gap": 24.784340866160836
+        },
+        {
+          "revenue": 2244.212,
+          "anchor": {
+            "date": "2026-09-30",
+            "quote": 142.22,
+            "multiple": 3.7089870209756124
+          },
+          "ev": 8323.75318031772,
+          "equity": 8123.637180317721,
+          "usd": 159.84897611838815,
+          "gap": 54.13072617721353
+        }
+      ]
+    },
+    "current_ev_sales": 2.7317336623059636,
+    "status": "Conditional market mapping only; intrinsic fair value not established; negative TTM GAAP and FCF",
+    "sensitivity": "Each additional $50M net debt reduces modeled price ~$0.98; stock compensation dilution not fully reflected."
+  },
+  "event_coverage": {
+    "window": "2025-12-03 to 2026-12-03",
+    "prior": "2026-11-06 report & audit used for history; not all older direct announcements reopened",
+    "current": "Issuer recent archive September–December and SEC listing discovery, Q1/Q3/Q4 filings, November/December announcement pages; no complete monthly recrawl or counterparty procurement coverage.",
+    "sources": {
+      "q1": "https://investor.avinc.com/node/21396/html",
+      "q3": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm",
+      "q4": "https://investor.avinc.com/node/21001/html",
+      "q2": "https://www.sec.gov/Archives/edgar/data/1368622/000110465925119660/avav-20251209xex99d1.htm",
+      "q4release": "https://aerovironmentinc.gcs-web.com/node/20991",
+      "quote": "https://stockanalysis.com/stocks/avav/history/",
+      "forecast": "https://stockanalysis.com/stocks/avav/forecast/",
+      "n9": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-secures-approximately-315-million-award-under-940-million",
+      "n11": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-landmark-405-million-international-order-locust-x3",
+      "d2": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-998-million-us-air-force-contract-advance-space",
+      "earn": "https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/",
+      "archive": "https://aerovironmentinc.gcs-web.com/index.php/news-events/press-releases?page=6"
+    },
+    "subjects": [
+      "US Army",
+      "US Air Force/AFRL",
+      "undisclosed US and Middle Eastern customers",
+      "BlueHalo",
+      "ESAero",
+      "SEC"
+    ],
+    "candidates": [
+      {
+        "date": "2026-11-09",
+        "grade": "A",
+        "initial_m": 315,
+        "ceiling_m": 940,
+        "source": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-secures-approximately-315-million-award-under-940-million",
+        "limits": "customer and funding/delivery specifics undisclosed"
+      },
+      {
+        "date": "2026-11-11",
+        "grade": "A",
+        "order_m": 405,
+        "source": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-landmark-405-million-international-order-locust-x3",
+        "limits": "customer, payment and prior order overlap unverified"
+      },
+      {
+        "date": "2026-12-02",
+        "grade": "B",
+        "ceiling_m": 99.8,
+        "initial_task_ceiling_m": 20.2,
+        "obligated_m": 1.7,
+        "source": "https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-998-million-us-air-force-contract-advance-space",
+        "reason": "small obligation and already contemplated in guidance; upgrade when material funded orders arrive"
+      },
+      {
+        "date": "2026-11-24",
+        "grade": "C",
+        "reason": "earnings date not operating event",
+        "source": "https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/"
+      },
+      {
+        "date": "2026-10-13/14",
+        "grade": "B/C",
+        "reason": "MOU/partnership without confirmed minimum orders",
+        "source": "https://aerovironmentinc.gcs-web.com/index.php/news-events/press-releases?page=6"
+      }
+    ],
+    "gaps": [
+      "historical individual announcement recheck incomplete",
+      "complete SEC submission list not obtained from dynamic landing page",
+      "counterparty independent files incomplete",
+      "no new quarterly financials before Dec 8"
+    ]
+  },
+  "change_since_2026_11_06": {
+    "old_price": 102.08,
+    "new_price": 103.71,
+    "old_scenarios": {
+      "bear": [
+        {
+          "revenue": 1632.18,
+          "date": "2026-11-05",
+          "multiple": 2.690369783452899,
+          "ev_m": 4391.167753156153,
+          "equity_m": 4191.051753156153,
+          "share_usd": 82.46741166928692,
+          "gap_pct": -19.21295878792426
+        },
+        {
+          "revenue": 1921.96,
+          "date": "2026-11-05",
+          "multiple": 2.690369783452899,
+          "ev_m": 5170.783109005134,
+          "equity_m": 4970.667109005134,
+          "share_usd": 97.8079190839421,
+          "gap_pct": -4.185032245354526
+        }
+      ],
+      "base": [
+        {
+          "revenue": 1921.96,
+          "date": "2026-10-16",
+          "multiple": 3.190542821608671,
+          "ev_m": 6132.095681419001,
+          "equity_m": 5931.979681419001,
+          "share_usd": 116.72368637133351,
+          "gap_pct": 14.34530404715273
+        },
+        {
+          "revenue": 2002.659,
+          "date": "2026-09-09",
+          "multiple": 3.672952230809139,
+          "ev_m": 7355.6708416,
+          "equity_m": 7155.5548416,
+          "share_usd": 140.8,
+          "gap_pct": 37.93103448275863
+        }
+      ],
+      "bull": [
+        {
+          "revenue": 2040.2013333333334,
+          "date": "2026-09-09",
+          "multiple": 3.672952230809139,
+          "ev_m": 7493.562038566447,
+          "equity_m": 7293.446038566447,
+          "share_usd": 143.51328792283206,
+          "gap_pct": 40.589035974561185
+        },
+        {
+          "revenue": 2244.212,
+          "date": "2026-09-17",
+          "multiple": 4.245956147681657,
+          "ev_m": 9528.825738100946,
+          "equity_m": 9328.709738100946,
+          "share_usd": 183.56121365857848,
+          "gap_pct": 79.82093814515918
+        }
+      ]
+    },
+    "new_orders": "315M initial + 405M international, separate contract announcements; not assumed all funded or recognized",
+    "valuation_change": "use recent November pressure and award-day market pricing instead of old optimistic observations; new actual earnings not yet reported",
+    "rating": "unchanged 中性偏谨慎"
+  },
+  "validation": {
+    "four_sections": true,
+    "eps_recomputed": true,
+    "all_endpoints_recomputed": true,
+    "financial_and_event_coverage_partial": true,
+    "website_build_not_run": true
+  }
+}
