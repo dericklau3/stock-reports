@@ -1,0 +1,771 @@
+{
+  "company": "Oracle Corporation",
+  "ticker": "ORCL",
+  "exchange": "NYSE",
+  "research_date": "2026-12-03",
+  "research_timezone": "Asia/Tokyo",
+  "cutoff": "2026-12-03 Asia/Tokyo, after Dec 2 NYSE regular close",
+  "last_regular_close": {
+    "date": "2026-12-02",
+    "price_usd": 107.19,
+    "session": "16:00 EST regular close; excluded after-hours",
+    "source": "https://stockanalysis.com/stocks/orcl/history/"
+  },
+  "financial_release_latest": {
+    "period": "FY2027Q1",
+    "end": "2026-08-31",
+    "release_date": "2026-09-10",
+    "filing": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+  },
+  "three_consecutive_quarters": [
+    {
+      "quarter": "FY2026Q3",
+      "end": "2026-02-28",
+      "revenue_b": 17.19,
+      "gross_proxy_b": 11.098,
+      "operating_income_b": 5.464,
+      "common_net_b": 3.699,
+      "ocf_b": 7.151,
+      "capex_b": 18.635,
+      "fcf_b": -11.484,
+      "sbc_b": 1.328,
+      "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm",
+      "cashflow_derivation": "9mo ending Feb28 2026 minus 6mo ending Nov30 2025"
+    },
+    {
+      "quarter": "FY2026Q4",
+      "end": "2026-05-31",
+      "revenue_b": 19.184,
+      "gross_proxy_b": 12.512,
+      "operating_income_b": 6.133,
+      "common_net_b": 4.223,
+      "ocf_b": 14.62,
+      "capex_b": 16.493,
+      "fcf_b": -1.873,
+      "sbc_b": 1.203,
+      "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      "cashflow_derivation": "FY2026 full year minus first 9 months"
+    },
+    {
+      "quarter": "FY2027Q1",
+      "end": "2026-08-31",
+      "revenue_b": 19.345,
+      "gross_proxy_b": 11.612,
+      "operating_income_b": 6.728,
+      "common_net_b": 4.679,
+      "ocf_b": 23.103,
+      "capex_b": 28.499,
+      "fcf_b": -5.396,
+      "sbc_b": 1.127,
+      "customer_prepay_financing_in_ocf_b": 11.363,
+      "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+    }
+  ],
+  "fy2025": {
+    "revenue_b": 57.399,
+    "op_b": 17.678,
+    "common_net_b": 12.443,
+    "ocf_b": 20.821,
+    "capex_b": 21.215,
+    "fcf_b": -0.394
+  },
+  "fy2026": {
+    "revenue_b": 67.357,
+    "op_b": 20.606,
+    "common_net_b": 16.984,
+    "ocf_b": 31.977,
+    "capex_b": 55.663,
+    "fcf_b": -23.686
+  },
+  "realized_ttm": {
+    "end": "2026-08-31",
+    "revenue_b": 71.776,
+    "operating_income_b": 23.057,
+    "common_net_income_b": 18.736,
+    "ocf_b": 46.94,
+    "capex_b": 75.66,
+    "fcf_b": -28.72,
+    "sbc_b": 4.814,
+    "formula": "FY26 annual + FY27Q1 - FY26Q1"
+  },
+  "quarter_revenue_m": {
+    "FY26Q1": {
+      "OCI": 3347,
+      "SaaS": 3839,
+      "software_license": 766,
+      "software_support": 4955,
+      "hardware": 670,
+      "services": 1349,
+      "total": 14926
+    },
+    "FY26Q4": {
+      "OCI": 5787,
+      "SaaS": 4126,
+      "software_license": 1881,
+      "software_support": 4943,
+      "hardware": 924,
+      "services": 1523,
+      "total": 19184
+    },
+    "FY27Q1": {
+      "OCI": 7388,
+      "SaaS": 4219,
+      "software_license": 655,
+      "software_support": 4895,
+      "hardware": 774,
+      "services": 1414,
+      "total": 19345
+    }
+  },
+  "rpo_last_reported_b": 664,
+  "rpo_date": "2026-08-31",
+  "fy27_q1_customer_prepay_b": 11.363,
+  "funding_event": {
+    "priced": "2026-11-02",
+    "completed": "2026-11-04",
+    "SEC_8k": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+    "new_common_shares": 86206897,
+    "offering_price_usd": 116,
+    "common_gross_b": 10,
+    "common_net_b_estimate": 9.9,
+    "new_notes_face_b": 10,
+    "note_tranches": [
+      {
+        "principal_b": 2,
+        "coupon": 0.07,
+        "maturity": 2029
+      },
+      {
+        "principal_b": 1.75,
+        "coupon": 0.0745,
+        "maturity": 2031
+      },
+      {
+        "principal_b": 2.25,
+        "coupon": 0.0785,
+        "maturity": 2033
+      },
+      {
+        "principal_b": 2.5,
+        "coupon": 0.08,
+        "maturity": 2037
+      },
+      {
+        "principal_b": 1.5,
+        "coupon": 0.0865,
+        "maturity": 2046
+      }
+    ],
+    "annual_coupon_b": 0.77675,
+    "distinct_from_earlier_20b_ATM": true
+  },
+  "capital_bridge": {
+    "financial_asof": "2026-08-31",
+    "cash_and_marketables_b": 37.077,
+    "notes_and_borrowings_b": 125.337,
+    "finance_leases_b": 9.185,
+    "operating_leases_b_excluded": 34.621,
+    "not_yet_commenced_lease_undiscounted_payments_b_excluded": 288,
+    "preferred_liquidation_b": 5,
+    "nci_b": 0.424,
+    "new_debt_b": 10,
+    "estimated_new_funding_net_cash_b": 19.9,
+    "post_financing_net_claim_b": 92.969,
+    "reference_common_shares_b": 3.023736,
+    "share_reference_asof": "2026-09-07 10-Q cover",
+    "new_issued_shares_b": 0.086206897,
+    "pro_forma_common_shares_b": 3.109942897,
+    "unknown_cash_flows_aug_to_nov": true
+  },
+  "recent_company_market_multiples_pro_forma": [
+    {
+      "date": "2026-11-05",
+      "usd": 115.16,
+      "comparable_proforma_ev_ebit": 19.56499215069263
+    },
+    {
+      "date": "2026-11-04",
+      "usd": 123.73,
+      "comparable_proforma_ev_ebit": 20.720919228252157
+    },
+    {
+      "date": "2026-10-16",
+      "usd": 128.23,
+      "comparable_proforma_ev_ebit": 21.327882104450275
+    },
+    {
+      "date": "2026-10-28",
+      "usd": 144.54,
+      "comparable_proforma_ev_ebit": 23.527785329070564
+    }
+  ],
+  "valuation_scenarios": [
+    {
+      "name": "悲观",
+      "ends": [
+        {
+          "ebit": 21.856,
+          "date": "2026-11-20",
+          "quote": 101.19,
+          "m": 17.680709621695364,
+          "ev": 386.4295894917739,
+          "equity": 293.46058949177393,
+          "price": 94.36205075497048,
+          "delta": -11.96748693444306
+        },
+        {
+          "ebit": 23.057,
+          "date": "2026-11-25",
+          "quote": 103.88,
+          "m": 18.04353854102268,
+          "ev": 416.02986814035995,
+          "equity": 323.06086814035996,
+          "price": 103.88,
+          "delta": -3.0879746244985573
+        }
+      ]
+    },
+    {
+      "name": "基础",
+      "ends": [
+        {
+          "ebit": 24.532,
+          "date": "2026-11-24",
+          "quote": 109.5,
+          "m": 18.801567733074556,
+          "ev": 461.240059627785,
+          "equity": 368.271059627785,
+          "price": 118.41730598431147,
+          "delta": 10.47421026617359
+        },
+        {
+          "ebit": 26.912,
+          "date": "2026-11-17",
+          "quote": 115,
+          "m": 19.54341124842781,
+          "ev": 525.9522835176891,
+          "equity": 432.98328351768913,
+          "price": 139.22547707720472,
+          "delta": 29.88662848885597
+        }
+      ]
+    },
+    {
+      "name": "乐观",
+      "ends": [
+        {
+          "ebit": 26.912,
+          "date": "2026-11-13",
+          "quote": 125.35,
+          "m": 20.93942586368348,
+          "ev": 563.5218288434497,
+          "equity": 470.55282884344973,
+          "price": 151.30593854226956,
+          "delta": 41.156766995306995
+        },
+        {
+          "ebit": 26.912,
+          "date": "2026-11-11",
+          "quote": 128.38,
+          "m": 21.348114200323547,
+          "ev": 574.5204493591073,
+          "equity": 481.55144935910727,
+          "price": 154.84253740595523,
+          "delta": 44.45614087690571
+        }
+      ]
+    }
+  ],
+  "market_scenario_method": "same post-issuance capital bridge; current conditional market-based EBIT range",
+  "valuation_status": "six endpoints conditional only; independent intrinsic value unproven",
+  "caveats": [
+    "October quotes precede Nov issuance, comparable pro-forma multiple is NOT date-true EV",
+    "Cash net receipts temporarily assumed held, though they may rapidly fund capex",
+    "Operating leases excluded from bridge to keep EBIT consistent, economically material",
+    "SBC impacts dilution not fully resolved",
+    "Actual shares and cash after Nov4 not completely reconciled",
+    "RPO is contract consideration not cash and realization profitability is uncertain",
+    "No arbitrary historical four-FY revenue median reused"
+  ],
+  "event_review": {
+    "time_range": "2025-11-06 to 2026-11-06 with older Stargate background",
+    "primary_sources": [
+      "FY26 Q2 10-Q",
+      "FY26 Q3 10-Q",
+      "FY26 10-K",
+      "FY27Q1 10-Q",
+      "2026-10-28 Investor Day",
+      "2026-11-04 SEC 8-K",
+      "Oracle 2026-10 energy announcements"
+    ],
+    "issuer_review_partial": true,
+    "counterpart_review_partial": true,
+    "unverified": "Definitive power/regulatory permits and all AI customer contract economic guarantees"
+  },
+  "candidate_classification": {
+    "A": [
+      "FY26Q2 RPO",
+      "2026-02 funding framework",
+      "FY26 capex/FCF step change",
+      "FY27Q1 OCI+20B ATM",
+      "Point Beach energy commitment",
+      "Jupiter energy permit proposals",
+      "Oct28 financing and FCF framework",
+      "Nov4 executed financing"
+    ],
+    "B": [
+      "cross-cloud database growth",
+      "application AI releases",
+      "product partnerships"
+    ],
+    "C": [
+      "unpriced promotional collaborations and unverified claims"
+    ]
+  },
+  "previous_report": {
+    "path": "research/COMPANIES/ORCL/deep-research/2026-11-04-deep-research.md",
+    "date": "2026-11-04",
+    "old_quote_usd": 126.19,
+    "old_reference_usd": 169.28,
+    "old_method": "FY2023-FY2026 historical EV / annual revenue median 8.63x",
+    "now_invalid_for_current_skill": true
+  },
+  "eps": {
+    "quarters": [
+      "FY26Q2",
+      "FY26Q3",
+      "FY26Q4",
+      "FY27Q1"
+    ],
+    "gaap_diluted": [
+      2.1,
+      1.27,
+      1.45,
+      1.56
+    ],
+    "ttm_sum": 6.380000000000001,
+    "pe": 16.80094043887147,
+    "forward_fy": "FY28 ending 2028-05-31",
+    "forward_adjusted_consensus": 11.06,
+    "forward_pe": 9.691681735985533,
+    "consensus_snapshot": "2026-11-23",
+    "sources": [
+      "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx",
+      "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx",
+      "https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/",
+      "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+      "https://stockanalysis.com/stocks/orcl/forecast/"
+    ]
+  },
+  "current_valuation": {
+    "market_cap_b": 333.35477912942997,
+    "ev_b": 426.32377912942997,
+    "ev_ebit": 18.489993456626188,
+    "fcf_yield": -0.08615445704724405,
+    "scenarios": [
+      {
+        "name": "悲观",
+        "ends": [
+          {
+            "ebit": 21.856,
+            "date": "2026-11-20",
+            "quote": 101.19,
+            "m": 17.680709621695364,
+            "ev": 386.4295894917739,
+            "equity": 293.46058949177393,
+            "price": 94.36205075497048,
+            "delta": -11.96748693444306
+          },
+          {
+            "ebit": 23.057,
+            "date": "2026-11-25",
+            "quote": 103.88,
+            "m": 18.04353854102268,
+            "ev": 416.02986814035995,
+            "equity": 323.06086814035996,
+            "price": 103.88,
+            "delta": -3.0879746244985573
+          }
+        ]
+      },
+      {
+        "name": "基础",
+        "ends": [
+          {
+            "ebit": 24.532,
+            "date": "2026-11-24",
+            "quote": 109.5,
+            "m": 18.801567733074556,
+            "ev": 461.240059627785,
+            "equity": 368.271059627785,
+            "price": 118.41730598431147,
+            "delta": 10.47421026617359
+          },
+          {
+            "ebit": 26.912,
+            "date": "2026-11-17",
+            "quote": 115,
+            "m": 19.54341124842781,
+            "ev": 525.9522835176891,
+            "equity": 432.98328351768913,
+            "price": 139.22547707720472,
+            "delta": 29.88662848885597
+          }
+        ]
+      },
+      {
+        "name": "乐观",
+        "ends": [
+          {
+            "ebit": 26.912,
+            "date": "2026-11-13",
+            "quote": 125.35,
+            "m": 20.93942586368348,
+            "ev": 563.5218288434497,
+            "equity": 470.55282884344973,
+            "price": 151.30593854226956,
+            "delta": 41.156766995306995
+          },
+          {
+            "ebit": 26.912,
+            "date": "2026-11-11",
+            "quote": 128.38,
+            "m": 21.348114200323547,
+            "ev": 574.5204493591073,
+            "equity": 481.55144935910727,
+            "price": 154.84253740595523,
+            "delta": 44.45614087690571
+          }
+        ]
+      }
+    ],
+    "capital_bridge": {
+      "financial_asof": "2026-08-31",
+      "cash_and_marketables_b": 37.077,
+      "notes_and_borrowings_b": 125.337,
+      "finance_leases_b": 9.185,
+      "operating_leases_b_excluded": 34.621,
+      "not_yet_commenced_lease_undiscounted_payments_b_excluded": 288,
+      "preferred_liquidation_b": 5,
+      "nci_b": 0.424,
+      "new_debt_b": 10,
+      "estimated_new_funding_net_cash_b": 19.9,
+      "post_financing_net_claim_b": 92.969,
+      "reference_common_shares_b": 3.023736,
+      "share_reference_asof": "2026-09-07 10-Q cover",
+      "new_issued_shares_b": 0.086206897,
+      "pro_forma_common_shares_b": 3.109942897,
+      "unknown_cash_flows_aug_to_nov": true
+    },
+    "formula": "(actual EBIT run-rate * (historical close * 3.109942897 + 92.969) / 23.057 - 92.969) / 3.109942897",
+    "limitations": "post-financing pro forma not actual daily net debt; independent intrinsic value unproven"
+  },
+  "segment_comparisons": {
+    "OCI": {
+      "current_m": 7388,
+      "previous_m": 5787,
+      "yoy_m": 3347,
+      "qoq": 27.66545705892518,
+      "yoy": 120.73498655512398
+    },
+    "SaaS": {
+      "current_m": 4219,
+      "previous_m": 4126,
+      "yoy_m": 3839,
+      "qoq": 2.2539990305380453,
+      "yoy": 9.898411044542854
+    },
+    "software_license": {
+      "current_m": 655,
+      "previous_m": 1881,
+      "yoy_m": 766,
+      "qoq": -65.17809675704413,
+      "yoy": -14.490861618798956
+    },
+    "software_support": {
+      "current_m": 4895,
+      "previous_m": 4943,
+      "yoy_m": 4955,
+      "qoq": -0.9710702002832305,
+      "yoy": -1.2108980827447047
+    },
+    "hardware": {
+      "current_m": 774,
+      "previous_m": 924,
+      "yoy_m": 670,
+      "qoq": -16.233766233766232,
+      "yoy": 15.522388059701498
+    },
+    "services": {
+      "current_m": 1414,
+      "previous_m": 1523,
+      "yoy_m": 1349,
+      "qoq": -7.156927117531186,
+      "yoy": 4.818383988139363
+    },
+    "total": {
+      "current_m": 19345,
+      "previous_m": 19184,
+      "yoy_m": 14926,
+      "qoq": 0.8392410341951706,
+      "yoy": 29.606056545625094
+    }
+  },
+  "coverage": {
+    "window": [
+      "2025-12-03",
+      "2026-12-03"
+    ],
+    "primary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+      "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx",
+      "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx",
+      "https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+      "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation/default.aspx",
+      "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+      "https://investor.oracle.com/investor-news/"
+    ],
+    "partners": [
+      "https://openai.com/index/stargate-advances-with-partnership-with-oracle/",
+      "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+      "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx",
+      "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
+      "https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/",
+      "https://cloud.google.com/blog/products/infrastructure/bringing-google-tpus-to-oracle-cloud-infrastructure"
+    ],
+    "monthly_status": "Partial: Dec, Jan, Feb, Mar, Apr, Jun, Jul, Sep, Oct, Nov, Dec 2026 targeted searches; May and Aug incomplete; not exhaustive all SEC filings, all local regulatory dockets or all counterparties AMD/Meta/NVIDIA/xAI contracts; no verified independent Dec 2 data-center handover.",
+    "a_events": [
+      {
+        "date": "2025-12-10",
+        "title": "RPO跃升及Ampere出售收益",
+        "preview": "订单储备5230亿美元；EPS含一次性收益",
+        "what": "FY26Q2披露RPO 5230亿美元，新增Meta、NVIDIA等承诺；Ampere持股出售带来27亿美元税前收益。",
+        "meaning": "订单并非回款；EPS 2.10美元不能全归主营。",
+        "sources": "[Q2官方业绩](https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx)"
+      },
+      {
+        "date": "2026-01-23",
+        "title": "TikTok美国合资公司成立",
+        "preview": "Oracle取得15%股权并参与安全安排",
+        "what": "TikTok USDS JV官方公告确认Oracle、Silver Lake和MGX各持15%；8月季报确认采用权益法。",
+        "meaning": "巩固核心云客户关系并引入非上市投资风险，不能将合资公司收入全部并表。",
+        "sources": "[合资公司公告](https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en)｜[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)"
+      },
+      {
+        "date": "2026-02-01",
+        "title": "450–500亿美元融资方案",
+        "preview": "公司宣布股票及债务融资支持OCI",
+        "what": "融资计划列出AMD、Meta、NVIDIA、OpenAI、TikTok、xAI等需求客户；后续证券交易按各自申报交割。",
+        "meaning": "证明资金需求巨大；与Q1完成的ATM不能重复计算。",
+        "sources": "[官方融资计划](https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/)"
+      },
+      {
+        "date": "2026-03-10",
+        "title": "云收入增长与RPO再上台阶",
+        "preview": "OCI同比+84%，RPO约5530亿美元",
+        "what": "FY26Q3 OCI约49亿美元，RPO 5530亿美元，公司称大规模AI合同含客户预付或自带GPU。",
+        "meaning": "客户承担部分硬件投入有助减轻前期负担，但本季FCF仍为负114.84亿美元。",
+        "sources": "[Q3业绩](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx)｜[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm)"
+      },
+      {
+        "date": "2026-04-13",
+        "title": "Bloom Energy电力合作扩张",
+        "preview": "拟采购最高2.8GW燃料电池系统",
+        "what": "Bloom公告双方主服务协议拟采购最多2.8GW，4月9日发行相关认股权证。不是2.8GW全部已交付或确定最低采购。",
+        "meaning": "现场电力有助减少并网瓶颈，实际成本与交付待核验。",
+        "sources": "[Bloom官方公告](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx)"
+      },
+      {
+        "date": "2026-04-24",
+        "title": "Michigan园区融资落实",
+        "preview": "Related Digital的160亿美元项目获融资",
+        "what": "Related Digital和Blackstone公告Saline Township专为Oracle建设的数据中心融资已落实；6月1日联合披露建设进展。",
+        "meaning": "项目融资不等于Oracle直接借入160亿美元，后续租约和运营义务仍需关注。",
+        "sources": "[Blackstone公告](https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/)｜[Oracle建设公告](https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/)"
+      },
+      {
+        "date": "2026-06-10",
+        "title": "全年现金消耗及订单上升",
+        "preview": "FY26 FCF负236.86亿美元，RPO 6380亿美元",
+        "what": "全年收入673.57亿美元、资本开支556.63亿美元、经营现金319.77亿美元，RPO 6380亿美元。",
+        "meaning": "需求与资金消耗同时扩大；不能将订单增长等同于股东现金回报。",
+        "sources": "[FY26业绩](https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/)｜[10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)"
+      },
+      {
+        "date": "2026-07-09",
+        "title": "S&P下调信用评级",
+        "preview": "BBB降至BBB-，仍为投资级",
+        "what": "S&P评级研究摘要确认降级至BBB-、展望稳定，理由为业务风险和较弱现金流。",
+        "meaning": "距离投机级仅一档（并不代表已经是垃圾债），再融资约束增加。",
+        "sources": "[S&P研究摘要](https://www.alacrastore.com/s-and-p-credit-research/Research-Update-Oracle-Corp-Downgraded-To-BBB-A-3-From-BBB-A-2-On-Rising-Business-Risk-And-Weaker-Cash-Flow-Outlook-Stable-3596280)"
+      },
+      {
+        "date": "2026-09-10",
+        "title": "云交付提速及ATM增发完成",
+        "preview": "OCI +121%；RPO 6640亿美元",
+        "what": "FY27Q1 OCI 73.88亿美元；报告新增850MW、交付超过30万块GPU；完成此前200亿美元普通股ATM（毛额），FY27收入指引至少900亿美元。",
+        "meaning": "已有收入和交付证据，但股权稀释及资本开支必须计入估值。",
+        "sources": "[Q1官方公告](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/)｜[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)"
+      },
+      {
+        "date": "2026-09-15",
+        "title": "Texas风电投资安排",
+        "preview": "十个项目合计超过1.7GW",
+        "what": "公司宣布与多家供应商进行风电项目投资，网页路径日期与正文不一致，采用公告正文9月15日；并非所有电力已交付。",
+        "meaning": "电力供给是核心约束；未披露完整财务条款，不据此加收入。",
+        "sources": "[官方公告](https://www.oracle.com/news/announcement/oracle-invests-in-more-than-1.7-gw-of-carbon-free-electricity-to-support-ai-growth-and-strengthen-the-texas-grid-2026-08-15/)"
+      },
+      {
+        "date": "2026-10-27",
+        "title": "Google TPU进入OCI",
+        "preview": "双方确认计划2027年开始提供TPU",
+        "what": "Oracle和Google Cloud公布合作，计划逐年扩大供给；未披露最低采购量、金额、付费客户或独立利润。",
+        "meaning": "确立多芯片供给路线，可能扩大可服务客户；不当作已经确认的收入。",
+        "sources": "[Oracle公告](https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/)｜[Google Cloud公告](https://cloud.google.com/blog/products/infrastructure/bringing-google-tpus-to-oracle-cloud-infrastructure)"
+      },
+      {
+        "date": "2026-10-28",
+        "title": "投资者日设定现金回报与融资边界",
+        "preview": "FY28下半年FCF转正；新增资本市场融资上限200亿美元",
+        "what": "管理层计划FY29 FCF至少300亿美元、FY30营收至少2250亿美元和非GAAP EPS至少21美元；承诺投资周期额外融资不超过200亿美元（不含现有债务再融资及已完成ATM）。",
+        "meaning": "均为管理层目标而非实绩；后续实际现金流是检验标准。",
+        "sources": "[投资者日](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation/default.aspx)"
+      },
+      {
+        "date": "2026-11-02",
+        "title": "200亿美元股债融资交割",
+        "preview": "11月4日完成股票和债券发行",
+        "what": "11月2日定价，11月4日交割并提交8-K；86,206,897股按116美元发行、五档债券面值100亿美元，利率7.00%–8.65%，新增年票息7.7675亿美元。",
+        "meaning": "融资到位缓解短期缺口，但既有股东被稀释，且债券利息由后续经营承担。",
+        "sources": "[定价公告](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx)｜[交割8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm)"
+      },
+      {
+        "date": "2026-11-20",
+        "title": "OpenAI合同融资落实声明",
+        "preview": "公司称供应商融资已就位、无需依赖新增谈判",
+        "what": "Oracle宣布为履行OpenAI合同所需融资已落实；Abilene接近完工，Shackelford已获全部许可，Vera Rubin机架预计未来数周交接。",
+        "meaning": "降低短期融资不确定性；属公司声明，不等于无条件资金已全部到账或合同已盈利，具体供应商条款未公开。",
+        "sources": "[Oracle声明](https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/)"
+      }
+    ],
+    "b_events": [
+      {
+        "date": "2026-09-24",
+        "source": "https://www.reuters.com/business/oracle-cites-force-majeure-shield-itself-controversial-data-center-bloomberg-2026-09-24/",
+        "status": "Reuters source, force majeure notice not obtained; retain risk, not verified A"
+      },
+      {
+        "date": "2026-10-02",
+        "source": "https://www.oracle.com/news/announcement/oracle-announces-commitment-to-absorb-rising-point-beach-energy-costs-2026-10-02/",
+        "status": "conditional power cost proposal; approval unverified"
+      },
+      {
+        "date": "2026-10-13",
+        "source": "https://www.oracle.com/news/announcement/oracle-proposes-plan-to-offset-customers-utility-costs-2026-10-13/",
+        "status": "utility proposal, actual payment not verified"
+      },
+      {
+        "date": "2026-10-15",
+        "source": "https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/",
+        "status": "permit revision, final regulatory disposition not verified"
+      },
+      {
+        "date": "2026-12-02",
+        "source": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+        "status": "market credit spread observation, risk not company corporate event"
+      }
+    ],
+    "c_events": [
+      "Routine AI World/Health product launches, headquarters groundbreaking, small partner announcements: no separately verified material economic impact"
+    ],
+    "next_verification": [
+      "https://investor.oracle.com/faq/default.aspx?print=1",
+      "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/"
+    ]
+  },
+  "changes": {
+    "previous": "2026-11-06, price 115.16, base 133.56–149.42; same last published Q1 financials",
+    "new": "Dec 2 price 107.19; Nov 20 funding claim confirmed from official statement; new post-financing quotes used, not pre-financing October observations; Reuters Dec 2 widening spreads",
+    "current": "Maintain neutral cautious; lower observed multiples despite positive funding statement; no new full financial statement; all six endpoints recomputed"
+  },
+  "source_notes": "Prior financial inputs independently reopened SEC latest Q1, FY26 Q3 and FY26 10-K and official releases; detailed older inputs reused, not all line items re-extracted. Original audit retained unmodified.",
+  "prior_valuation_archive": {
+    "bear": [
+      {
+        "quarter": "FY26Q3",
+        "annualized_realized_gaap_ebit_b": 21.856,
+        "price_observation_date": "2026-11-05",
+        "pro_forma_ev_to_actual_ttm_ebit": 19.56499215069263,
+        "enterprise_value_b": 427.6124684455381,
+        "common_equity_value_b": 334.64346844553813,
+        "per_share_usd": 107.60437716343644,
+        "relative_to_last_close_pct": -6.560978496494929,
+        "formula": "(21.856 * 19.56499215069263 - 92.969) / 3.109942897"
+      },
+      {
+        "quarter": "FY26Q4",
+        "annualized_realized_gaap_ebit_b": 24.532,
+        "price_observation_date": "2026-11-05",
+        "pro_forma_ev_to_actual_ttm_ebit": 19.56499215069263,
+        "enterprise_value_b": 479.96838744079156,
+        "common_equity_value_b": 386.99938744079157,
+        "per_share_usd": 124.43938691418089,
+        "relative_to_last_close_pct": 8.057821217593686,
+        "formula": "(24.532 * 19.56499215069263 - 92.969) / 3.109942897"
+      }
+    ],
+    "base": [
+      {
+        "quarter": "FY26Q4",
+        "annualized_realized_gaap_ebit_b": 24.532,
+        "price_observation_date": "2026-11-04",
+        "pro_forma_ev_to_actual_ttm_ebit": 20.720919228252157,
+        "enterprise_value_b": 508.32559050748193,
+        "common_equity_value_b": 415.35659050748194,
+        "per_share_usd": 133.55762606064403,
+        "relative_to_last_close_pct": 15.975708632028507,
+        "formula": "(24.532 * 20.720919228252157 - 92.969) / 3.109942897"
+      },
+      {
+        "quarter": "FY27Q1",
+        "annualized_realized_gaap_ebit_b": 26.912,
+        "price_observation_date": "2026-11-04",
+        "pro_forma_ev_to_actual_ttm_ebit": 20.720919228252157,
+        "enterprise_value_b": 557.641378270722,
+        "common_equity_value_b": 464.67237827072205,
+        "per_share_usd": 149.41508370425944,
+        "relative_to_last_close_pct": 29.74564406413638,
+        "formula": "(26.912 * 20.720919228252157 - 92.969) / 3.109942897"
+      }
+    ],
+    "bull": [
+      {
+        "quarter": "FY27Q1",
+        "annualized_realized_gaap_ebit_b": 26.912,
+        "price_observation_date": "2026-10-16",
+        "pro_forma_ev_to_actual_ttm_ebit": 21.327882104450275,
+        "enterprise_value_b": 573.9759631949657,
+        "common_equity_value_b": 481.00696319496575,
+        "per_share_usd": 154.66745825428762,
+        "relative_to_last_close_pct": 34.306580630677,
+        "formula": "(26.912 * 21.327882104450275 - 92.969) / 3.109942897"
+      },
+      {
+        "quarter": "FY27Q1",
+        "annualized_realized_gaap_ebit_b": 26.912,
+        "price_observation_date": "2026-10-28",
+        "pro_forma_ev_to_actual_ttm_ebit": 23.527785329070564,
+        "enterprise_value_b": 633.179758775947,
+        "common_equity_value_b": 540.2107587759469,
+        "per_share_usd": 173.70439801227866,
+        "relative_to_last_close_pct": 50.83744183073868,
+        "formula": "(26.912 * 23.527785329070564 - 92.969) / 3.109942897"
+      }
+    ]
+  }
+}
