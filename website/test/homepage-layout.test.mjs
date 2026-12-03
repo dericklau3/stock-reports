@@ -29,8 +29,11 @@ test("stock discovery remains functional after compact redesign", () => {
   assert.match(home, /findMatchingStocks\(/);
   assert.match(home, /data-company-name=/);
   assert.match(home, /data-symbol=/);
-  assert.match(home, /data-filter="semiconductors"/);
-  assert.match(home, /data-filter="ai"/);
+  assert.doesNotMatch(home, /filter-bar|filter-chip|data-filter=|data-categories=|groupBySymbol|activeFilter|selectFilter/);
+  assert.match(home, /const matches = matchedSymbols\.has\(/);
+  assert.match(home, /id="reset-search"/);
+  assert.match(home, /search\?\.addEventListener\("input", applySearch\)/);
+  assert.doesNotMatch(css, /\.filter-bar\b|\.filter-chip\b/);
   assert.match(home, /data-view="grid"/);
   assert.match(home, /data-view="list"/);
   assert.doesNotMatch(home, /card-accent-graph/);
