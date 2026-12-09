@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-09",
   "dateTimezone": "America/New_York",
   "description": "2026年第三季度财报季：对财年与自然季度不一致的公司，展示这一财报季的对应财年季度；已公布以公司实际财报为准，预告日期以公司正式披露为准。",
   "entries": {
@@ -18,8 +18,8 @@
     "AVAV": {
       "quarter": "FY2027 Q2",
       "date": "2026-12-08",
-      "status": "scheduled",
-      "source": "https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/"
+      "status": "reported",
+      "source": "https://www.avinc.com/2026/12/08/aerovironment-announces-fiscal-2027-second-quarter-results/"
     },
     "CRCL": {
       "quarter": "2026 Q3",

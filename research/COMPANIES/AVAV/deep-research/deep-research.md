@@ -1,22 +1,22 @@
-# AeroVironment, Inc.（NASDAQ: AVAV）深度研究｜2026-12-03
+# AeroVironment, Inc.（NASDAQ: AVAV）深度研究｜2026-12-09
 
-- **投资观点：**中性偏谨慎。新增订单强化需求证据，但现有盈利、自由现金流和资产质量还不足以确认独立安全边际。
-- **核心逻辑：**自主系统与反无人机业务的订单正在扩大，关键是把已拨款采购变为实际交付、利润及扣除扩产后的现金。
-- **主要风险：**SCAR终止、SCDE盈利不足、并购商誉及内控缺陷、固定价格合同超支、订单延期和融资稀释。
+- **投资观点：**中性偏谨慎。Q2业绩显著改善，但盘后价格已接近条件性基础估值上沿，现金转换仍未过关。
+- **核心逻辑：**自主系统订单转化与SCDE恢复盈利是新增正面证据；能否将扩产、交付及合同利润变成可持续自由现金流是关键。
+- **主要风险：**高资本支出及库存占款、军方项目终止或延期、BlueHalo整合与内控缺陷、固定价合同和估值回撤。
 
 | PE（TTM，GAAP稀释口径） | Forward PE（FY2028，调整后一致预期） |
 |---|---|
-| **不适用（TTM亏损）** | **23.46 倍** |
+| **不适用（TTM亏损）** | **23.67倍** |
 
-| 指标 | FY26 Q2 | FY26 Q3（重述） | FY26 Q4 | FY27 Q1 | EPS TTM |
+| 指标 | FY26 Q3（2026-01-31，重述） | FY26 Q4（2026-04-30） | FY27 Q1（2026-08-01） | FY27 Q2（2026-10-31） | EPS TTM |
 |---|---:|---:|---:|---:|---:|
-| GAAP稀释EPS（美元/股） | -$0.34 | -$4.90 | $1.25 | -$0.10 | **-$4.09** |
+| GAAP稀释EPS（美元/股） | -$4.90 | $1.25 | -$0.10 | $0.25 | **-$3.50** |
 
-参考价$103.71（2026-12-02美东16:00常规收盘，[报价](https://stockanalysis.com/stocks/avav/history/)）。EPS来源：[Q2](https://www.sec.gov/Archives/edgar/data/1368622/000110465925119660/avav-20251209xex99d1.htm)、[Q3重述](https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm)、[Q4](https://aerovironmentinc.gcs-web.com/node/20991)、[Q1](https://investor.avinc.com/node/21396/html)。Forward PE＝103.71÷4.42，[Stock Analysis一致预期](https://stockanalysis.com/stocks/avav/forecast/)，本次12月3日查阅，FY2028截至2028-04-30，非NTM，调整后与GAAP不等口径，不参与情景估值。
+参考价$104.64（12月8日美东16:00常规收盘）；盘后19:59为$122.50，盘后Forward PE为27.71倍。FY2028截至2028-04-30，调整后一致预期$4.42（12月9日快照，未必已反映全部财报后修订，非NTM），仅作价格观察。[报价](https://stockanalysis.com/stocks/avav/history/)、[一致预期](https://stockanalysis.com/stocks/avav/forecast/)、[重述](https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm)、[Q4](https://investor.avinc.com/news-releases/news-release-details/aerovironment-announces-fiscal-2026-fourth-quarter-and-fiscal)、[Q1](https://investor.avinc.com/node/21391)、[Q2](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)。
 
 ## 1. 近期已公布的重大事件
 
-窗口2025-12-03至2026-12-03；保留仍重要的更早事件。旧历史卡片来自11月6日带原始链接报告，本轮未逐项重开全部历史来源；新增11月两笔重大订单，复查最新财报及新闻归档。军方、盟友及监管档案未逐项闭合，不能称完成无遗漏的12个月覆盖。
+窗口2025-12-09至2026-12-09，另保留仍影响投资逻辑的更早事件。历史卡片保留12月3日原始链接和已知证据，本次重新核验最新财报、12月公告及部分历史经营事实；此前月份及客户/监管档案未全部独立重新核对，不宣称近12个月覆盖完整。
 
 <div class="event-roadmap" aria-label="重大事件时间轴">
 <section class="event-month" data-month="2025-10">
@@ -284,47 +284,67 @@
 </div>
 </details>
 </section>
+<section class="event-month" data-month="2026-12">
+<h3 class="event-month-heading">2026-12</h3>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Q2盈利恢复并上调指引</span>
+<span class="event-entry-preview">收入$549.47M、已拨款在手订单约$2B；现金流仍为负。</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-12-08（美东盘后）；财季结束2026-10-31。
+
+**公布了什么：** 季度营收同比增长16.3%，GAAP净利润$12.827M，SCDE调整后EBITDA恢复正值。FY27收入指引提高$50M至$2.175–2.275B，调整后EPS提高至$3.50–3.82。
+
+**对公司的实际意义：** 需求与盈利改善首次同时出现，但设备及软件投资和营运资金使当季FCF继续为负；新指引属于管理层预期而非已经实现的现金收益。
+
+**原始来源：** [SEC 8-K及附件](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm)、[公司业绩公告](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)
+
+</div>
+</details>
+</section>
 </div>
 
-订单上限、初始授予、已拨款额和实际收入分别核算。12月2日的空军研发框架虽上限$99.8M，但初始拨款仅$1.7M、已包含于原指引，分类为B经营进展而非新增大额确认收入。[原始公告](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-998-million-us-air-force-contract-advance-space)。
+11月订单在10月31日期末之后公布，不把全部合同额度直接加至期末在手订单。12月2日LOBO框架上限$99.8M、初始拨款$1.7M；12月7日空军$12.93M试验与培训用途采购归为B类进展，不能等同于新增大规模生产合同。[新闻归档](https://investor.avinc.com/news-events/press-releases)。
 
 ## 2. 公司正在做什么、做到哪一步？
 
 | 公司正在推进的重要事情 | 为什么重要、希望实现什么？ | 目前做到哪一步？下一关是什么？ |
 |---|---|---|
-| AxS交付恢复及产能放量 | 自主系统是利润基础，订单能否交付决定增长质量 | 11月9日新增初始授予约$315M；截至8月1日的季报显示此前部分订单存在采购延迟。下关为已拨款订单、交付验收、毛利及回款；具体日期未披露。[新订单](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-secures-approximately-315-million-award-under-940-million)、[10-Q](https://investor.avinc.com/node/21396/html) |
-| LOCUST规模交付 | 国际订单和美军采购提供SCDE改善盈利的机会 | 11月11日披露$405M直接商业订单；尚未取得合同交付、毛利及现金回款数据。下关为实际交付、资金落实、分部利润转正；交付日期未核实。[公告](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-landmark-405-million-international-order-locust-x3) |
-| BlueHalo与ESAero整合、SCDE止亏及内控整改 | 并购后利润和现金是否足以支撑已付对价，决定长期股东回报 | FY27Q1 SCDE调整后EBITDA约-$8.9M；SCAR终止仍属重大反证。12月2日BlueHalo获得LOBO研发框架，初始拨款$1.7M，预计2031-08-29完成，已计入原指引。下一关为分部持续盈利、项目执行及正式内控有效性整改披露。[Q1](https://investor.avinc.com/node/21396/html)、[LOBO](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/av-awarded-998-million-us-air-force-contract-advance-space) |
-| 扩产与现金回报 | 产能必须与需求匹配，避免资金长期被库存及资本开支占用 | Moorpark园区计划与循环授信扩容已披露；FY27资本开支目标仍为营收12%–14%（上次财报材料）。下一关为现金转换、实际借款、信用证占用和扩产投入后FCF。尚未取得新季度资产负债表。 |
+| AxS订单兑现及扩产 | 是利润主要来源；必须实现交付而非只提高框架额度 | Q2 AxS营收$395.242M，同比+31.1%，环比+14.2%；分部调整后EBITDA $68.835M。管理层称已有Titan合同交付并确认收入。下一关是大额订单拨款、持续交付及毛利、回款，具体各订单日期未披露。[Q2](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)、[电话会](https://www.investing.com/news/transcripts/earnings-call-transcript-aerovironment-q2-2027-beats-estimates-shares-jump-93CH-5074972) |
+| LOCUST量产与国际交付 | 新订单扩大市场，决定SCDE改善能否延续 | 12月8日电话会称已向海军和空军预备役交付系统，9月首单和11月订单为先后新增订单；12月7日空军$12.93M采购面向测试与培训。下一关为国际客户验收及回款、规模生产成本；具体交付日未披露。[空军公告](https://investor.avinc.com/news-releases/news-release-details/av-receives-nearly-13-million-us-air-force-award-laser-weapon)、[电话会](https://www.investing.com/news/transcripts/earnings-call-transcript-aerovironment-q2-2027-beats-estimates-shares-jump-93CH-5074972) |
+| BlueHalo整合与SCDE持续盈利 | 并购后收益必须覆盖商誉、无形资产和股东投入 | Q2 SCDE调整后EBITDA $11.542M，去年同期-$6.480M、Q1约-$8.9M；营收同比仍下降9.8%。SCAR终止为历史反证。下一关：连续多个季度正分部利润、LOBO实际拨款订单和内控整改确认；整改日期未取得。[Q2](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results) |
+| 制造能力与现金转换 | 扩产不能长期消耗股东现金而不提高回报 | 上半年设备和资本化销售软件支出$137.326M，库存较4月增加$153.759M。管理层全年资本支出目标为收入12%–13%（含云实施等），仍较高；下一关是完成设施投入并提高周转、收款及FCF，园区全面运营原计划2029，未核实新的交付日。[SEC演示附件](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm)、[Q2](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results) |
 
 ## 3. 估值分析：当前股价贵不贵？
 
-**悲观 $70.01–$83.13/股｜基础 $97.81–$121.79/股｜乐观 $129.41–$159.85/股。** 以上仅为同期市场隐含定价情景，独立合理性未获证实；本次独立内在价值估值未完成。参考股价$103.71。
+**悲观 $82.14–$88.39/股｜基础 $104.11–$125.62/股｜乐观 $138.72–$157.72/股。** 仅为近期自身市场隐含定价的条件性映射，现金流未独立支撑倍数，**本次独立合理价值估值未完成**。参考常规收盘$104.64，并对盘后$122.50计算价差。
 
 | 估值情景 | 最近季度的经营依据与定价锚点 | 合理价格区间（USD/股，条件性市场映射） | 相对现价的模型价差区间 |
 |---|---|---|---|
-| 悲观 | Q3收入$408.045M及Q1 $480.490M机械年化；11月20日市场压力观察2.30倍EV/TTM收入 | **$70.01–$83.13/股** | -32.5% 至 -19.8% |
-| 基础 | Q1机械年化$1,921.960M至实际TTM $2,002.659M，11月5日2.69倍至10月16日3.19倍 | **$97.81–$121.79/股** | -5.7% 至 +17.4% |
-| 乐观 | 最近三季均值机械年化$2,040.201M至最近两季均值机械年化$2,244.212M；11月9日订单后3.32倍至9月30日3.71倍 | **$129.41–$159.85/股** | +24.8% 至 +54.1% |
+| 悲观 | Q1机械年化至上半年机械年化；现金持续消耗，11月20日压力观察；2.30–2.30倍EV/收入 | **$82.14–$88.39/股** | 收盘 -21.5% 至 -15.5%；盘后 -32.9% 至 -27.8% |
+| 基础 | FY27 Q1/Q2实际均值机械年化至四季实际TTM，11月5日与10月16日观察；2.69–3.19倍EV/收入 | **$104.11–$125.62/股** | 收盘 -0.5% 至 +20.1%；盘后 -15.0% 至 +2.6% |
+| 乐观 | Q2机械年化至最近三季均值机械年化，11月9日订单日与9月30日观察；季节性风险高；3.32–3.71倍EV/收入 | **$138.72–$157.72/股** | 收盘 +32.6% 至 +50.7%；盘后 +13.2% 至 +28.8% |
 
-最近三季（FY26Q3重述、FY26Q4、FY27Q1）实际营收分别$408.045M、$641.616M、$480.490M；毛利率24.2%、31.6%、25.9%；GAAP净损益-$243.823M、+$63.174M、-$5.066M；OCF -$5.107M、+$95.513M、+$13.496M；设备及资本化销售软件支出$16.606M、$22.809M、$49.450M，对应研究口径FCF -$21.713M、+$72.704M、-$35.954M。Q3商誉减值及Q4财年末季节性不可视为持续利润。实际TTM收入$2,002.659M、GAAP净亏损$202.818M、研究口径FCF -$44.782M，未独立归集云实施资本化支出。[重述](https://www.sec.gov/Archives/edgar/data/1368622/000110465926076141/avav-20260131x10qa.htm)、[年报](https://investor.avinc.com/node/21001/html)、[Q1](https://investor.avinc.com/node/21396/html)。历史季度差分沿用11月6日底稿，本轮复核关键值但未对所有报表行重新独立差分。
+最近连续三季FY26 Q4、FY27 Q1、FY27 Q2营收分别为$641.616M、$480.490M、$549.470M；毛利率31.6%、25.9%、27.4%；营业利润$56.941M、-$10.871M、$7.145M；净利润$63.174M、-$5.066M、$12.827M；OCF $95.513M、$13.496M、-$10.978M；设备及资本化销售软件支出$22.809M、$49.450M、$87.876M，对应FCF $72.704M、-$35.954M、-$98.854M。SBC分别$10.269M、$4.927M、$10.827M。Q4现金回收存在财年末季节性，Q2净利润包含$7.135M权益法投资收益、同时有$43.4M收购会计非现金费用。近四季实际TTM收入$2,079.621M、净亏损$172.888M、OCF $92.924M、FCF -$83.817M（FCF为OCF扣设备与资本化销售软件，未额外拆分云实施资本化支出）。Q4现金流差分沿用上期底稿；新Q2由半年累计减Q1。基线低端$2,059.920M取上半年收入×2，高端$2,079.621M用实际TTM校验，均不是未来收入预测。[Q4](https://investor.avinc.com/news-releases/news-release-details/aerovironment-announces-fiscal-2026-fourth-quarter-and-fiscal)、[Q1](https://investor.avinc.com/node/21391)、[Q2](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)。
 
-最新Q1收入同比+5.7%，含ESAero约$41.8M并表；仅剔除该项的同比代理为-3.5%，不等于官方有机增速。AxS同比约+21.3%，SCDE约-20.6%。已拨款在手订单约$1.5B，订单/收入比1.4；9月9日管理层维持FY27收入$2.125–2.225B及调整后EBITDA $305–325M指引，并非已经实现。新订单不加到实际TTM。
+Q2收入比MarketBeat一致预期$509.79M高7.8%，调整后EPS $0.89比$0.4171高113.4%。已拨款在手订单由约$1.5B升至$2B。新FY27收入、GAAP净利润、调整后EBITDA指引分别为$2.175–2.275B、$38–54M、$315–335M，旧指引分别为$2.125–2.225B、$10–27M、$305–325M；这些仅作执行验证，不作为估值运行率。调整后EPS新$3.50–3.82、旧$3.02–3.34。[预期](https://www.marketbeat.com/earnings/reports/2026-12-8-aerovironment-inc-stock/)、[旧指引](https://investor.avinc.com/node/21391)、[新指引](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)。
 
-端点＝（已实现收入运行基线×观察倍数−$200.116M部分调整净债务）÷50.820702M普通股。倍数以各历史报价×同一股数加部分调整净债务再除TTM，属统一资本桥近似而非精确当日EV。报价观察86.79（11/20）、102.08（11/5）、121.79（10/16）、126.96（11/9）、142.22（9/30），均见[历史收盘](https://stockanalysis.com/stocks/avav/history/)；不以12月2日现价倒推区间，不采用同行或未来DCF。低端选取11月压力观察，基础采用11月5日及10月16日，乐观使用订单日与较早市场观察；此为研究者选择，非独立价值证明。六个端点及公式见底稿。
+估值公式＝（实际收入运行基线×观察倍数−估计净债务$250.827M）÷50.820530M股。10月31日现金$220.313M、短投$279.092M；债务账面$733.799M；以已知零息可转债本金$747.5M（2030年到期）和半年信贷提款$2.732M近似总本金$750.232M，未取得精确本金明细，净债务可能调整。以债务处理转债而不重复计潜在转股，未计经营租赁负债及长期投资；未核实期后变化。新净债务比旧部分调整口径$200.116M增加$50.711M。账面权益$4,419.320M，商誉及无形资产$3,337.103M，有形权益$1,082.217M（约$21.29/股，非清算价值）。[最新资产负债表](https://aerovironmentinc.gcs-web.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results)。
 
-8月1日现金及短期投资$580.227M、零息可转债本金$747.5M（2030年到期），已知期后现金用途$32.843M，部分调整净债务$200.116M；9月3日普通股50.820702M。后续完整现金与股数变化未核实，未将循环信贷承诺视为现金。当前近似EV/TTM收入为2.73倍。账面普通股权益约$4.396B，剔除商誉及无形资产后有形权益约$1.016B（约$20/股，非清算价值）；TTM FCF负值，现有现金盈利不足以独立支撑收入倍数。11月订单改善需求但不能单靠公告上调内在价值。
+历史倍数使用各日常规收盘$86.79（11/20）、$102.08（11/5）、$121.79（10/16）、$126.96（11/9）、$142.22（9/30）乘当时已知统一股数50.820702M，加旧部分调整净债务$200.116M，再除当时最新TTM收入$2,002.659M；是近似的历史同期市场交易观察，不是独立公允倍数，不能倒推当前股价。悲观/基础/乐观企业价值区间分别$4425.05–4742.68M、$5541.95–6635.12M、$7300.79–8266.47M；权益价值和精确端点见本次底稿。没有同行比较或未来DCF。[历史收盘](https://stockanalysis.com/stocks/avav/history/)。
 
-**改判条件：**悲观若项目终止、SCDE继续亏损或现金流恶化更可能成立；基础须见稳定订单兑现、毛利与现金流改善；乐观须见国际订单按期交付、SCDE转正且现金覆盖扩产。12月8日美东盘后发布FY27 Q2（截至10月31日），北京时间12月9日凌晨，届时应重算。[公司财报日公告](https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/)。
+验证信号：悲观——库存及未开票应收继续上升、交付或毛利退步；基础——上半年运行率延续、资本开支后现金流改善；乐观——新订单兑现、SCDE连续正利润且扩产带来持续现金回报。若高资本投入和负FCF延续，积极收入倍数缺乏独立支撑。最新8-K已核验，完整Q2 10-Q及独立客户资金安排未取得，因此不得把盘后涨幅视为安全边际。
 
 ## 4. 主要投资风险
 
 | 主要风险 | 可能产生什么影响 | 需要警惕的信号 |
 |---|---|---|
-| 政府合同延迟、终止或框架未兑现 | 大额合同上限并不是收入；SCAR终止已经证明此风险 | 拨款订单下降、交付延迟、取消、收入指引下调 |
-| SCDE亏损及并购整合 | 订单增长未必改善分部利润；商誉可能继续减值 | SCDE连续亏损、毛利下降、并购贡献无法转为现金 |
-| 高资本支出与现金转换不足 | 扩产、备货和应收款消耗股东现金，可能新增借款及稀释 | FCF持续负值、库存与应收增加、融资或增发 |
-| 固定价合同与集中客户 | 最新Q1固定总价收入占约72.7%，成本超支、采购政策变化影响利润 | 合同亏损准备、验收问题、客户预算变化 |
-| 财报重述、内控与诉讼 | 已发生重述，诉讼是未决指控而非确定负债 | 内控缺陷未修复、进一步重述、重大裁判或和解 |
+| 扩产、库存和未开票应收占款 | 盈利增长却没有可供股东分配的现金 | FCF持续负值、库存及未开票应收继续增加、现金或短投下降 |
+| 政府采购延迟、取消或拨款不足 | SCAR终止已说明框架并非保证收入 | 已拨款订单下降、交付延期、指引下调 |
+| SCDE盈利反复及商誉减值 | 规模订单未必持续带来利润 | 分部调整后EBITDA再度转负、减值、交付不达标 |
+| 固定价格合同和制造成本 | 成本超支可能侵蚀合同利润 | 产品毛利率下降、合同亏损准备、验收延迟 |
+| 内控、诉讼及融资稀释 | 财报可信度、融资成本与每股回报受损 | 内控整改未获确认、诉讼重大进展、债务上升或增发 |
 
-**结论：** 新订单使需求侧比11月6日更有说服力；但未公布新季度实际盈利与现金流，不应把订单当利润。维持中性偏谨慎；本次市场情景重新定价，不构成独立安全边际或交易指令。
+**总结：** 最大失败路径是订单增长而资本投入、库存和回款长期吞噬现金，导致融资压力及估值下修。Q2盈利恢复是实质改善，但盘后价格已经靠近条件性基础上沿，尚不能证明独立安全边际。
