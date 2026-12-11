@@ -19,10 +19,10 @@ test("each tracked 2026 Q3 reporting-season stock has a verified date state", ()
   }
 });
 
-test("December 1 earnings calendar reflects official NVDA, PL and ORCL updates", () => {
+test("December 11 earnings calendar reflects official NVDA, PL and ORCL updates", () => {
   for (const [symbol, quarter, date, status] of [
     ["NVDA", "FY2027 Q3", "2026-11-17", "reported"],
-    ["PL", "FY2027 Q3", "2026-12-10", "scheduled"],
+    ["PL", "FY2027 Q3", "2026-12-10", "reported"],
     ["ORCL", "FY2027 Q2", "2026-12-14", "scheduled"],
   ]) {
     const entry = earnings.entries[symbol];
