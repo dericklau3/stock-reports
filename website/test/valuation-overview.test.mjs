@@ -78,18 +78,35 @@ test("active reports provide scenario price data and deleted stocks stay out of 
   for (const symbol of expectedSymbols) {
     const company = companyBySymbol.get(symbol);
     assert.ok(company, symbol + " missing from index");
+    const latest = company.reports[0];
+    assert.ok(latest, symbol + " missing latest report");
+    assert.match(company.lastUpdated, /^\d{4}-\d{2}-\d{2}$/, symbol + " missing report date");
+    assert.equal(company.lastUpdated, latest.date, symbol + " date must follow latest report");
+    assert.equal(company.lastUpdated, latest.title.match(/\d{4}-\d{2}-\d{2}/)?.[0], symbol + " date must match report title");
+    assert.deepEqual(company.valuation, extractValuationRanges(latest.content), symbol + " valuation must come from latest report");
     for (const scenario of ["bear", "base", "bull"]) {
       const range = company.valuation?.[scenario];
       assert.ok(range && range.low > 0 && range.high >= range.low, symbol + " " + scenario + " missing or invalid");
     }
   }
+});
 
-  const spcx = companyBySymbol.get("SPCX");
-  assert.ok(spcx);
-  assert.equal(spcx.lastUpdated, "2026-11-11");
-  assert.deepEqual(spcx.valuation.bear, { low: 97.33, high: 120.68 });
-  assert.deepEqual(spcx.valuation.base, { low: 120.68, high: 160.78 });
-  assert.deepEqual(spcx.valuation.bull, { low: 160.78, high: 221.13 });
-  assert.match(spcx.reports[0].content, /条件性市场隐含定价情景/);
-  assert.match(spcx.reports[0].content, /不是已通过现金流独立验证的内在合理价值/);
+test("market-implied scenario price ranges parse correctly from a stable report fixture", () => {
+  const report = [
+    "# Frozen valuation fixture",
+    "## 3. 估值分析",
+    "| 估值情景 | 经营依据与定价锚点 | 条件性市场隐含价格（USD/股） | 相对现价模型价差 |",
+    "| --- | --- | --- | --- |",
+    "| 悲观 | Q1+Q2年化收入 | **$97.33–$120.68/股** | -30.4% 至 -13.7% |",
+    "| 基础 | Q1–Q3年化收入 | **$120.68–$160.78/股** | -13.7% 至 14.9% |",
+    "| 乐观 | Q2+Q3年化收入 | **$160.78–$221.13/股** | 14.9% 至 58.1% |",
+    "**独立内在合理价值核验仍未通过**，不是目标价或安全边际证明。",
+  ].join("\n");
+  assert.deepEqual(extractValuationRanges(report), {
+    bear: { low: 97.33, high: 120.68 },
+    base: { low: 120.68, high: 160.78 },
+    bull: { low: 160.78, high: 221.13 },
+    currency: "USD",
+    unit: "股",
+  });
 });
