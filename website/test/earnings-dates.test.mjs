@@ -5,7 +5,7 @@ import test from "node:test";
 const earnings = JSON.parse(await readFile(new URL("../src/data/earnings-q3-2026.json", import.meta.url), "utf8"));
 
 test("each tracked 2026 Q3 reporting-season stock has a verified date state", () => {
-  const symbols = "AAPL AMZN AVAV CRCL GOOG HOOD INTC LMND META MSFT NVDA ORCL PL RKLB SKHY SPCX TEM TSLA VST".split(" ");
+  const symbols = "AAPL AMZN CRCL GOOG HOOD INTC LMND META MSFT NVDA ORCL PL RKLB SKHY SPCX TEM TSLA VST".split(" ");
   assert.deepEqual(Object.keys(earnings.entries).sort(), symbols.sort());
   for (const [symbol, info] of Object.entries(earnings.entries)) {
     assert.ok(info.quarter, symbol + " missing fiscal quarter");
@@ -19,10 +19,9 @@ test("each tracked 2026 Q3 reporting-season stock has a verified date state", ()
   }
 });
 
-test("December 1 earnings calendar reflects official NVDA, AVAV, PL and ORCL updates", () => {
+test("December 1 earnings calendar reflects official NVDA, PL and ORCL updates", () => {
   for (const [symbol, quarter, date, status] of [
     ["NVDA", "FY2027 Q3", "2026-11-17", "reported"],
-    ["AVAV", "FY2027 Q2", "2026-12-08", "scheduled"],
     ["PL", "FY2027 Q3", "2026-12-10", "scheduled"],
     ["ORCL", "FY2027 Q2", "2026-12-14", "scheduled"],
   ]) {
@@ -34,7 +33,7 @@ test("December 1 earnings calendar reflects official NVDA, AVAV, PL and ORCL upd
 });
 
 test("removed stocks have no earnings entries", () => {
-  for (const symbol of ["IAU", "QCOM", "CBRS"]) {
+  for (const symbol of ["IAU", "QCOM", "CBRS", "AVAV"]) {
     assert.equal(Object.hasOwn(earnings.entries, symbol), false);
   }
 });
