@@ -1,22 +1,22 @@
-# Oracle（NYSE：ORCL）完整深度研究｜2026-12-03
+# Oracle（NYSE：ORCL）完整深度研究｜2026-12-15
 
-- **投资观点：**中性偏谨慎。11月20日融资落实声明缓解近期资金压力，然而巨额负自由现金流、昂贵债务和客户集中仍使安全边际未获证实。
-- **核心逻辑：**OCI已实现收入与算力交付高速增长，数据库和应用软件提供经营基础；关键是把订单变成可持续的每股现金回报。
-- **主要风险：**客户融资与付款、长期租赁、信用评级和再融资压力，以及设备投入、股权稀释超过主营利润增长。
+- **投资观点：**中性偏谨慎。Q2超预期及Abilene提前完工强化增长逻辑，但现金消耗扩大、监管相关合同移除与高杠杆尚未证明安全边际。
+- **核心逻辑：**OCI算力交付已经转化为收入与营业利润，融资安排降低前期资金需求；下一步是持续回款及每股自由现金流。
+- **主要风险：**负自由现金流、客户集中与出口管制、再融资与租赁义务，以及设备更新和股权稀释。
 
 | PE（TTM，GAAP稀释口径） | Forward PE（FY2028调整后一致预期） |
 |---|---|
-| 16.80x | 9.69x |
+| 16.83x | 8.93x |
 
-| 指标 | FY26 Q2（2025-11-30） | FY26 Q3（2026-02-28） | FY26 Q4（2026-05-31） | FY27 Q1（2026-08-31） | EPS TTM |
+| 指标 | FY26 Q3（2026-02-28） | FY26 Q4（2026-05-31） | FY27 Q1（2026-08-31） | FY27 Q2（2026-11-30） | EPS TTM |
 |---|---:|---:|---:|---:|---:|
-| 稀释EPS（USD/股） | 2.10 | 1.27 | 1.45 | 1.56 | 6.38 |
+| 稀释EPS（USD/股） | 1.27 | 1.45 | 1.56 | 1.58 | 5.86 |
 
-参考股价107.19美元（12月2日美股常规收盘）；Forward采用FY2028（2028-05-31）调整后EPS一致预期11.06美元（Stock Analysis，11月23日快照，非未来12个月）；FY26Q2含Ampere税前27亿美元出售收益。[历史报价](https://stockanalysis.com/stocks/orcl/history/)｜[一致预期](https://stockanalysis.com/stocks/orcl/forecast/)｜[Q2](https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx)｜[Q3](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx)｜[Q4](https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/)｜[Q1](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/)。
+参考价98.60美元（12月14日常规收盘，财报盘后发布）；FY2028调整后EPS一致预期11.04美元（12月14日数据快照，非NTM，未必完全消化盘后业绩）。[报价](https://www.investing.com/equities/oracle-corp-historical-data)｜[一致预期](https://stockanalysis.com/stocks/orcl/forecast/)｜[Q3](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx)｜[Q4](https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/)｜[Q1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)｜[Q2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)。
 
 ## 1. 近期已公布的重大事件
 
-核查窗口2025-12-03至2026-12-03，按公告月份升序排列已核实的A级事件；普通产品发布、单个项目施工留底稿。
+窗口2025-12-15至2026-12-15；保留仍影响投资逻辑的12月10日早期背景及旧报告有来源的历史事件，并补充监管及最新财报事件。
 
 <div class="event-roadmap" aria-label="重大事件时间轴">
 <section class="event-month" data-month="2025-12">
@@ -284,6 +284,24 @@
 
 <details class="event-entry">
 <summary>
+<span class="event-entry-title">美国先进芯片远程访问管制</span>
+<span class="event-entry-preview">新规导致部分算力合同被移除</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-11-16（11月19日生效）。
+
+**公布了什么：** BIS发布临时最终规则，限制特定境外主体通过远程方式使用先进计算资源。12月14日管理层确认因此取消或移除部分RPO合同；具体客户及金额未披露。
+
+**对公司的实际意义：** 首次得到公司层面合同受影响的确认；监管风险已经从潜在风险变成经营事实。
+
+**原始来源：** [联邦公报](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)｜[Q2电话会](https://stockanalysis.com/stocks/orcl/transcripts/749603-q2-2027/)
+
+</div>
+</details>
+
+<details class="event-entry">
+<summary>
 <span class="event-entry-title">OpenAI合同融资落实声明</span>
 <span class="event-entry-preview">公司称供应商融资已就位、无需依赖新增谈判</span>
 </summary>
@@ -300,45 +318,101 @@
 </div>
 </details>
 </section>
+<section class="event-month" data-month="2026-12">
+<h3 class="event-month-heading">2026-12</h3>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Q2超预期、订单储备环比下降</span>
+<span class="event-entry-preview">营收增长38%，OCI增长146%，RPO降至6380亿美元</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-12-14。
+
+**公布了什么：** 营收220.89亿美元，调整后EPS 2.04美元；新增Google、Meta等客户算力合同420亿美元。RPO从6640亿降至6380亿，原因包括收入确认和监管相关合同移除。管理层称12月初已补足被移除合同的价值，未披露更新后的RPO总额。
+
+**对公司的实际意义：** 经营增长与订单风险同时得到验证；新增合同不能直接等同回款，监管影响不可忽略。
+
+**原始来源：** [SEC业绩附件](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)｜[电话会](https://stockanalysis.com/stocks/orcl/transcripts/749603-q2-2027/)
+
+</div>
+</details>
+
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Abilene园区提前完工</span>
+<span class="event-entry-preview">提前交付算力同时提前发生资本开支</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-12-14。
+
+**公布了什么：** 公司披露Abilene吉瓦级园区已完成，提前交付推动收入增长；单季CapEx 308.25亿美元，FCF负244.18亿美元。
+
+**对公司的实际意义：** 降低该园区施工执行风险，但项目利润、利用率和实际回款未单列；收入与支出提前不能直接外推。
+
+**原始来源：** [SEC业绩附件](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+
+</div>
+</details>
+
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">融资方案落实及现金流目标确认</span>
+<span class="event-entry-preview">公司称FY27–FY30投资周期资金已落实</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：** 2026-12-14。
+
+**公布了什么：** 公司表示已签署客户预付400亿美元、客户自供硬件450亿美元、供应商融资250亿美元的安排，预计过渡期合计推迟约1100亿美元前期现金投入。现有债务再融资不包含在资金落实声明中。
+
+**对公司的实际意义：** 减少新增股债融资风险，但不是1100亿美元已经收到，也不是永久免除成本。FY27下半年FCF约负50亿美元、FY28下半年转正均仍是管理层目标。
+
+**原始来源：** [SEC业绩附件](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+
+</div>
+</details>
+</section>
 </div>
 
-更早背景：2025-07-22 OpenAI与Oracle公布额外4.5GW合作，并非当日交付（[OpenAI原始公告](https://openai.com/index/stargate-advances-with-partnership-with-oracle/)）。9月24日Reuters报道Jupiter因电力潜在延迟发出不可抗力通知，尚未取得通知原件，10月电价及许可提案也不能写成最终批准；本次未逐页穷尽全部SEC 8-K、地方许可和所有客户原始档案，5月、8月及部分其他月份的独立事件覆盖不完整。
+更早背景：2025-07-22 OpenAI与Oracle公布额外4.5GW合作，非当日交付（[OpenAI公告](https://openai.com/index/stargate-advances-with-partnership-with-oracle/)）。本次重点复核最新8-K、电话会与BIS新规；复用上次历史原始链接和已核实事件，未穷尽所有客户公告、地方许可、SEC 8-K与历史月份，尤其5月、8月仍覆盖不完整；不宣称完成全部12个月事件核查。
 
 ## 2. 公司正在做什么、做到哪一步？
 
 | 公司正在推进的重要事情 | 为什么重要、希望实现什么？ | 目前做到哪一步？下一关是什么？ |
 |---|---|---|
-| Stargate算力容量交付和回款 | 6640亿美元RPO必须转为计费收入及实际现金，不能只看合同总额 | 9月财报确认850MW及超过30万GPU交付；11月20日公司称Abilene近完工、Shackelford已许可，机架拟数周内交接；尚无本次独立确认的实际交接、各园区回款及利用率，下一关为客户验收、持续付款及RPO转换。[Q1](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/)｜[11月声明](https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/) |
-| 电力与数据中心投产（Jupiter、Michigan） | GPU安装后仍需稳定供电与许可才能产生收入 | Michigan已落实项目融资且在建；9月24日Reuters引述消息人士称Jupiter发出不可抗力通知，10月有能源成本及许可修订提案；最终许可、电力验收、延误期限及合同责任未核实。[Michigan](https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/)｜[报道](https://www.reuters.com/business/oracle-cites-force-majeure-shield-itself-controversial-data-center-bloomberg-2026-09-24/)｜[许可修订](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/) |
-| 从外部融资转向经营自给 | 决定扩张能否最终归普通股股东，而非新投资者或债权人 | 11月新增股债已交割，公司称供应商融资落实；最新财报现金开支仍超OCF。下一关：12月14日公司FAQ所列FY27Q2业绩、以后逐季FCF和新融资；FY28 H2转正与FY29至少300亿美元仍属目标。[SEC交割](https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm)｜[公司声明](https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/)｜[财报日历](https://investor.oracle.com/faq/default.aspx?print=1) |
-| 多云数据库与多芯片路线 | 维持数据库差异化、降低单一技术依赖，检验更轻资本的收入来源 | OCI的Google TPU计划2027年开始提供；多云数据库已有增长但绝对收入/利润未单列。下一关是实际客户采用、收费、续订和净利润，而非发布数量。[TPU合作](https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/)｜[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm) |
+| Stargate容量交付及客户回款 | 让RPO转为真实可计费收入及现金 | 12月14日公司确认Abilene完成，OCI营收100.37亿美元（同比+146%、环比+35.9%）；期末RPO约15%预计12个月内转收入。下一关是其他园区交付、回款、利用率；未披露项目级利润与实际回款。[Q2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)｜[电话会](https://stockanalysis.com/stocks/orcl/transcripts/749603-q2-2027/) |
+| 电力与园区投产（Jupiter、Michigan、Shackelford） | 供电许可和建设是履约前提 | Michigan融资已落实，Shackelford 11月公司称许可齐备；Jupiter曾有不可抗力报道及许可修订，原通知和最终许可仍未取得。下一个节点是实际供电、验收与收入，准确日期未核实。[Michigan](https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/)｜[Jupiter报道](https://www.reuters.com/business/oracle-cites-force-majeure-shield-itself-controversial-data-center-bloomberg-2026-09-24/)｜[11月声明](https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/) |
+| 由外部融资转向经营自给 | 将营业利润转换为股东现金回报 | Q2 FCF负244.18亿美元，半年负298.14亿美元；管理层预计FY27下半年负50亿美元、FY28下半年转正、FY29超过300亿美元。下一关是未来两季资本开支回落、预付款实际入账与供应商融资兑现，不再突破融资承诺。[Q2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm) |
+| 多云数据库与多芯片商业化 | 维持数据库护城河、减少技术与客户依赖 | SaaS收入42.91亿美元，同比增长10%；Google TPU预计2027年提供。下一关为实际付费采用与分部利润；多云数据库独立利润未披露。[Q2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)｜[TPU公告](https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/) |
 
 ## 3. 估值分析：当前股价贵不贵？
 
-**悲观 $94.36–$103.88/股｜基础 $118.42–$139.23/股｜乐观 $151.31–$154.84/股。** 基于近期真实财报的条件性市场定价情景参考，而非独立内在价值或未来目标价。对比价107.19美元（2026-12-02 NYSE常规收盘，[报价](https://stockanalysis.com/stocks/orcl/history/)）。
+**悲观 $95.78–$105.05/股｜基础 $116.11–$134.30/股｜乐观 $149.88–$163.22/股。** 基于近期真实财报的条件性市场隐含定价情景（非独立公允价值或未来目标价），资本结构含明确备考假设，独立合理性尚未证实。参考价98.60美元，2026-12-14美股常规收盘。
 
 | 估值情景 | 最近季度的经营依据与定价锚点 | 合理价格区间（USD/股；条件性） | 相对现价的模型价差区间 |
 |---|---|---|---|
-| 悲观 | 弱季度EBIT 21.856B机械年化至实际TTM 23.057B，负FCF、评级与融资压力对应11月低位定价；若现金缺口恶化或客户推迟交付，该档仍可能失守。 EV/EBIT 17.68x–18.04x（2026-11-20 $101.19；2026-11-25 $103.88）。 | **$94.36–$103.88/股** | -12.0% 至 -3.1% |
-| 基础 | FY26Q4 EBIT 6.133B×4至FY27Q1 6.728B×4，收入与EBIT已经增长但毛利代理下降、FCF为负；若交付与收入继续兑现且不突破融资承诺，才支持此档。 EV/EBIT 18.80x–19.54x（2026-11-24 $109.50；2026-11-17 $115.00）。 | **$118.42–$139.23/股** | +10.5% 至 +29.9% |
-| 乐观 | 使用最新已实现EBIT 6.728B×4，按11月较高定价；客户自带设备、预付及交付提速已有证据，但须实际FCF改善、有效融资成本下降才支持此档。 EV/EBIT 20.94x–21.35x（2026-11-13 $125.35；2026-11-11 $128.38）。 | **$151.31–$154.84/股** | +41.2% 至 +44.5% |
+| 悲观 | Q4 EBIT机械年化24.532B至实际TTM 25.755B；近期低位定价16.82–17.14x（12月7日94.80、12月11日97.18）。资本支出高企、RPO移除、融资成本上升时适用，极端下行情景不受该区间保护。 | **$95.78–$105.05/股** | -2.86% 至 +6.55% |
+| 基础 | Q1 EBIT 6.728B×4至Q1/Q2平均EBIT×4=28.316B；平滑提前交付影响。11月20日101.19、11月24日109.50对应17.68–18.80x；验证为后续交付延续及现金缺口收窄。 | **$116.11–$134.30/股** | +17.76% 至 +36.21% |
+| 乐观 | 最新Q2 EBIT 7.430B×4=29.720B；11月17日115、11月13日125.35对应19.54–20.94x；要求提前投产不是一次性、客户预付与融资确实减轻现金负担。 | **$149.88–$163.22/股** | +52.00% 至 +65.54% |
 
-**最近三季的实际经营基础（十亿美元）：** FY26Q3、FY26Q4、FY27Q1收入17.190→19.184→19.345，GAAP营业利润5.464→6.133→6.728，营业利润率31.79%→31.97%→34.78%；直接成本毛利代理64.56%→65.22%→60.03%，归普通股净利润3.699→4.223→4.679，FCF −11.484→−1.873→−5.396。资本开支18.635→16.493→28.499，SBC 1.328→1.203→1.127。GAAP营业利润用于估值，避免Ampere和Bloom权证一次性非经营收益干扰；季度×4只是运行率示意，Q4许可季节性与AI投产速度使其不等于全年预测。实际TTM EBIT 23.057B低于基础情景24.532–26.912B，支持增长方向但提醒可能高估持续性。[Q2累计](https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm)｜[Q3](https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm)｜[年报](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)｜[最新10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)。
+最近三季（FY26Q4、FY27Q1、FY27Q2）营收19.184→19.345→22.089B，GAAP EBIT 6.133→6.728→7.430B，营业利润率31.97%→34.78%→33.64%；直接成本毛利代理65.22%→60.03%→58.71%；归普通股净利润4.223→4.679→4.877B。OCF 14.620→23.103→6.407B；CapEx 16.493→28.499→30.825B；FCF -1.873→-5.396→-24.418B，SBC 1.203→1.127→1.140B。实际TTM EBIT 25.755B，低于基础运行率，且最新季收入因提前投产受益；机械年化不等于预测。旧季度Q2含Ampere出售税前2.7B，不用于营业利润估值。[Q4](https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/)｜[Q1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)｜[Q2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)。
 
-**资本桥接及计算：** 8月末现金及有价证券37.077B、借款125.337B、融资租赁9.185B、优先股清算索偿5B、少数权益0.424B。加11月新债10B，假设两项融资净款合计约19.9B尚留账上，得备考净索偿92.969B；9月7日普通股3.023736B加11月新股0.086206897B，备考股数3.109942897B。此为有据备考而非12月实际余额，未纳入期后经营支出及股权奖励变动；经营租赁34.621B不另资本化（EBIT已扣经营租赁费用），尚未起租未来未折现租赁付款288B另作风险；优先股保留索偿、不重复加转换股数。[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)｜[交割8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm)。
+资本桥接：11月末现金及有价证券34.738B、借款134.851B；最新完整10-Q及融资租赁明细未取得，暂沿用8月融资租赁9.185B、优先股索偿5B、少数权益0.424B作为待核代理，净索偿114.722B；普通股9月7日3.023736B加11月发行0.086206897B，备考3.109942897B，非最新实际期末股数；公司Q3调整后EPS指引按3.15B稀释股计算，提示未来转换及稀释风险。经营租赁已在EBIT中计费，不额外资本化；最新披露非流动经营租赁37.795B，未起租义务明细待10-Q。新融资已包含于11月余额，不重复添加。备考市值306.64B，EV421.36B，EV/TTM EBIT 16.36x。
 
-公式：观察倍数＝（历史收盘价×备考股数＋备考净索偿）÷实际TTM EBIT；每股情景价格＝（经营基线×观察倍数−备考净索偿）÷备考股数。11月所有锚点均为已完成增发后的交易日，沿用相同备考资本桥接，未假装取得逐日资产负债。基础下限计算（24.532×18.801568−92.969）÷3.109942897＝$118.42，上限（26.912×19.543411−92.969）÷3.109942897＝$139.23；其余端点见底稿。当前备考市值333.35B、EV 426.32B、EV/TTM EBIT 18.49x。
+公式：历史观察倍数=（历史价格×3.109942897＋旧备考净索偿92.969）÷当时已知TTM EBIT 23.057；情景每股价格=（实际经营基线×观察倍数−最新备考净索偿114.722）÷3.109942897。11月价格来自12月3日旧研究历史报价记录，12月价格重新核对[历史报价](https://www.investing.com/equities/oracle-corp-historical-data)；历史桥接为统一备考、非逐日实值。基础下限（26.912×17.68070962−114.722）÷3.109942897=$116.11，上限（28.316×18.80156773−114.722）÷3.109942897=$134.30。每新增10B未计净索偿，其他条件不变每股减少约3.22美元。用3.15B稀释股敏感性时须避免优先股转换重复扣减。
 
-**现金交叉检查：** TTM OCF 46.940B减CapEx 75.660B＝FCF −28.720B，约为当前备考市值的-8.62%。最新单季23.103B OCF含11.363B具有显著融资成分的客户预付增加，简单剔除后OCF 11.740B、FCF −16.759B（敏感性分析，非GAAP重述；预付款是真实现金但伴随服务义务）。所以低PE和价格低于基础情景均不证明便宜。12月2日Reuters报道近三个月Oracle债券利差中位数扩大178基点，是市场风险信号而非新债违约。若19.9B融资净款已经投入，其他条件不变每股桥接可减少约6.40美元；这不是期末实际净债务推断。[10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)｜[12月债市报道](https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/)。
+现金交叉检查：TTM OCF 51.281B、CapEx 94.452B、FCF -43.171B（约市值-14.08%）；半年预付融资成分11.867B，简单从OCF剔除后半年FCF为-41.681B，非GAAP重述。Q2 GAAP利息费用1.531B同比+45%。最新现金流不足以支持独立价值判断；虽然现价低于基础模型，不能据此认定便宜。Q2收入相对21.32B预期超3.61%，调整后EPS相对1.89超7.94%（[市场预期](https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060)）；FY27营收超过90B、调整后EPS超过8.10是指引，不计入上述实际经营估值。公司确认资金落实，但关键现金流仍是预期。
 
 ## 4. 主要投资风险
 
 | 主要风险 | 可能产生什么影响 | 需要警惕的信号 |
 |---|---|---|
-| 资金虽到位但自由现金流未转正 | 高CapEx与设备更新持续侵蚀股东现金；可能再次融资 | 剔除具有融资成分的预付后现金仍弱、FY28 H2转正承诺推迟 |
-| 客户集中、OpenAI履约与付款 | 客户资金来源不稳定可能引发订单推迟、设备闲置或租约损失 | 合同变更、应收与预付异常、实际使用和回款落后 |
-| 信用降级及昂贵债务 | 11月债券票息7.00–8.65%，额外年票息7.7675亿美元；再融资成本可吞噬经营利润 | BBB-进一步降级、利差持续扩大、再融资或短债成本上升 |
-| 电力、建设及租赁刚性 | 8月尚未起租租赁未来付款约288B（15–19年），延误可能出现未产生收入但承担成本 | Jupiter供电许可推迟、机架交付或客户验收延误、租赁付款增长 |
-| 稀释及利润质量 | Q1普通股ATM和11月新增股数已发生，优先股未来转换、SBC使每股价值承压 | 实际普通股数继续上升、额外融资超出承诺、非经常性收益掩盖经营放缓 |
+| 现金流与重资本投资 | 持续负FCF、设备更新和预付义务侵蚀回报 | FY27下半年FCF不能改善至约负5B，FY28下半年转正延期 |
+| 客户集中与出口管制 | 部分合同已因监管被移除；客户融资或违约会影响设备利用率和租赁负担 | 新增合同不能补足到期或取消合同，下一季RPO及回款下滑；客户付款与合同集中度细节待披露 |
+| 高杠杆及再融资 | 11月债券利率7.00–8.65%，Q2利息同比+45%，BBB-进一步降级可能提高成本 | 债券利差、短债续作、信用评级进一步恶化；资金落实声明不包括旧债再融资 |
+| 电力、建设、租赁与设备寿命 | 未投产资产和固定租金可能形成现金错配 | Jupiter等园区延期，设备折旧或租赁义务超预期，项目回报不能覆盖资本成本 |
+| 股权稀释及盈利质量 | 已增发约227.2百万股，优先股未来转换及SBC压低每股回报 | 额外增发、稀释股数超3.15B假设，调整后盈利与GAAP/现金持续分离 |
 
-**总结：** 最危险路径不是AI没有需求，而是数据中心建成与客户回款不及预期、但借款和长期租约依然要付，进而产生新的融资与稀释。公司11月声明改善了资金可得性，但只有持续的经营现金和设备投入后现金回报才能验证内在安全边际。
+**总结：** 最强反证是提前交付与资金落实确实改善了经营执行；但最危险的失败路径仍是客户需求或付款不如预期，刚性债务、租赁和资本开支却无法同步下降。低估值倍数只有在现金消耗持续下降、客户合同可兑现及每股回报改善时才构成更可信的安全边际。
