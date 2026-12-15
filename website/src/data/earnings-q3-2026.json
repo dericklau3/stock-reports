@@ -75,12 +75,6 @@
       "status": "reported",
       "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
     },
-    "ORCL": {
-      "quarter": "FY2027 Q2",
-      "date": "2026-12-14",
-      "status": "reported",
-      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-    },
     "PL": {
       "quarter": "FY2027 Q3",
       "date": "2026-12-10",

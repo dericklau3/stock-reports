@@ -31,11 +31,10 @@ test("each published stock report has an earnings entry and each calendar entry 
   }
 });
 
-test("December 15 earnings calendar reflects official NVDA, PL, ORCL, BRK.B and KO updates", () => {
+test("December 15 earnings calendar reflects official NVDA, PL, BRK.B and KO updates", () => {
   for (const [symbol, quarter, date, status] of [
     ["NVDA", "FY2027 Q3", "2026-11-17", "reported"],
     ["PL", "FY2027 Q3", "2026-12-10", "reported"],
-    ["ORCL", "FY2027 Q2", "2026-12-14", "reported"],
     ["BRK.B", "2026 Q3", "2026-11-07", "reported"],
     ["KO", "2026 Q3", "2026-10-27", "reported"],
   ]) {
@@ -47,7 +46,7 @@ test("December 15 earnings calendar reflects official NVDA, PL, ORCL, BRK.B and 
 });
 
 test("removed stocks have no earnings entries", () => {
-  for (const symbol of ["IAU", "QCOM", "CBRS", "AVAV"]) {
+  for (const symbol of ["IAU", "QCOM", "CBRS", "AVAV", "ORCL"]) {
     assert.equal(Object.hasOwn(earnings.entries, symbol), false);
   }
 });
