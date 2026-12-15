@@ -1,29 +1,43 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { buildReportIndex } from "../scripts/report-index.mjs";
 
 const earnings = JSON.parse(await readFile(new URL("../src/data/earnings-q3-2026.json", import.meta.url), "utf8"));
 
-test("each tracked 2026 Q3 reporting-season stock has a verified date state", () => {
-  const symbols = "AAPL AMZN CRCL GOOG HOOD INTC LMND META MSFT NVDA ORCL PL RKLB SKHY SPCX TEM TSLA VST".split(" ");
-  assert.deepEqual(Object.keys(earnings.entries).sort(), symbols.sort());
+test("each published stock report has an earnings entry and each calendar entry has a verified date state", async () => {
+  // Use the same index as the website rather than maintaining a second ticker list.
+  // The calendar may also track companies without a published deep-research report.
+  const index = await buildReportIndex(fileURLToPath(new URL("../../research/COMPANIES/", import.meta.url)));
+  assert.ok(index.companies.length > 0, "report index must not be empty");
+  const missing = index.companies.map(({ symbol }) => symbol).filter((symbol) => !Object.hasOwn(earnings.entries, symbol));
+  assert.deepEqual(missing, [], "published reports missing earnings entries");
+  assert.match(earnings.asOf, /^\d{4}-\d{2}-\d{2}$/);
   for (const [symbol, info] of Object.entries(earnings.entries)) {
     assert.ok(info.quarter, symbol + " missing fiscal quarter");
     assert.match(info.source, /^https:\/\//, symbol + " missing original source");
     assert.ok(["reported", "scheduled", "unannounced", "not-applicable"].includes(info.status), symbol);
     if (info.status === "reported" || info.status === "scheduled") {
-      assert.match(info.date, /^2026-\d{2}-\d{2}$/, symbol + " missing confirmed date");
+      assert.match(info.date, /^\d{4}-\d{2}-\d{2}$/, symbol + " missing confirmed date");
+      const parsed = new Date(info.date + "T00:00:00Z");
+      assert.ok(Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === info.date, symbol + " invalid calendar date");
+      if (info.status === "reported") {
+        assert.ok(info.date <= earnings.asOf, symbol + " reported date is after verification date");
+      }
     } else {
       assert.equal(info.date, null, symbol + " must not invent a date");
     }
   }
 });
 
-test("December 11 earnings calendar reflects official NVDA, PL and ORCL updates", () => {
+test("December 15 earnings calendar reflects official NVDA, PL, ORCL, BRK.B and KO updates", () => {
   for (const [symbol, quarter, date, status] of [
     ["NVDA", "FY2027 Q3", "2026-11-17", "reported"],
     ["PL", "FY2027 Q3", "2026-12-10", "reported"],
-    ["ORCL", "FY2027 Q2", "2026-12-14", "scheduled"],
+    ["ORCL", "FY2027 Q2", "2026-12-14", "reported"],
+    ["BRK.B", "2026 Q3", "2026-11-07", "reported"],
+    ["KO", "2026 Q3", "2026-10-27", "reported"],
   ]) {
     const entry = earnings.entries[symbol];
     assert.equal(entry.quarter, quarter, symbol);
