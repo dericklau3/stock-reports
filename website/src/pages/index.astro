@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import index from "../data/report-index.json";
 import earningsCalendar from "../data/earnings-q3-2026.json";
 import { withBase } from "../lib/markdown.js";
+import { getEarningsEntry } from "../lib/earnings.js";
 
 const base = import.meta.env.BASE_URL;
 const companies = [...index.companies].sort((a, b) =>
@@ -78,7 +79,9 @@ function toneFromView(value) {
     </div>
 
     <section class="stock-grid" id="stock-grid" aria-label="股票研究报告">
-      {companies.map((company) => (
+      {companies.map((company) => {
+        const earnings = getEarningsEntry(quarterEarnings, company.symbol);
+        return (
         <a
           class="stock-card"
           href={withBase(base, "stocks/" + company.symbol + "/")}
@@ -104,27 +107,35 @@ function toneFromView(value) {
               </span>
             )}
           </div>
-          {quarterEarnings[company.symbol] && (
+          {earnings ? (
             <div
               class="stock-card-earnings"
-              data-earnings-status={quarterEarnings[company.symbol].status}
-              title={`财报季度：${quarterEarnings[company.symbol].quarter}。日期按美国当地日期；资料来源：${quarterEarnings[company.symbol].source}`}
+              data-earnings-status={earnings.status}
+              title={`财报季度：${earnings.quarter}。日期按美国当地日期；资料来源：${earnings.source}`}
             >
-              <span class="earnings-quarter">{quarterEarnings[company.symbol].quarter} 财报</span>
+              <span class="earnings-quarter">{earnings.quarter} 财报</span>
               <span class="earnings-schedule">
-                {quarterEarnings[company.symbol].date ? (
-                  <time class="earnings-date" datetime={quarterEarnings[company.symbol].date}>{quarterEarnings[company.symbol].date}</time>
+                {earnings.date ? (
+                  <time class="earnings-date" datetime={earnings.date}>{earnings.date}</time>
                 ) : (
-                  <span class="earnings-date">{quarterEarnings[company.symbol].status === "not-applicable" ? "不适用" : "日期待公告"}</span>
+                  <span class="earnings-date">{earnings.status === "not-applicable" ? "不适用" : "日期待公告"}</span>
                 )}
-                <span class:list={["earnings-status", "earnings-status-" + quarterEarnings[company.symbol].status]}>
-                  {earningsStateText[quarterEarnings[company.symbol].status]}
+                <span class:list={["earnings-status", "earnings-status-" + earnings.status]}>
+                  {earningsStateText[earnings.status]}
                 </span>
+              </span>
+            </div>
+          ) : (
+            <div class="stock-card-earnings" data-earnings-status="unverified" title="尚未录入经过核实的财报日历资料">
+              <span class="earnings-quarter">财报</span>
+              <span class="earnings-schedule">
+                <span class="earnings-date">待核实</span>
               </span>
             </div>
           )}
         </a>
-      ))}
+        );
+      })}
     </section>
     <p class="earnings-date-note">财报日期按美国当地日期展示；部分公司财年与自然季度不同。未正式宣布的日期不采用第三方预测。</p>
     <div id="no-results" class="no-results" hidden>

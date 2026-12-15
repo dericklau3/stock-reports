@@ -59,6 +59,9 @@ test("each homepage stock card renders symbol, company, rating, latest report da
   assert.match(cardMarkup, /class="stock-card-middle"/);
   assert.match(cardMarkup, /class="earnings-date"/);
   assert.match(home, /earningsCalendar\.entries/);
+  assert.match(home, /getEarningsEntry\(quarterEarnings, company\.symbol\)/);
+  assert.match(cardMarkup, /data-earnings-status="unverified"/);
+  assert.match(cardMarkup, /待核实/);
   for (const name of ["stock-description", "report-pill", "card-meta", "stock-logo", "card-open"]) {
     assert.doesNotMatch(cardMarkup, new RegExp(name), name + " must not be visible inside stock cards");
   }

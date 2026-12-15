@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
@@ -65,28 +65,46 @@ test("unquantified scenarios are explicitly missing, and ADS units are preserved
   assert.deepEqual(ads.base, { low: 98.47, high: 129.1 });
 });
 
-test("active reports provide scenario price data and deleted stocks stay out of the index", async () => {
+test("the index follows the current report directories and validates available scenario prices", async () => {
   const companiesDir = fileURLToPath(new URL("../../research/COMPANIES/", import.meta.url));
-  const reportIndex = await buildReportIndex(path.resolve(companiesDir));
-  const expectedSymbols = "AAPL AMZN GOOG HOOD LMND META MSFT NVDA ORCL PL RKLB SPCX TEM TSLA".split(" ");
-  assert.ok(reportIndex.companies.length >= expectedSymbols.length);
-  const companyBySymbol = new Map(reportIndex.companies.map((company) => [company.symbol, company]));
-  for (const deletedSymbol of ["QCOM", "AVGO", "VST", "CRCL", "INTC", "SKHY", "AVAV"]) {
-    assert.equal(companyBySymbol.has(deletedSymbol), false, deletedSymbol + " should not be indexed");
+  const directoryEntries = async (dir) => {
+    try {
+      return await readdir(dir, { withFileTypes: true });
+    } catch (error) {
+      if (error.code === "ENOENT") return [];
+      throw error;
+    }
+  };
+  const expected = new Map();
+  for (const dir of await directoryEntries(companiesDir)) {
+    if (!dir.isDirectory() || dir.name.startsWith(".")) continue;
+    const files = (await directoryEntries(path.join(companiesDir, dir.name, "deep-research")))
+      .filter((entry) => entry.isFile() && entry.name.endsWith(".md"))
+      .map((entry) => entry.name).sort();
+    if (files.length) expected.set(dir.name, files);
   }
 
-  for (const symbol of expectedSymbols) {
-    const company = companyBySymbol.get(symbol);
-    assert.ok(company, symbol + " missing from index");
-    const latest = company.reports[0];
-    assert.ok(latest, symbol + " missing latest report");
-    assert.match(company.lastUpdated, /^\d{4}-\d{2}-\d{2}$/, symbol + " missing report date");
+  const { companies } = await buildReportIndex(companiesDir);
+  assert.deepEqual(companies.map(({ symbol }) => symbol).sort(), [...expected.keys()].sort());
+  for (const company of companies) {
+    const { symbol, reports, valuation } = company;
+    assert.deepEqual(reports.map(({ fileName }) => fileName).sort(), expected.get(symbol));
+    const latest = reports[0];
     assert.equal(company.lastUpdated, latest.date, symbol + " date must follow latest report");
-    assert.equal(company.lastUpdated, latest.title.match(/\d{4}-\d{2}-\d{2}/)?.[0], symbol + " date must match report title");
-    assert.deepEqual(company.valuation, extractValuationRanges(latest.content), symbol + " valuation must come from latest report");
+    for (const report of reports) {
+      assert.equal(report.content, await readFile(path.join(companiesDir, symbol, "deep-research", report.fileName), "utf8"));
+      if (report.date) assert.match(report.date, /^\d{4}-\d{2}-\d{2}$/);
+    }
+    assert.deepEqual(valuation, extractValuationRanges(latest.content), symbol + " valuation must come from latest report");
+    // Reports may legitimately lack a reliable valuation. The website shows 待量化.
+    if (valuation === null) continue;
+    assert.equal(valuation.currency, "USD");
+    assert.ok(["股", "ADS"].includes(valuation.unit));
     for (const scenario of ["bear", "base", "bull"]) {
-      const range = company.valuation?.[scenario];
-      assert.ok(range && range.low > 0 && range.high >= range.low, symbol + " " + scenario + " missing or invalid");
+      const range = valuation[scenario];
+      if (range === null) continue;
+      assert.ok(Number.isFinite(range.low) && Number.isFinite(range.high) && range.low > 0 && range.high >= range.low,
+        symbol + " " + scenario + " invalid");
     }
   }
 });

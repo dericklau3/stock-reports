@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import test from "node:test";
@@ -135,4 +135,33 @@ test("view extraction reads only report conclusions and not long metadata", () =
   assert.equal(extractInvestmentView("# Intel\n\n- **投资观点：**中性偏谨慎。Xeon盈利强劲。\n- **研究截止：**2026-11-02"), "中性偏谨慎");
   assert.equal(extractInvestmentView("# NVDA\n\n**谨慎看好。** 数据中心增长强劲。"), "谨慎看好");
   assert.equal(extractInvestmentView("# ABC\n\n- **核心逻辑：**增长中。"), "研究中");
+});
+
+test("adding, removing, restoring and deleting all reports rebuilds the index from disk", async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), "stock-reports-lifecycle-"));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const companies = path.join(root, "COMPANIES");
+  const symbols = async () => (await buildReportIndex(companies)).companies.map(({ symbol }) => symbol).sort();
+  const add = async (symbol, fileName, content) => {
+    const dir = path.join(companies, symbol, "deep-research");
+    await mkdir(dir, { recursive: true });
+    await writeFile(path.join(dir, fileName), content);
+  };
+  assert.deepEqual(await symbols(), []);
+  await add("MOCK.A", "deep-research.md", "# Mock A（MOCK.A）研究｜2026-12-01\n");
+  assert.deepEqual(await symbols(), ["MOCK.A"]);
+  await add("MOCK.B", "deep-research.md", "# Mock B（MOCK.B）研究｜2026-12-02\n");
+  assert.deepEqual(await symbols(), ["MOCK.A", "MOCK.B"]);
+  await add("MOCK.A", "2026-12-03-deep-research.md", "# Mock A new report\n");
+  const latest = (await buildReportIndex(companies)).companies.find(({ symbol }) => symbol === "MOCK.A");
+  assert.equal(latest.lastUpdated, "2026-12-03");
+  assert.equal(latest.valuation, null);
+  await rm(path.join(companies, "MOCK.A", "deep-research"), { recursive: true });
+  assert.deepEqual(await symbols(), ["MOCK.B"]);
+  await rm(path.join(companies, "MOCK.B"), { recursive: true });
+  assert.deepEqual(await symbols(), []);
+  await add("MOCK.A", "deep-research.md", "# Mock A restored｜2026-12-04\n");
+  assert.deepEqual(await symbols(), ["MOCK.A"]);
+  await rm(companies, { recursive: true });
+  assert.deepEqual(await symbols(), []);
 });

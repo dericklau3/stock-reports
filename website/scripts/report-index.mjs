@@ -1,4 +1,4 @@
-import { readdir, readFile, stat } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 
 export function slugForReport(fileName) {
@@ -119,18 +119,17 @@ export function extractValuationRanges(markdown) {
   };
 }
 
-async function pathExists(filePath) {
+async function readDirectoryOrEmpty(directory) {
   try {
-    await stat(filePath);
-    return true;
-  } catch {
-    return false;
+    return await readdir(directory, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === "ENOENT") return [];
+    throw error;
   }
 }
 
 async function readReports(reportsDir) {
-  if (!(await pathExists(reportsDir))) return [];
-  const entries = await readdir(reportsDir, { withFileTypes: true });
+  const entries = await readDirectoryOrEmpty(reportsDir);
   const markdownFiles = entries
     .filter((entry) => entry.isFile() && entry.name.endsWith(".md"))
     .map((entry) => entry.name)
@@ -140,7 +139,7 @@ async function readReports(reportsDir) {
   for (const fileName of markdownFiles) {
     const content = await readFile(path.join(reportsDir, fileName), "utf8");
     const title = extractTitle(content, path.basename(fileName, ".md"));
-    const dateMatch = (fileName === "deep-research.md" ? title : fileName).match(/\d{4}-\d{2}-\d{2}/);
+    const dateMatch = fileName.match(/\d{4}-\d{2}-\d{2}/) || title.match(/\d{4}-\d{2}-\d{2}/);
     reports.push({
       slug: slugForReport(fileName),
       fileName,
@@ -149,11 +148,11 @@ async function readReports(reportsDir) {
       content,
     });
   }
-  return reports;
+  return reports.sort((a, b) => b.date.localeCompare(a.date) || b.fileName.localeCompare(a.fileName));
 }
 
 export async function buildReportIndex(companiesDir) {
-  const entries = await readdir(companiesDir, { withFileTypes: true });
+  const entries = await readDirectoryOrEmpty(companiesDir);
   const symbols = entries
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name)
