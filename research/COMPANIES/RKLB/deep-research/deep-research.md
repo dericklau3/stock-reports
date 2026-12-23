@@ -1,22 +1,22 @@
-# Rocket Lab Corporation（RKLB）深度个股研究｜2026-12-02
+# Rocket Lab Corporation（RKLB）深度个股研究｜2026-12-23
 
-- **投资观点：**中性偏谨慎。订单及交付持续扩大，但当前估值仍高度依赖Neutron商业化和Iridium并购后的现金回报，实际自由现金流及毛利率尚未证明高溢价合理。
-- **核心逻辑：**现有Electron/HASTE与Space Systems已形成可验证收入，Neutron取得大量预订却尚未首飞；收购Iridium可能带来经常性通信收入，必须验证订单、交付、利润、现金和每股权益依次兑现。
-- **主要风险：**Neutron再次延期、固定价格卫星合同超支、主要政府客户集中、持续烧钱与股权稀释、Iridium监管和现金/换股负担。
+- **投资观点：**中性偏谨慎。Iridium 提前交割，现金流短板明显缩小。但按最新收盘价，估算企业价值相当于两家过去四季收入合计的约23倍。
+- **核心逻辑：**原业务靠发射和制造取得订单，Iridium 带来持续收费的通信网络。决定股东回报的是这笔现金能否同时支撑火箭研发、网络更新和偿债。
+- **主要风险：**卫星批量生产超支、Neutron 再次延期、并购后利息与更新支出超过预期。仅用交割后三个交易日的价格无法证明股价便宜。
 
-| PE（TTM，GAAP稀释口径） | Forward PE（FY2027，2027-12-31） |
+| PE（TTM） | Forward PE（FY2027，2027-12-31，调整后） |
 |---|---|
-| 不适用（TTM亏损） | 待核实（预测盈利口径未明确，公开参考EPS为负） |
+| 不适用（亏损） | 约803倍，分母接近零 |
 
 | 指标 | 2025 Q4（12-31） | 2026 Q1（03-31） | 2026 Q2（06-30） | 2026 Q3（09-30） | EPS TTM |
 |---|---:|---:|---:|---:|---:|
-| 稀释EPS（美元/股） | -0.09 | -0.07 | -0.08 | -0.12 | -0.36 |
+| 稀释 EPS（美元/股） | -0.09 | -0.07 | -0.08 | -0.12 | -0.36 |
 
-参考股价：12月1日美东16:00常规收盘$58.19；四季单季GAAP EPS加总；[Q4正式公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-fourth-quarter-and-full-year-2025-financial)、[Q1](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm)、[Q2](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm)、[Q3](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)；[MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/RKLB/earnings/)查询日12月2日显示下一年EPS -0.04，未明确盈利口径且无独立预测日期，不计算Forward PE；[报价](https://stockanalysis.com/stocks/rklb/history/)。
+[12月22日收盘 $56.24](https://stockanalysis.com/stocks/rklb/history/)。交割前 GAAP 单季 EPS 加总，见 [Q4](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000012/rklb-02262026ex991.htm)、[Q1](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm)、[Q2](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm)、[Q3](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)。[S&P Global 经 Stock Analysis 展示](https://stockanalysis.com/stocks/rklb/forecast/)的12月22日快照给出下一财年调整后 EPS 约 $0.07，已舍入，无法确认全部分析师已更新并购模型，不用于定价。
 
 ## 1. 近期已公布的重大事件
 
-研究窗口2025-12-02至2026-12-02；以下保留已确认的A级独立事项，原有事件的后续执行并入第2节。
+核查窗口为2025年12月23日至2026年12月23日。更早的 SDA 合同因履约影响仍在，单独保留。客户未披露的合同和监管意见未能穷尽。
 
 <div class="event-roadmap" aria-label="RKLB重大事件时间轴">
 <section class="event-month" data-month="2025-12">
@@ -83,6 +83,23 @@
 <h3 class="event-month-heading">2026-03</h3>
 <details class="event-entry">
 <summary>
+<span class="event-entry-title">更新市场增发安排</span>
+<span class="event-entry-preview">发行上限10亿美元，须与实收区分</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-03-17。
+
+**公布了什么：**公司更新股票分销安排。按三季度申报回看，该轮直接售股约672.69万股，毛额4.74009亿美元。
+
+**对公司的实际意义：**后续协议取代前一轮，额度不累加。直接发行和远期预付分别对账，8月这一轮的完成情况见9月。
+
+**原始来源：**[SEC](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[同期申报](https://www.sec.gov/Archives/edgar/data/1819994/000162828026018789/rklb-20260317.htm)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
 <span class="event-entry-title">HASTE国防测试20次任务合同</span>
 <span class="event-entry-preview">约1.90亿美元多年合同，验证高超声速试飞商业需求</span>
 </summary>
@@ -110,7 +127,7 @@
 
 **公告及完成日期：**2026-04-14。
 
-**公布了什么：**Rocket Lab正式宣布完成德国Mynaric的收购，取得星间激光光通信终端及相关制造能力。2026Q2 10-Q并购附注的初步GAAP收购对价约**1.608亿美元**，与媒体和历史名义交易估值的计算口径不同；Q2该业务并表后收入约**1,319.5万美元**、经营亏损约**1,324.5万美元**，不能把合并收入误加在Space Systems分部之外。
+**公布了什么：**Rocket Lab正式宣布完成德国Mynaric的收购，取得星间激光通信终端及相关制造能力。2026Q2 10-Q并购附注的初步GAAP收购对价约**1.608亿美元**，与媒体和历史名义交易估值的计算口径不同；Q2该业务并表后收入约**1,319.5万美元**、经营亏损约**1,324.5万美元**，不能把合并收入误加在Space Systems分部之外。
 
 **对公司实际意义：**扩大空间网络终端供应能力和自有星座/第三方客户整合空间；负经营利润及后续质量认证意味着协同并未实现。
 
@@ -121,6 +138,57 @@
 </section>
 <section class="event-month" data-month="2026-05">
 <h3 class="event-month-heading">2026-05</h3>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">保密客户同时预订两型火箭</span>
+<span class="event-entry-preview">五次 Neutron 加三次 Electron</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-05-07。
+
+**公布了什么：**原定任务窗口为2026至2029年。客户身份及各次发射价格未披露。
+
+**对公司的实际意义：**尚未首飞就取得批量需求，履约仍受研制进度制约。不能把这五次再加到三季度末16次之外。
+
+**原始来源：**[公司公告](https://rocketlabcorp.com/updates/rocket-labs-biggest-launch-deal-yet-confidential-customer-books-multiple-neutron-and-electron-launches/)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">更新市场增发安排</span>
+<span class="event-entry-preview">发行上限30亿美元，须与实收区分</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-05-20。
+
+**公布了什么：**公司更新股票分销安排。按三季度申报回看，该轮直接售股约778.35万股，毛额10.55630亿美元。
+
+**对公司的实际意义：**后续协议取代前一轮，额度不累加。直接发行和远期预付分别对账，8月这一轮的完成情况见9月。
+
+**原始来源：**[SEC](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[同期申报](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000045/rklb-20260520.htm)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">进入美国太空军地球同步轨道项目</span>
+<span class="event-entry-preview">两颗卫星合同金额9,000万美元</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-05-21。
+
+**公布了什么：**任务含设计、制造、集成和运行搭载 Heimdall 载荷的卫星。
+
+**对公司的实际意义：**整星承包延伸至更高轨道，对交付与在轨运行承担更多责任。
+
+**原始来源：**[公司公告](https://rocketlabcorp.com/updates/rocket-lab-awarded-90m-contract-to-build-geo-satellites-hosting-space-domain-awareness-payload-for-u-s-space-force/)
+
+</div>
+</details>
 <details class="event-entry">
 <summary>
 <span class="event-entry-title">Motiv Space Systems收购完成</span>
@@ -150,9 +218,9 @@
 
 **实际签约日：**2026-06-28；**公开公告日：**2026-06-29。
 
-**公布了什么：**Rocket Lab和Iridium签署确定性收购协议，每股Iridium对价为27美元现金加一定比例RKLB股票；中间股价区间对应名义总对价54美元/IRDM股，拟交易企业价值约80亿美元。交易未完成，预计2027年交割（此前公司预计年中），受FCC及其他监管条件约束。
+**公布了什么：**Rocket Lab和Iridium签署确定性收购协议，每股Iridium对价为27美元现金加一定比例RKLB股票；中间股价区间对应名义总对价54美元/IRDM股，拟交易企业价值约80亿美元。当时预计2027年交割，实际于2026年12月17日提前完成，最终条款见12月。
 
-**对公司实际意义：**若实际完成，可能新增全球卫星通信用户、网络运营与经常性收费。但合同带来现金付款、换股稀释、Iridium现有贷款及未来卫星更新资金负担，不能提前并入今天的收入或净资产。
+**对公司实际意义：**这项交易旨在新增全球卫星通信用户、网络运营与经常性收费。但合同带来现金付款、换股稀释、Iridium现有贷款及未来卫星更新资金负担，交割前不能把双方历史报表直接当作合并业绩。
 
 **原始来源：**[Rocket Lab交易公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-acquire-iridium-historic-deal-creating-fully)｜[Iridium正式2026Q3 10-Q交易附注](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm)
 
@@ -170,7 +238,7 @@
 
 **合同签署/授予日期：**2026-07-21（Q2 10-Q期后事项）；**公司对外公告日期：2026-07-27**。
 
-**公布了什么：**美国太空军Space Systems Command的Rocket Systems Launch Program（RSLP）向Rocket Lab授予总额**2.66亿美元**多次亚轨道试验发射合同，包含**12次任务和最多6次额外选项**。首批发射最早预计2026年年底前后开始，计划主要利用阿拉斯加Kodiak发射设施；选项和发射进度不能当成已执行/全部已确认收入。该合同与2026-03-18的约1.90亿美元20次HASTE服务项目**不是同一笔，不能混为一个合同**。
+**公布了什么：**美国太空军Space Systems Command的Rocket Systems Launch Program（RSLP）向Rocket Lab授予总额**2.66亿美元**多次亚轨道试验发射合同，包含**12次任务和最多6次额外选项**。首项任务已于12月16日从美国弗吉尼亚州发射；选项和发射进度不能当成已执行/全部已确认收入。该合同与2026-03-18的约1.90亿美元20次HASTE服务项目**不是同一笔，不能混为一个合同**。
 
 **对公司实际意义：**国防/导弹防御试验需求进一步验证HASTE发射服务市场，真实确认收入仍依赖任务执行与客户验收，固定价任务的实际成本/利润率尚未公开。
 
@@ -198,21 +266,38 @@
 
 </div>
 </details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">更新市场增发安排</span>
+<span class="event-entry-preview">启动约19.44亿美元的收购融资</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-08-13。
+
+**公布了什么：**公司更新股票分销安排。按三季度申报回看，该轮直接售股约2931.23万股，毛额19.44367亿美元。
+
+**对公司的实际意义：**后续协议取代前一轮，额度不累加。直接发行和远期预付分别对账，8月这一轮的完成情况见9月。
+
+**原始来源：**[SEC](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[同期申报](https://www.sec.gov/Archives/edgar/data/1819994/000175392626001463/g085846_8k.htm)
+
+</div>
+</details>
 </section>
 <section class="event-month" data-month="2026-09">
 <h3 class="event-month-heading">2026-09</h3>
 <details class="event-entry">
 <summary>
-<span class="event-entry-title">19.44亿美元增发及Iridium融资重构</span>
+<span class="event-entry-title">Iridium 融资完成，桥贷取消</span>
 <span class="event-entry-preview">ATM增发约2930万股、撤销36亿美元桥贷承诺并安排存量贷款</span>
 </summary>
 <div class="event-detail-content">
 
-**公告及完成日期：**2026-09-15（公司融资说明）。
+**公告日期：**2026-09-15（公司融资说明）。
 
-**公布了什么：**在市场发行（ATM）29.3百万新股，募得19.44亿美元**毛额**，主要用于Iridium现金对价；Iridium既有17.75亿美元定期贷款取得控制权变更同意，交割后Rocket Lab子公司计划提供担保。**此前36亿美元桥接贷款承诺已终止**，不能作为现存实际债务或后续可无条件提款额度。
+**公布了什么：**在市场发行（ATM）29.3百万新股，募得19.44亿美元**毛额**，主要用于Iridium现金对价；Iridium既有17.75亿美元定期贷款取得控制权变更同意，交割后Rocket Lab子公司承诺提供担保（12月17日生效）。**此前36亿美元桥接贷款承诺已终止**，不能作为现存实际债务或后续可无条件提款额度。
 
-**对公司实际意义：**减少并购临时融资缺口，却使持有人权益被摊薄；新增募集款尚不是完全自由可分配净现金，最终换股与债务需在交割后调和。
+**对公司实际意义：**减少并购临时融资缺口，却使持有人权益被摊薄；新增募集款尚不是完全自由可分配净现金，实际兑付与担保见12月更新。
 
 **原始来源：**[Rocket Lab融资公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-fully-funds-iridium-acquisition-including-completion)｜[SEC附件](https://www.sec.gov/Archives/edgar/data/1819994/000175392626001769/g085951_ex99-1.htm)
 
@@ -221,7 +306,7 @@
 <details class="event-entry">
 <summary>
 <span class="event-entry-title">Iridium监管申请受理与股东批准</span>
-<span class="event-entry-preview">FCC进入征询程序，尚非批准</span>
+<span class="event-entry-preview">FCC进入征询程序，当时尚非批准</span>
 </summary>
 <div class="event-detail-content">
 
@@ -229,7 +314,7 @@
 
 **公布了什么：**HSR等待期8月12日结束、S-4于8月26日生效。FCC 9月15日受理控制权转让申请，11月9日为回复期限；9月24日目标公司股东批准。
 
-**对公司的实际意义：**重要条件已完成，但FCC及其他国家监管批准仍未取得可核实最终决定；交易仍未交割。
+**对公司的实际意义：**截至股东表决时仍待监管放行。FCC 于12月15日批准。
 
 **原始来源：**[FCC DA 26-985](https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf)｜[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)
 
@@ -272,6 +357,23 @@
 
 </div>
 </details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Iridium 披露美军通信合同延长</span>
+<span class="event-entry-preview">EMSS 服务暂续至2027年3月</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-10-20。
+
+**公布了什么：**美国太空军于9月11日行使延期权。Iridium 在10月20日三季报中披露，年费维持1.105亿美元，按合同收费。
+
+**对公司的实际意义：**锁定了短期服务费，但没有解决长期续约问题。该合同属于12月并入的运营业务。
+
+**原始来源：**[Iridium 三季报](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm)
+
+</div>
+</details>
 </section>
 <section class="event-month" data-month="2026-11">
 <h3 class="event-month-heading">2026-11</h3>
@@ -301,54 +403,120 @@
 
 **公告日期：**2026-11-09（对应财务期间2026-07-01至2026-09-30）。
 
-**公布了什么：**单季GAAP收入267.834百万美元，同比+72.7%；净亏损79.677百万美元；经营现金流约+7.153百万美元，资本开支31.073百万美元，简化FCF仍-23.920百万美元。9/30 Backlog 3,573.0百万美元，较Q2末约2,356百万美元增长约52%。公司Q4收入指引270–290百万美元、GAAP毛利率34%–36%，均未实现，不可当Q4实际结果。
+**公布了什么：**单季GAAP收入267.834百万美元，同比+72.7%；净亏损79.677百万美元；经营现金流约+7.153百万美元，资本开支31.073百万美元，简化FCF仍-23.920百万美元。9/30 Backlog 3,573.0百万美元，较Q2末约2,356百万美元增长约52%。公司Q4收入指引270–290百万美元、GAAP毛利率34%–36%，属于交割前指引，不能当作合并后的实际结果。
 
-**实际意义：**增长及订单兑现增强，但利润和自由现金未转正；Q3收入很大部分来自Space Systems及收购并表，订单可能横跨多年，且融资带来稀释。不能把“经营现金流转正”说成整家公司FCF盈利。
+**实际意义：**增长及订单兑现增强，但利润和自由现金未转正；Q3收入主要来自Space Systems，其中包含新收购业务，订单可能横跨多年，且融资带来稀释。不能把“经营现金流转正”说成整家公司FCF盈利。
 
 **原始来源：**[SEC Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[公司财报公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts)
 
 </div>
 </details>
 </section>
-</div>
+<section class="event-month" data-month="2026-12">
+<h3 class="event-month-heading">2026-12</h3>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">NASA 选择 Rocket Lab 执行 GDC 任务</span>
+<span class="event-entry-preview">设计、制造、发射和运营合同上限3,680万美元</span>
+</summary>
+<div class="event-detail-content">
 
-11月新证据包括Electron第100及101次任务成功、NASA确认ESCAPADE双星已进入赴火星轨道，属于实际交付进展，见第2节；行业媒体11月3日报道Globalstar向FCC提出供应商关系顾虑，原始意见书未能独立取得，不能将其写成已认定垄断或正式阻止交易。[媒体线索](https://www.satellitetoday.com/connectivity/2026/11/03/globalstar-questions-supplier-relationship-with-rocket-lab-when-iridium-acquisition-closes/)。未穷尽全年所有SEC非内部人申报、客户合同与FAA/FCC及外国审批案卷；早期事项采用旧底稿和本次重点原始材料交叉核验，不能声称完整覆盖。
+**公告日期：**2026-12-08。
+
+**公布了什么：**公司公布地球空间动力学星座项目授标，NASA 分阶段采购。
+
+**对公司的实际意义：**有机会验证从制造到运营的一体化交付，上限不能作为已确认收入，也不能推定后续整座星座都归公司。
+
+**原始来源：**[公司公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft)｜[NASA](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Viasat 订购160套卫星平台</span>
+<span class="event-entry-preview">Equatys 项目合同金额5.91亿美元</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-12-14。
+
+**公布了什么：**总承包商 Viasat 选定 Rocket Lab 设计制造160套 Flatellite 平台，服务于 Viasat 与 Space42 共同组建的 Equatys。
+
+**对公司的实际意义：**首次将这款平台用于批量商业星座。合同规模相当于原公司2025年收入的98%，能赚多少取决于单台成本、验收和回款。不能直接加到9月末订单余额。
+
+**原始来源：**[Rocket Lab](https://rocketlabcorp.com/updates/new-blog-post-50/)｜[Viasat](https://www.viasat.com/news/latest-news/corporate/2026/viasat-selects-rocket-lab-to-provide-satellite-buses-for-equatys/)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">FCC 批准收购 Iridium</span>
+<span class="event-entry-preview">双方确认所需监管放行已齐备</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-12-15。
+
+**公布了什么：**双方当日披露美国联邦通信委员会批准交易，预计两天后交割。
+
+**对公司的实际意义：**消除了关键监管前置条件。审批没有保证整合收益。
+
+**原始来源：**[收购方](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm)｜[目标公司](https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/dp258595_8k.htm)
+
+</div>
+</details>
+<details class="event-entry">
+<summary>
+<span class="event-entry-title">Iridium 完成交割</span>
+<span class="event-entry-preview">每股支付27美元现金及0.4000股 RKLB</span>
+</summary>
+<div class="event-detail-content">
+
+**公告日期：**2026-12-17。
+
+**公布了什么：**当天完成两步合并，现金来自现有资金，含此前增发所得。Iridium 原17.75亿美元定期贷款保留，Rocket Lab USA 提供担保。
+
+**对公司的实际意义：**公司取得覆盖全球的66颗组网卫星及超过262万活跃用户，开始直接经营订阅业务。原股东同时承担股权摊薄、债务和下一代星座投资。
+
+**原始来源：**[交割8-K](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm)｜[双方公告](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm)｜[目标方8-K](https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm)
+
+</div>
+</details>
+</section>
+</div>
 
 ## 2. 公司正在做什么、做到哪一步？
 
-| 公司正在推进的重要事情 | 为什么重要、希望实现什么？ | 目前做到哪一步？下一关是什么？ |
+| 重点事项 | 为什么重要 | 已完成与下一步验证 |
 |---|---|---|
-| Neutron中型火箭商业化 | 扩大单次可服务运力和发射市场；较高合同报价有助未来收入但成本未知 | Q3新签8次、超515m，合计16次预订；一级结构制造出现缺陷，首飞最早2027年，未公布具体日期。下一关：新贮箱资格试验、整箭集成、首飞及随后持续成功发射和单位成本，不以签约替代兑现。[Q3业绩](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts)｜[10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
-| Electron/HASTE发射与履约 | 已有商业发射和国防测试需求，决定现有业务现金回收 | 11月14日第100次Electron任务成功，11月27日为Synspective完成第101次任务；Q3 Launch收入53.074m、毛利率35.3%，全系列在手117次（含Neutron），不是117次均可立即发射。下一关：实际发射、按合同回款、履约毛利与客户融资占用。[第100次](https://rocketlabcorp.com/updates/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone/)｜[第101次](https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-101st-electron-mission/)｜[Q3](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts) |
-| Space Systems卫星与组件交付 | 占Q3收入80.2%，是当前主要收入来源；重大国防制造和激光终端扩张带来交付压力 | 公司披露12颗自制航天器成功入轨并运行、55颗以上在开发或制造；11月7日及9日ESCAPADE两星完成赴火星变轨，NASA独立确认，预计2027年9月抵达，并非已经抵达火星。Q3 Mynaric并表收入26.042m、营业亏损13.651m，Motiv收入5.877m、营业利润1.227m。下一关：卫星验收、合同资产收现、固定价项目毛利与并购整合。[NASA](https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/)｜[Q3](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
-| Iridium并购与资金闭环 | 获得在轨通信网络、频谱及订阅收入，但可能改变公司资产负债与客户关系 | 已有融资、股东及部分监管程序进展；尚未找到最终FCC批准或交割公告，最新正式财报预计2027年。每IRDM股$27现金加0.24–0.40股RKLB（具体按合同定义的10日VWAP，不以现价确定最终换股）；目标公司约1.775bn贷款2030年到期，交割后由经营子公司担保。下一关：监管最终决定、正式交割、最终股数及现金支出、存量客户留存和更新星座资本开支。[10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[FCC](https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf) |
+| 把 Iridium 的订阅变成可用现金 | 运营网络能平滑发射收入，但更新卫星和支付利息都要用现金 | [Iridium 三季报](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm)显示，服务收入同比增2,226万美元，其中托管及其他数据业务因并入 Aireon 增加约2,630万美元。语音数据、宽带均同比下滑。下一步看2027年3月后 EMSS 续约条款、剔除收购影响的服务增长及付息后现金。交割文件称若需备考报表，将在8-K法定提交期限后71天内补报，尚无实际合并季度结果。[交割文件](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm) |
+| 批量交付 Flatellite 与国防卫星 | 产量上升若伴随返工，固定价格合同的利润会被迅速吃掉 | [Q3 已有55颗以上在研或制造](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm)。[Viasat 确认选型](https://www.viasat.com/news/latest-news/corporate/2026/viasat-selects-rocket-lab-to-provide-satellite-buses-for-equatys/)后，下一关是首批平台验收、批产良率和收款。未核实分批交付日期，不把160套全部算作在制。 |
+| 提高 Electron 与 HASTE 履约能力 | 要让复购带来利润，先要让发射节奏和成本稳定 | [12月15日完成 Electron 任务](https://rocketlabcorp.com/missions/launches/)，[12月16日完成美国太空军7月合同首项任务，18日公告](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us)。下看 Lockheed Martin 示范任务，任务表暂列最早2027年2月。Q3 发射毛利率35.3%，低于上季42.9%。 |
+| Neutron 从验证走到商业发射 | 能否自行补充下一代通信星座，决定部分收购协同能否兑现 | [10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)披露贮箱制造问题，首飞已推迟到最早2027年。先看新结构资格试验和整箭集成，再看首飞、连续交付和单位成本。没有核实到确定首飞日，公司[自建、自发下一代网络的计划](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm)尚不能计作节省的成本。 |
 
 ## 3. 估值分析：当前股价贵不贵？
 
-**悲观 $41.90–$53.71/股｜基础 $53.71–$68.21/股｜乐观 $74.70–$78.88/股**（截至2026-12-02，基于近期实际财报的条件性市场定价参考，独立内在价值核验未完成）。
+**悲观 $51.25–$56.16/股｜基础 $59.31–$66.35/股｜乐观 $66.35–$67.67/股**。基于近期真实财报的条件性模型情景参考，均为**同期市场隐含定价，独立合理性尚未证实**。参考 [12月22日收盘 $56.24](https://stockanalysis.com/stocks/rklb/history/)。
 
-| 估值情景 | 最近季度的经营依据与定价锚点 | 合理价格区间（USD/股，条件性） | 相对现价$58.19的模型价差区间 |
+| 估值情景 | 近期经营依据、市场倍数和验证条件 | 条件性价格区间（USD/股） | 相对收盘模型价差 |
 |---|---|---|---|
-| 悲观 | Q1与Q2实际营收运行率801.392–936.264m，按11月20日/19日自身EV/TTM收入29.71–34.01倍；若火箭延期、合同收现转弱或毛利继续下降 | **$41.90–$53.71/股** | -27.99% 至 -7.70% |
-| 基础 | Q2/Q3实际营收运行率936.264–1071.336m，按11月19日/16日34.01–38.93倍；须验证Q3交付收入可持续且现金质量及毛利率止跌 | **$53.71–$68.21/股** | -7.70% 至 +17.22% |
-| 乐观 | Q3已实现营收运行率1071.336m，按11月10/11日43.05–45.70倍；Neutron首飞及后续成本验证、项目盈利、并购每股现金回报支撑溢价；非预测 | **$74.70–$78.88/股** | +28.37% 至 +35.55% |
+| 悲观 | 两家公司 Q1–Q2 收入合计年化16.78–18.37亿美元，取22.23倍。若平台交付放慢、现金回收恶化，观察低收入与低倍数同时出现的压力。 | **$51.25–$56.16/股** | -8.87% 至 -0.14% |
+| 基础 | Q2–Q3 合计年化18.37–20.54亿美元，同取23.47倍。下端依靠已有制造与订阅规模，上端要求三季度集中交付和新增服务收入可持续。 | **$59.31–$66.35/股** | +5.46% 至 +17.98% |
+| 乐观 | 维持 Q3 已实现规模，取23.47–23.93倍。只有服务留存、批产毛利和现金改善同时支持，才有理由保留高端溢价。 | **$66.35–$67.67/股** | +17.98% 至 +20.33% |
 
-最近三季GAAP收入200.348/234.066/267.834m、毛利76.493/84.576/90.071m，毛利率38.18%/36.13%/33.63%；营业亏损55.969/57.514/79.189m，净亏45.022/49.258/79.677m；经营现金流-50.332/-84.075/+7.153m，现金资本开支27.065/26.047/31.073m，普通FCF -77.397/-110.122/-23.920m。SBC 28.116/19.561/18.324m，Q1含取消CEO奖励的一次性11.180m费用，Q3含27.259m过桥贷款终止损失和9.403m相关交易费用。Q3合同负债增加带来65.650m现金正向影响，不能机械年化现金转正。TTM收入881.900m、净亏226.879m、普通FCF负325.624m；Q3收入×4比TTM高21.5%，含交付节奏及收购影响，故季度×4仅表示实际经营运行率而非预测；毛利率下降和持续现金消耗独立反证高倍数。[Q1](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm)｜[Q2](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm)｜[Q3](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)｜[年报](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm)。
+**为什么不能沿用旧估值？** 12月2日的模型只覆盖原 Rocket Lab。如今要加进通信业务，也要扣掉现金对价、计入债务及换出的股票。按[交割条款](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm)和两份三季报估算，经济股数约7.229亿股，净债务约2.38亿美元，市值约406.55亿美元，企业价值约408.93亿美元。这里用了目标公司10月13日股数，未掌握最终结算单、全部费用和交割日余额，不能当作已审计合并数字。
 
-**公式：**（最近单季实际收入×4×近期自身EV/TTM收入倍数＋静态净现金代理）÷经济股份。统一采用9月30日经济股份680.114963m（在外普通639.163713m＋参与型优先40.951250m；已发行普通数含镜像库存，不重复计）；11月4日封面普通在外632.020915m另排除7.4512m质押远期安排股份，无法用封面单一数字完整替代经济权益，保持同日可对账口径；未计全摊薄股数、未来并购换股。现金和证券4,703.849m减可转债净额1.289m、借款1.716m和非流动融资租赁14.374m＝静态净现金代理4,686.470m；未扣流动融资租赁、经营租赁及其他或有索偿，亦未把并购现金承诺当成已支付。9/30至今变化未完全核实。[资产负债及封面](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm)。
+**价格怎么算？** 原公司 [Q1](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm)、[Q2](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm)、[Q3](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) 收入分别为2.003、2.341、2.678亿美元；Iridium [Q1](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000026/irdm-20260331.htm)、[Q2](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000045/irdm-20260630.htm)、[Q3](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm)分别为2.191、2.252、2.457亿美元。用双方各季收入合计乘4做机械年化，不预测下一年。交割后、报价日前只有 [12月17、18、21日三个收盘](https://stockanalysis.com/stocks/rklb/history/)，分别为 $56.75、$59.93、$61.12。各日企业价值除以最近三季合计收入的年化均值18.56亿美元，得到表中低、中、高倍数。每股价格＝（情景年化收入 × 倍数 − 净债务）÷ 经济股数。按两家公司历史报表相加，未模拟购买会计、未计协同，第三季度还包含 Aireon 新并入的收入。
 
-5个锚点都在Q3财报11月9日盘后披露之后：11/20 $45.42、11/19 $50.99、11/16 $57.37、11/10 $62.71、11/11 $66.15，使用统一已公布Q3股本、净现金和TTM收入计算，避免旧版跨财季用今天数据重标五月/八月报价。这些是公司自身的低、中、高交易观察，不是独立合理倍数。[历史行情](https://stockanalysis.com/stocks/rklb/history/)。现价市值约39575.89m、EV代理34889.42m、EV/TTM收入39.56倍。
-
-**并购限制：**净现金含用于尚未交割交易的资金；当前模型是RKLB未合并Iridium的静态市场情景，而不是并购成功后的估值，不能将这笔钱同时用于收购并保留在估值中。若仅将至少3,000m现金付款从静态净现金扣除、其他不变，机械影响约$4.41/股；这只是现金敏感性，不是并购后价格（没有加入目标资产及其债务、未来换股）。前九月ATM净筹资3,875.164m，现金不是经营利润；即使取消桥贷也不能忽略目标债务及新增股份。现有亏损、尚未首飞、并购最终经济性未知，**三档独立合理内在价值均未完成**，悲观区间也并非底部。
+**最值得怀疑的是上限。** 原公司三季毛利率从38.2%降至36.1%、33.6%。三季度经营现金流虽转正，扣除购置支出仍流出2,392万美元。Iridium 同季净利1.069亿美元，包含约1.039亿美元的原持股重估收益。过去四季两家简化自由现金流合计仍为负4,805万美元。若保持基础倍数、用过去四季收入17.85亿美元检验，结果只有 **$57.61/股**，比收盘高约2.4%。因此基础下限高于股价也不足以证明低估，悲观下限同样不能当作底价。[Rocket Lab 年报](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm)｜[Iridium 年报](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm)｜[Iridium 三季报](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm)
 
 ## 4. 主要投资风险
 
-| 主要风险 | 可能产生什么影响 | 需要警惕的信号 |
+| 风险 | 对股东的影响 | 可观察的信号 |
 |---|---|---|
-| Neutron延误和成本 | 首飞失败或再延期可能推迟商业收入并提高研发支出 | 结构资格鉴定不通过、再次修改首飞计划、客户取消或迁移任务 |
-| 固定价合同与客户集中 | 前九月单一政府客户占收入42%，成本超支或验收延误可侵蚀毛利与现金 | 合同亏损准备、毛利下降、应收及合同资产积压；Synspective与Muon各占期末应收11% [10-Q](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
-| 现金消耗及股权稀释 | Q3 OCF虽转正但TTM普通FCF仍负，融资带来每股权益稀释 | FCF持续负值、增发、SBC和潜在股份增加；客户预付款与融资条款变化 |
-| Iridium监管与整合 | 监管条件可能改变交易时间及收益，换股、债务、更新星座资本开支抑制每股回报 | FCC/外国许可、供应商与客户变化、交割最终付款、新股和担保条件；原始竞争意见书缺失，不预判监管结果 |
-| 高市场定价 | 即使营收增长，实际毛利率或自由现金流不达预期也可能导致估值收缩 | Q4指引270–290m及毛利率34–36%未兑现（目前仍是指引），现金与利润未连续改善 [业绩](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts) |
+| 整合成本及债务 | 付息、更新星座和 Neutron 研发争用同一笔现金。交割后公司还兼具卫星客户的供应商和潜在竞争者两种角色。 | 观察主要客户续约、融资、资本预算，以及 Aireon 约1.83亿美元卖方贷款在2027年7月到期前的处理。[债务附注](https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm) |
+| 固定价项目与回款 | 原公司前九月单一政府客户占收入42%。垫付生产款或给客户融资，会让高增长和现金流背离。 | 对照合同资产、客户融资应收和分部毛利。Q3 经营现金流中合同负债增加贡献约6,565万美元，预收不等于利润。[三季报](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
+| 研制延期和股权稀释 | 首飞再次推迟会拖延客户履约。若再融资，订单增加也未必提高每股回报。 | 观察资格试验、任务迁移、实际股份变动。[S-8](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002447/g086080_s8.htm)登记约286万股承接奖励，不能全部视作当天已发行。 |
+| 估值样本太短 | 三个交割后收盘价只能描述近期交易，无法给出长期估值底线。 | 关注首次完整合并季度的现金、负债、实际股数与经常性利润。原公司交割前 Q4 指引不能直接用于判断新集团是否达标。 |
 
-**总结：** RKLB已经证明小型发射及航天系统业务有真实需求，但最危险的路径是订单大增同时交付成本上升、Neutron继续延迟，并购与融资进一步占用每股现金。只有真实合同利润、连续普通FCF、首次及持续商业发射和并购每股回报得到验证，高估值才有更坚实的依据。
+**什么会改变判断？** 如果通信网络扣除利息和必要更新支出后仍能持续覆盖火箭研发及制造业务的资金缺口，同时新卫星合同的毛利与回款改善，我会提高对每股价值的判断。若增长靠不断并购、预收和增发维持，订单纪录越高，反而越要警惕资金压力。
