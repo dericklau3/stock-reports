@@ -1,4 +1,4 @@
 interface:
   display_name: "company-quality-assessment"
   short_description: "用 CEO、商业模式、企业文化三要素评估公司长期质量"
-  default_prompt: "使用 $company-quality-assessment 评估指定上市公司的长期质量：CEO 五维（战略眼光、资本配置、执行能力、长期主义、人才管理），商业模式四维（定价权、客户黏性、高利润与现金流、护城河），企业文化五维（产品质量、专业决策、反馈纠错、持续创新、激励与接班）。每项给出可核查证据、主要反证和未来验证信号；区分好公司与好价格。本 Skill 完全独立运行，不介入其他研究 Skill 或其报告模板。"
+  default_prompt: "使用 $company-quality-assessment 为新手写中文公司质量评估。用重大决策和成败评价 CEO，用表格解释赚钱方式与竞争力，按公司实际公开的价值观逐项核查行动、结果和反证。只写这三章，来源就近引用，不估值，不改动其他研究报告。"
